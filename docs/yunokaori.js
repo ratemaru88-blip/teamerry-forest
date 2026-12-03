@@ -19,7 +19,7 @@
   }
 
   stage.dataset.loading = "true";
-  stage.dataset.status = "湯の香り温泉郷を読み込んでいます";
+  stage.dataset.status = TeaMerryYunokaoriLocale.english ? "Loading Yunokaori Hot Spring Village" : "湯の香り温泉郷を読み込んでいます";
 
   loadTBalance()
     .then((documentData) => {
@@ -31,7 +31,7 @@
     .catch((error) => {
       stage.dataset.loading = "false";
       stage.dataset.error = "true";
-      stage.dataset.status = "湯の香り温泉郷を読み込めませんでした";
+      stage.dataset.status = TeaMerryYunokaoriLocale.english ? "Unable to load Yunokaori Hot Spring Village" : "湯の香り温泉郷を読み込めませんでした";
       console.error("Failed to load Yunokaori TBalance data.", error);
     });
 
@@ -72,6 +72,7 @@
     const size = getViewportSize(page, viewport);
     const assets = createAssetMap(tbalanceDocument);
 
+    TeaMerryYunokaoriLocale.begin(viewport);
     stage.replaceChildren();
     stage.dataset.viewport = viewport;
     stage.style.setProperty("--stage-width", `${size.width}px`);
@@ -184,12 +185,13 @@
   }
 
   function createLayer(layer, viewport, assets, index) {
+    if (TeaMerryYunokaoriLocale.english && layer.name === "forest_go_buttan_1") return null;
     const state = getLayerState(layer, viewport);
     const assetId = state.assetId || state.assetRef || layer.assetId || layer.assetRef;
     const asset = assets.get(assetId) || {};
     const mediaType = asset.mediaType || "";
-    const source = normalizeAssetPath(asset.relativePath || asset.url || asset.sourcePath || layer.src);
-    const isVideo = mediaType.includes("video") || /\.webm($|\?)/i.test(source);
+    const source = TeaMerryYunokaoriLocale.asset(normalizeAssetPath(asset.relativePath || asset.url || asset.sourcePath || layer.src));
+    const isVideo = /\.(webm|mp4)($|\?)/i.test(source);
     const isBackground = layer.role === "background";
     const target = getClickTarget(layer);
     const node = target
@@ -222,12 +224,15 @@
       }
     }
 
+    TeaMerryYunokaoriLocale.adjust(node, layer, viewport, source);
+
     if (layer.role === "hit-area") {
       node.classList.add("yunokaori-hit-area");
       if (!target) {
         node.href = "./index.html";
         node.setAttribute("aria-label", layer.name || "森へ戻る");
       }
+      TeaMerryYunokaoriLocale.adjust(node, layer, viewport, source);
       return node;
     }
 
@@ -244,6 +249,7 @@
       video.loop = true;
       video.playsInline = true;
       video.preload = "auto";
+      TeaMerryYunokaoriLocale.finish(video);
       node.appendChild(video);
     } else {
       const image = document.createElement("img");
@@ -378,7 +384,7 @@
       const button = document.createElement("button");
       button.type = "button";
       button.className = "yunokaori-audio-unlock";
-      button.setAttribute("aria-label", "音を再生");
+      button.setAttribute("aria-label", TeaMerryYunokaoriLocale.english ? "Play sound" : "音を再生");
       button.textContent = "♪";
       button.addEventListener("click", unlockAudio);
       document.body.appendChild(button);

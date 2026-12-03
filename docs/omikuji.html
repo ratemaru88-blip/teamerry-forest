@@ -1,15 +1,17 @@
 <!DOCTYPE html>
-<html lang="ja">
+<html lang="ja" translate="no" class="notranslate">
 <head>
+  <meta name="google" content="notranslate">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#32553a">
   <title>森のおみくじ | TeaMerry Forest</title>
-  <link rel="icon" href="./assets/images/favicon.ico">
-  <link rel="stylesheet" href="./css/omikuji.css?v=2026.10.13-face-tail-05">
+  <link rel="icon" href="./assets/icons/favicon.ico">
+  <link rel="stylesheet" href="./css/omikuji.css?v=2026.11.20-en-art-02">
 </head>
 <body>
   <header class="omikuji-header">
+    <label class="locale-control"><span id="languageLabel" class="sr-only">表示言語</span><select id="languageSelect" aria-labelledby="languageLabel" disabled><option value="ja">日本語</option><option value="en">English</option></select><span id="localeStatus" class="locale-status" role="status"></span></label>
     <span class="shrine-name">TeaMerry Forest</span>
   </header>
   <main>
@@ -19,7 +21,7 @@
         <img id="peekFairy" class="peek-fairy" alt="" aria-hidden="true" hidden>
         <button id="drawButton" class="draw-control" type="button" disabled aria-label="おみくじを引く">
           <!-- Image path is controlled by assets.drawSign in data/omikuji/config.json. -->
-          <span class="draw-label"><img id="drawSign" src="./assets/images/omikuji/omikuji_kanban2A.webp" width="1430" height="517" alt=""><span id="drawLabel" class="sr-only">おみくじを引く</span></span>
+          <span class="draw-label"><img id="drawSign" src="./assets/images/omikuji/omikuji_kanban2A.webp" width="1430" height="517" alt=""><span id="drawLabel" class="sr-only">おみくじを引く</span><span class="english-art-label" data-ui="draw" aria-hidden="true"></span></span>
           <img class="tube-image" src="./assets/images/omikuji/tube.png" width="243" height="547" alt="">
         </button>
       </div>
@@ -30,6 +32,7 @@
     <section id="resultView" class="result-view" aria-labelledby="resultTitle" hidden>
       <div class="result-scene">
       <div class="result-main"><article class="fortune-paper">
+        <div id="resultRank" class="fortune-rank"><span id="rankLabel"></span><span id="rankLeaves" aria-hidden="true"></span></div>
         <h2 id="resultTitle" tabindex="-1"></h2>
         <p id="mainText" class="fortune-body"></p>
         <dl class="fortune-details">
@@ -58,6 +61,8 @@
     <p id="mapStatus" role="status"></p>
     <nav id="mapDestinations" aria-label="森のコーナー"></nav>
   </dialog>
-  <script src="./js/omikuji.js?v=2026.10.13-face-tail-05"></script>
+  <script src="./js/forest-ui-images.js?v=2026.11.20-01"></script>
+  <script src="./js/omikuji.js?v=2026.11.20-en-art-02"></script>
 </body>
 </html>
+

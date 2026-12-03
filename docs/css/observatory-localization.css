@@ -1,0 +1,21 @@
+/* English text uses the existing expanding bubbles and original Japanese sizing. */
+html:lang(en) .fairy-balloon,
+html:lang(en) .wish-lantern-message,
+html:lang(en) .bottle-privacy-dialog,
+html:lang(en) .wish-privacy-dialog,
+html:lang(en) .bottle-limit-message,
+html:lang(en) .tm-submission-status,
+html:lang(en) .tm-submission-notice {
+  word-break: normal;
+  overflow-wrap: normal;
+  hyphens: none;
+  line-break: auto;
+}
+
+/* The existing portrait scene becomes narrow on short landscape phones. */
+@media (max-width: 768px) and (max-height: 480px) {
+  html:lang(en) .fairy-balloon {
+    left: 10%;
+    width: 80%;
+  }
+}

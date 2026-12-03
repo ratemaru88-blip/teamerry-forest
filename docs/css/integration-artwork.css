@@ -1,0 +1,8 @@
+html[lang="en"] .hokkori-board{background-image:url("../assets/images/observatory/backgrounds/英語バージョンDATA/星風英語バージョンWebp/bg_bottle_hokkori_mobile_v02_eng.webp");}
+html[lang="en"] .wish-hokkori-board{background-image:url("../assets/images/observatory/backgrounds/英語バージョンDATA/星風英語バージョンWebp/bg_wish_hokkori_mobile_v02_eng.webp");}
+html[lang="en"] .bottle-write-card{background-image:url("../assets/images/observatory/backgrounds/英語バージョンDATA/星風英語バージョンWebp/bg_bottle_hokkori_mobile_eng .webp");}
+html[lang="en"] .wish-write-card{background-image:url("../assets/images/observatory/backgrounds/英語バージョンDATA/星風英語バージョンWebp/bg_wish_mobile_eng.webp");}
+@media(min-width:769px){.observatory-day-english-video{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}.observatory.is-night .observatory-day-english-video{display:none}}
+@media(max-width:768px){.observatory-day-english-video{display:none}}
+
+.observatory-day-english-video[hidden]{display:none!important}

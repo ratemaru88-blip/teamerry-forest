@@ -1,0 +1,362 @@
+[
+  {
+    "fortuneId": "fortune-01",
+    "number": 1,
+    "title": {
+      "ja": "にっこり　大吉",
+      "en": "Big Smile Luck"
+    },
+    "message": {
+      "ja": "笑うとラッキーがあつまる日。にっこりで1日が明るくなるよ。",
+      "en": "Your smile might make today brighter. Share it and see what happens!"
+    },
+    "luckyItem": {
+      "ja": "黄色い　えんぴつ",
+      "en": "Yellow Pencil"
+    },
+    "iconAssetId": "assets/icons/01.webp",
+    "iconStatus": "existing"
+  },
+  {
+    "fortuneId": "fortune-02",
+    "number": 2,
+    "title": {
+      "ja": "おともだち　吉",
+      "en": "Friendship Luck"
+    },
+    "message": {
+      "ja": "「ありがとう」がいっぱい　かえってくる日。やさしくすると、やさしさが返ってくるよ。",
+      "en": "A little kindness can bring a big thank-you. Try saying something nice!"
+    },
+    "luckyItem": {
+      "ja": "キャンディ",
+      "en": "Candy"
+    },
+    "iconAssetId": "assets/icons/02.webp",
+    "iconStatus": "existing"
+  },
+  {
+    "fortuneId": "fortune-03",
+    "number": 3,
+    "title": {
+      "ja": "ひらめき　吉",
+      "en": "Bright Idea Luck"
+    },
+    "message": {
+      "ja": "ひらめきがピカッと光る！　宿題にもいいアイデアがうかぶかも。",
+      "en": "A fun idea might pop into your head today. It could even help with homework!"
+    },
+    "luckyItem": {
+      "ja": "メモちょう",
+      "en": "Notepad"
+    },
+    "iconAssetId": "assets/icons/03.webp",
+    "iconStatus": "candidate"
+  },
+  {
+    "fortuneId": "fortune-04",
+    "number": 4,
+    "title": {
+      "ja": "もぐもぐ　小吉",
+      "en": "Snack Time Luck"
+    },
+    "message": {
+      "ja": "おやつをもぐもぐ。\nおいしい時間が、きょうのごほうび！",
+      "en": "Take a little snack break. A yummy treat can make your day feel special!"
+    },
+    "luckyItem": {
+      "ja": "ホットミルク",
+      "en": "Hot Milk"
+    },
+    "iconAssetId": "assets/icons/04.webp",
+    "iconStatus": "candidate"
+  },
+  {
+    "fortuneId": "fortune-05",
+    "number": 5,
+    "title": {
+      "ja": "わくわくぼうけん　吉",
+      "en": "Adventure Luck"
+    },
+    "message": {
+      "ja": "新しいことにチャレンジすると、楽しい発見がありそう。",
+      "en": "Try something new today. A fun surprise may be waiting for you!"
+    },
+    "luckyItem": {
+      "ja": "茶色のバッグ",
+      "en": "Brown Bag"
+    },
+    "iconAssetId": "assets/icons/05.webp",
+    "iconStatus": "existing"
+  },
+  {
+    "fortuneId": "fortune-06",
+    "number": 6,
+    "title": {
+      "ja": "フワフワきぶん　吉",
+      "en": "Happy Feelings Luck"
+    },
+    "message": {
+      "ja": "すきなことをすると、\nこころもふわっとかるくなるよ！",
+      "en": "Do something you love, and your heart may feel light and happy!"
+    },
+    "luckyItem": {
+      "ja": "イヤホン（すきな音楽）",
+      "en": "Headphones"
+    },
+    "iconAssetId": null,
+    "iconStatus": "missing"
+  },
+  {
+    "fortuneId": "fortune-07",
+    "number": 7,
+    "title": {
+      "ja": "すやすや　吉",
+      "en": "Rest Time Luck"
+    },
+    "message": {
+      "ja": "少し休むとパワー　かいふく！　がんばりすぎないでね。",
+      "en": "No need to rush. Take a little rest and get your energy back!"
+    },
+    "luckyItem": {
+      "ja": "ぬいぐるみ",
+      "en": "Stuffed Animal"
+    },
+    "iconAssetId": "assets/icons/07.webp",
+    "iconStatus": "existing"
+  },
+  {
+    "fortuneId": "fortune-08",
+    "number": 8,
+    "title": {
+      "ja": "おてつだい　中吉",
+      "en": "Helping Hands Luck"
+    },
+    "message": {
+      "ja": "小さなおてつだいで、大きな「ありがとう」がもらえる日。",
+      "en": "A little help can bring a big thank-you. What could you help with today?"
+    },
+    "luckyItem": {
+      "ja": "エプロン",
+      "en": "Apron"
+    },
+    "iconAssetId": "assets/icons/08.webp",
+    "iconStatus": "existing"
+  },
+  {
+    "fortuneId": "fortune-09",
+    "number": 9,
+    "title": {
+      "ja": "ほっこり　吉",
+      "en": "Cozy Luck"
+    },
+    "message": {
+      "ja": "深呼吸（しんこきゅう）をすると、心がじんわりあたたかくなりそう。",
+      "en": "Take a slow, deep breath. You might feel warm and calm inside."
+    },
+    "luckyItem": {
+      "ja": "ココア",
+      "en": "Cocoa"
+    },
+    "iconAssetId": "assets/icons/09.webp",
+    "iconStatus": "candidate"
+  },
+  {
+    "fortuneId": "fortune-10",
+    "number": 10,
+    "title": {
+      "ja": "星のきらめき　吉",
+      "en": "Starry Luck"
+    },
+    "message": {
+      "ja": "夜空（よぞら）を見上げると、あしたが楽しみになる気持ちがわいてくるよ。",
+      "en": "Look up at the stars tonight. Tomorrow might feel a little more exciting!"
+    },
+    "luckyItem": {
+      "ja": "星のシール",
+      "en": "Star Sticker"
+    },
+    "iconAssetId": "assets/icons/10.webp",
+    "iconStatus": "candidate"
+  },
+  {
+    "fortuneId": "fortune-11",
+    "number": 11,
+    "title": {
+      "ja": "よちよち　吉",
+      "en": "One Step Luck"
+    },
+    "message": {
+      "ja": "あわてなくていいよ。\nきみのペースで、いっぽずつ！",
+      "en": "You do not have to hurry. Just take one step at a time!"
+    },
+    "luckyItem": {
+      "ja": "ペンギンのキーホルダー",
+      "en": "Penguin Keychain"
+    },
+    "iconAssetId": "assets/icons/11.webp",
+    "iconStatus": "existing"
+  },
+  {
+    "fortuneId": "fortune-12",
+    "number": 12,
+    "title": {
+      "ja": "チャレンジ　中吉",
+      "en": "Try-It Luck"
+    },
+    "message": {
+      "ja": "きょうは　新しいことがうまくいきやすい日。勇気（ゆうき）をひとつだけポケットに入れて。",
+      "en": "Want to try something new? Put a little courage in your pocket!"
+    },
+    "luckyItem": {
+      "ja": "ピンクのおきもの",
+      "en": "Pink Ornament"
+    },
+    "iconAssetId": null,
+    "iconStatus": "missing"
+  },
+  {
+    "fortuneId": "fortune-13",
+    "number": 13,
+    "title": {
+      "ja": "ちょこっと　吉",
+      "en": "Little Win Luck"
+    },
+    "message": {
+      "ja": "きのうより、ひとつ\n「できた！」がふえるかも。",
+      "en": "You might do one new thing today. Look for your little “I did it!” moment!"
+    },
+    "luckyItem": {
+      "ja": "小さなノート",
+      "en": "Small Notebook"
+    },
+    "iconAssetId": "assets/icons/13.webp",
+    "iconStatus": "candidate"
+  },
+  {
+    "fortuneId": "fortune-14",
+    "number": 14,
+    "title": {
+      "ja": "ふしぎ発見　吉",
+      "en": "Discovery Luck"
+    },
+    "message": {
+      "ja": "いつもの場所（ばしょ）に「へぇ！」な発見（はっけん）がかくれているよ。よく見てみよう。",
+      "en": "Look closely at a place you know. You might find something surprising!"
+    },
+    "luckyItem": {
+      "ja": "虹色のハンカチ",
+      "en": "Rainbow Handkerchief"
+    },
+    "iconAssetId": null,
+    "iconStatus": "missing"
+  },
+  {
+    "fortuneId": "fortune-15",
+    "number": 15,
+    "title": {
+      "ja": "ハートフル　吉",
+      "en": "Kind Heart Luck"
+    },
+    "message": {
+      "ja": "おともだちのいいところを、\nひとつ見つけてみよう！",
+      "en": "Try finding one good thing about a friend today!"
+    },
+    "luckyItem": {
+      "ja": "ふうせん",
+      "en": "Balloon"
+    },
+    "iconAssetId": "assets/icons/15.webp",
+    "iconStatus": "candidate"
+  },
+  {
+    "fortuneId": "fortune-16",
+    "number": 16,
+    "title": {
+      "ja": "きらめく　吉",
+      "en": "Shining Luck"
+    },
+    "message": {
+      "ja": "がんばった分だけ、キラッと光る成果（せいか）が出るよ。",
+      "en": "You have been trying hard. Your hard work might shine today!"
+    },
+    "luckyItem": {
+      "ja": "ソフトクリーム",
+      "en": "Ice Cream Cone"
+    },
+    "iconAssetId": "assets/icons/16.webp",
+    "iconStatus": "existing"
+  },
+  {
+    "fortuneId": "fortune-17",
+    "number": 17,
+    "title": {
+      "ja": "ほんわか　吉",
+      "en": "Cozy Day Luck"
+    },
+    "message": {
+      "ja": "なんとなく安心できる一日。自分の好きな時間をたいせつにしよう。",
+      "en": "Today may feel safe and peaceful. Make time for something you love."
+    },
+    "luckyItem": {
+      "ja": "黄色いアヒル",
+      "en": "Yellow Duck"
+    },
+    "iconAssetId": "assets/icons/17.webp",
+    "iconStatus": "existing"
+  },
+  {
+    "fortuneId": "fortune-18",
+    "number": 18,
+    "title": {
+      "ja": "すずしい風　吉",
+      "en": "Fresh Breeze Luck"
+    },
+    "message": {
+      "ja": "心の中にすずしい風が通る日。気分がスッと軽くなりそう。",
+      "en": "Imagine a cool breeze blowing by. Your day might feel a little lighter!"
+    },
+    "luckyItem": {
+      "ja": "ホワイトチョコレート",
+      "en": "White Chocolate"
+    },
+    "iconAssetId": null,
+    "iconStatus": "missing"
+  },
+  {
+    "fortuneId": "fortune-19",
+    "number": 19,
+    "title": {
+      "ja": "こつこつ　小吉",
+      "en": "Little by Little Luck"
+    },
+    "message": {
+      "ja": "今日は「ちょっとずつ」がキーワード。こつこつ続けると成功（せいこう）に近づくよ。",
+      "en": "Little steps can take you a long way. Keep going at your own pace!"
+    },
+    "luckyItem": {
+      "ja": "えんぴつキャップ",
+      "en": "Pencil Cap"
+    },
+    "iconAssetId": null,
+    "iconStatus": "missing"
+  },
+  {
+    "fortuneId": "fortune-20",
+    "number": 20,
+    "title": {
+      "ja": "にぎやか　吉",
+      "en": "Fun Times Luck"
+    },
+    "message": {
+      "ja": "おもしろいことを見つけたら、\nだれかに話してみよう！",
+      "en": "Find something funny today? Tell someone and share a smile!"
+    },
+    "luckyItem": {
+      "ja": "マグカップ",
+      "en": "Mug"
+    },
+    "iconAssetId": "assets/icons/20.webp",
+    "iconStatus": "existing"
+  }
+]

@@ -1,0 +1,22 @@
+@font-face{font-family:WishPatrick;src:url('../assets/fonts/hokkori/PatrickHand-Regular.ttf') format('truetype');font-display:swap}
+@font-face{font-family:WishComic;src:url('../assets/fonts/hokkori/ComicNeue-Regular.ttf') format('truetype');font-display:swap}
+@font-face{font-family:WishSchool;src:url('../assets/fonts/hokkori/Schoolbell-Regular.ttf') format('truetype');font-display:swap}
+.wish-english-content #driftBottleSender{font-family:system-ui,sans-serif;font-size:14px;line-height:1.4;letter-spacing:normal;opacity:.85;transform:none;margin-bottom:14px;overflow-wrap:normal}
+.wish-english-content .wish-english-body{font-family:var(--wish-font),sans-serif!important;font-size:clamp(20px,2.5vw,26px)!important;line-height:1.55!important;letter-spacing:.015em;white-space:pre-wrap;word-break:normal;overflow-wrap:normal;hyphens:none;padding:0 4px;text-shadow:none;overflow-y:auto;max-height:100%;opacity:1}
+.wish-en-word{display:inline-block;white-space:nowrap}
+.wish-en-char{opacity:0;animation:wish-write .08s linear forwards}
+@keyframes wish-write{to{opacity:1}}
+.wish-english-star .wish-hokkori-star__body{font-family:WishPatrick,sans-serif;font-size:16px;line-height:1.25;word-break:normal;overflow-wrap:normal}
+.wish-english-star .wish-hokkori-star__name{font-family:WishComic,sans-serif;font-size:11px;color:#53351e}
+#wish-fiction-notice{position:absolute;bottom:5%;left:12%;width:76%;text-align:center;font:12px/1.4 system-ui,sans-serif;color:#f8f0d2;text-shadow:0 1px 3px #17283c;pointer-events:none}
+.wish-preview-language{position:fixed;top:8px;right:8px;z-index:10000;display:flex;gap:5px;max-width:95vw;flex-wrap:wrap;background:#fff9e8e8;padding:5px;border-radius:12px;font:12px system-ui,sans-serif}
+.wish-preview-language button,.wish-preview-language select{font:inherit;min-height:36px;border:1px solid #b6a785;border-radius:8px;background:#fffaf0;padding:5px 9px;color:#4d3b2f}
+@media(prefers-reduced-motion:reduce){.wish-en-char{opacity:1;animation:none}}
+
+
+.bottle-english-letter .hokkori-letter__body{font-family:WishPatrick,sans-serif;font-size:14px;line-height:1.25;word-break:normal;overflow-wrap:normal;hyphens:none;display:block;flex:0 0 auto;min-height:1.25em;max-height:2.5em;margin:0 0 3px;-webkit-line-clamp:unset}
+.bottle-english-letter .hokkori-letter__sender{font-family:WishComic,sans-serif;font-size:12px}
+#bottle-fiction-notice{position:absolute;bottom:4%;left:15%;width:70%;text-align:center;font:12px/1.4 system-ui,sans-serif;color:#fff8df;text-shadow:0 1px 3px #35251c;pointer-events:none}
+.bottle-english-content{bottom:20%}
+.bottle-english-content .wish-english-body{line-height:1.45!important;overflow-anchor:none}
+.bottle-english-letter .hokkori-letter__body{position:relative;z-index:1}

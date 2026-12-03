@@ -17,9 +17,13 @@
   if (typeof window === "undefined") return;
   const source = document.currentScript.src;
   const embedded = window.parent !== window;
+  let savedLocale = "";
+  try { savedLocale = localStorage.getItem("teaMerryOmikujiLocale") || ""; } catch {}
+  const requestedLocale = new URLSearchParams(location.search).get("lang") || savedLocale;
   if (!embedded && matchMedia("(min-width: 760px)").matches) {
     const forest = new URL("../index.html", source);
     forest.searchParams.set("omikuji", "1");
+    if (["ja", "en"].includes(requestedLocale)) forest.searchParams.set("lang", requestedLocale);
     location.replace(forest);
     return;
   }
@@ -28,6 +32,107 @@
   let config, data, ui, sound, pending, activeFairy, drawTimer = 0, peekTimer = 0, peekStart = 0;
   let drawing = false, remaining = 0, due = 0, suspended = document.hidden;
   let secondQuip = "", quipChanged = false, quipAnimation = null, ctaObserver = null;
+  let locale = "ja", english = null, currentResult = null, secondQuipIndex = 0, localeLoading = false;
+  let mapState = "", loadFailed = false;
+  const englishFairyNames = {aco:"Aco",berry:"Berry",bumpy:"Bumpy",curly:"Curly",lavi:"Lavi",lemon:"Lemon",lilu:"Lilu",miiru:"Miiru",mint:"Mint",tiara:"Tiara"};
+  function displayResult(result) {
+    return locale === "en" ? english.results.find(value => value.resultId === result.resultId) : result;
+  }
+  function renderResult() {
+    if (!currentResult) return;
+    const result = displayResult(currentResult);
+    $("resultTitle").textContent = result.title;
+    $("mainText").textContent = result.main;
+    $("loveLabel").textContent = ui.love;
+    $("moneyLabel").textContent = ui.money;
+    $("itemLabel").textContent = ui.item;
+    $("loveText").textContent = currentResult.love.replace(/★/g, ui.leaf);
+    $("moneyText").textContent = currentResult.work.replace(/★/g, ui.leaf);
+    $("itemText").textContent = result.item;
+    secondQuip = (locale === "en" ? english.secondQuips : SECOND_QUIPS)[secondQuipIndex];
+    $("characterLine").textContent = quipChanged ? secondQuip : result.quip;
+    const rank = config.ranks[config.resultRanks[currentResult.resultId]];
+    $("rankLabel").textContent = locale === "en" ? rank.en : rank.ja;
+    $("rankLeaves").replaceChildren(...Array.from({length:rank.leaves}, () => {
+      const leaf = document.createElement("span"); leaf.className = "rank-leaf"; return leaf;
+    }));
+    $("resultRank").dataset.excellent = String(rank.leaves === 6);
+    $("resultRank").setAttribute("aria-label", (locale === "en" ? rank.en : rank.ja) + ", " + rank.leaves + (locale === "en" ? " leaves" : "枚の葉っぱ"));
+    $("resultFairy").alt = locale === "en" ? englishFairyNames[activeFairy.id] + " brought your fortune." : activeFairy.name + "がおみくじを届けてくれました";
+  }
+  function applyLocale() {
+    ui = config.ui[locale]; document.documentElement.lang = locale;
+    document.title = ui.pageTitle;
+    $("languageSelect").value = locale;
+    $("languageLabel").textContent = ui.language;
+    document.querySelector("h1").textContent = ui.title;
+    $("drawView").setAttribute("aria-label", ui.drawScene);
+    $("drawLabel").textContent = ui.draw;
+    $("drawButton").setAttribute("aria-label", ui.draw);
+    $("retryLoad").textContent = ui.retry;
+    document.querySelector(".result-comment").setAttribute("aria-label", ui.comment);
+    $("resultCharacter").alt = ui.character;
+    $("resultActions").setAttribute("aria-label", ui.after);
+    $("omikujiMapTitle").textContent = ui.mapTitle;
+    $("mapDestinations").setAttribute("aria-label", ui.corners);
+    document.querySelector(".map-overview").alt = ui.mapAlt;
+    for (const [element, text] of [["againButton",ui.again],["mapButton",ui.map],["closeMap",ui.close]]) {
+      $(element).setAttribute("aria-label",text); $(element).title = text;
+      const image = $(element).querySelector("img"); if (image) image.alt = text;
+    }
+    document.querySelectorAll(".entry-return, .forest-art").forEach(link => {
+      link.href = locale === "en" ? "./index.html?lang=en" : "./index.html";
+      link.setAttribute("aria-label",ui.back); link.title = ui.back; link.querySelector("img").alt = ui.back;
+    });
+    const artwork = [["#drawSign", "draw-fortune"], ["#againButton img", "draw-again"], ["#mapButton img", "view-map"], [".entry-return img", "back-to-forest"], [".forest-art img", "back-to-forest"]];
+    for (const [selector, name] of artwork) {
+      const image = document.querySelector(selector);
+      if (!image.dataset.japaneseSrc) image.dataset.japaneseSrc = image.getAttribute("src");
+      image.src = locale === "en" ? "./assets/images/ui/en/" + name + ".webp" : image.dataset.japaneseSrc;
+    }
+    $("mapDestinations").querySelectorAll("a").forEach(link => {
+      const type = link.dataset.portal.replace("forest-portal--", "");
+      const destination = new URL(link.href);
+      if (destination.origin === location.origin && type !== "contact") { destination.searchParams.set("lang",locale); link.href = destination; }
+      link.querySelector("span").textContent = window.TeaMerryForestUI.label(type, link.dataset.japanese, locale);
+      const image = link.querySelector("img");
+      if (image) image.src = window.TeaMerryForestUI.image(type, image.dataset.japaneseSrc, locale);
+    });
+    $("mapStatus").textContent = mapState === "loading" ? ui.preparing : mapState === "error" ? ui.mapError : "";
+    $("drawStatus").textContent = loadFailed ? ui.error : "";
+    renderResult(); alignBranch();
+    if (embedded) window.parent.postMessage({type:"teamerry:omikuji-locale",locale},location.origin);
+  }
+  async function readEnglish() {
+    if (english) return;
+    const response = await fetch(new URL("../data/omikuji/en.json?v=2026.11.20-01", source));
+    if (!response.ok) throw new Error("English results unavailable");
+    const value = await response.json();
+    const ids = new Set(value.results?.map(result => result.resultId));
+    if (ids.size !== data.results.length || value.results.length !== data.results.length
+      || data.results.some(result => !ids.has(result.resultId)) || value.results.some(result => ["title","main","item","quip","rank"].some(key => typeof result[key] !== "string"))
+      || value.secondQuips?.length !== SECOND_QUIPS.length || value.secondQuips.some(text => typeof text !== "string")) throw new Error("Invalid English results");
+    english = value;
+  }
+  async function changeLocale(next) {
+    if (localeLoading || drawing || !config.availableLocales.includes(next)) return;
+    localeLoading = true; $("languageSelect").disabled = true; $("drawButton").disabled = true;
+    $("localeStatus").textContent = "";
+    const scroll = window.scrollY;
+    try {
+      if (next === "en") await readEnglish();
+      locale = next; loadFailed = false; applyLocale();
+      $("retryLoad").hidden = true;
+      // A failed initial English load has not created an entry fairy yet.
+      if (!activeFairy) entry();
+      const url = new URL(location.href); url.searchParams.set("lang",locale); history.replaceState(null,"",url);
+      try { localStorage.setItem("teaMerryOmikujiLocale",locale); } catch {}
+      window.scrollTo(0,scroll);
+    } catch (error) {
+      $("localeStatus").textContent = ui.languageError;
+      $("languageSelect").value = locale; console.warn(error.message);
+    } finally { localeLoading = false; $("languageSelect").disabled = false; $("drawButton").disabled = drawing || !data; }
+  }
   function alignBranch() {
     if (!$("resultView").hidden) $("resultView").style.setProperty("--branch-y", document.body.offsetHeight * .2 + "px");
   }
@@ -78,6 +183,7 @@
   function entry() {
     if (!config || !data) return;
     drawing = false; pending = null; remaining = 0;
+    currentResult = null;
     clearTimeout(drawTimer); drawTimer = 0; silence();
     quipAnimation?.cancel(); quipAnimation = null; secondQuip = ""; quipChanged = false;
     $("resultView").dataset.quipPhase = "first";
@@ -92,21 +198,14 @@
     drawTimer = 0;
     if (suspended || !pending) return;
     const result = pending;
-    $("resultTitle").textContent = result.title;
-    $("mainText").textContent = result.main;
-    $("loveLabel").textContent = ui.love;
-    $("moneyLabel").textContent = ui.money;
-    $("itemLabel").textContent = ui.item;
-    $("loveText").textContent = result.love.replace(/★/g, ui.leaf);
-    $("moneyText").textContent = result.work.replace(/★/g, ui.leaf);
-    $("itemText").textContent = result.item;
-    $("characterLine").textContent = result.quip;
-    secondQuip = selectFortune(SECOND_QUIPS);
+    currentResult = result;
+    secondQuipIndex = selectFortune(SECOND_QUIPS.map((_,index) => index));
     quipChanged = false; $("resultView").dataset.quipPhase = "first";
     $("resultCharacter").src = config.legacyCharacters[result.char];
     $("resultFairy").src = activeFairy.image;
     $("resultFairy").dataset.characterId = activeFairy.id;
     $("resultFairy").alt = activeFairy.name + "がおみくじを届けてくれました";
+    renderResult();
     $("resultView").style.setProperty("--fairy-foot", FAIRY_FEET[activeFairy.id] || .9);
     $("resultView").dataset.resultId = result.resultId;
     $("drawView").hidden = true; $("resultView").hidden = false;
@@ -115,6 +214,7 @@
     void $("resultView").offsetWidth;
     $("resultView").classList.add("is-revealing");
     drawing = false; pending = null; silence();
+    $("languageSelect").disabled = false;
     alignBranch();
     window.scrollTo(0, 0); $("resultTitle").focus({preventScroll:true});
   }
@@ -124,10 +224,11 @@
     drawTimer = setTimeout(reveal, delay);
   }
   function draw() {
-    if (drawing || !data || suspended) return;
+    if (drawing || localeLoading || !data || suspended) return;
     drawing = true; pending = selectFortune(data.results);
     hideFairy();
     $("drawButton").disabled = true;
+    $("languageSelect").disabled = true;
     $("drawStatus").textContent = "";
     $("drawButton").classList.add("is-shaking");
     silence();
@@ -148,15 +249,15 @@
     if (!suspended) { ctaObserver?.observe($("resultActions")); checkSecondQuip(); }
   }
   async function load() {
-    $("drawButton").disabled = true; $("retryLoad").hidden = true;
+    $("drawButton").disabled = true; $("retryLoad").hidden = true; $("languageSelect").disabled = true;
+    english = null;
     try {
-      const response = await fetch(new URL("../data/omikuji/config.json?v=2026.10.13-overlay-03", source));
+      const response = await fetch(new URL("../data/omikuji/config.json?v=2026.11.20-01", source));
       if (!response.ok) throw new Error("Config unavailable");
       config = await response.json();
-      const requested = new URLSearchParams(location.search).get("lang");
-      const locale = config.availableLocales.includes(requested) ? requested : config.defaultLocale;
+      locale = config.availableLocales.includes(requestedLocale) ? requestedLocale : config.defaultLocale;
       ui = config.ui[locale]; document.documentElement.lang = locale;
-      const resultResponse = await fetch(new URL("../data/omikuji/" + locale + ".json?v=2026.10.12-phase1-01", source));
+      const resultResponse = await fetch(new URL("../data/omikuji/ja.json?v=2026.10.12-phase1-01", source));
       if (!resultResponse.ok) throw new Error("Results unavailable");
       data = await resultResponse.json();
       if (!data.results?.length || data.results.some(result => !config.legacyCharacters[result.char]
@@ -165,14 +266,23 @@
       $("drawSign").src = config.assets.drawSign;
       $("drawLabel").textContent = ui.draw; $("drawButton").setAttribute("aria-label", ui.draw);
       $("againButton").setAttribute("aria-label", ui.again);
+      if (locale === "en") await readEnglish();
+      loadFailed = false; applyLocale();
+      try { localStorage.setItem("teaMerryOmikujiLocale",locale); } catch {}
       entry();
+      $("languageSelect").disabled = false;
     } catch (error) {
-      $("drawStatus").textContent = ui?.error || "おみくじの準備ができませんでした。";
+      loadFailed = true;
+      if (config && ui) applyLocale();
+      $("drawStatus").textContent = ui?.error || (requestedLocale === "en" ? "Your fortune could not be prepared. Please try again." : "おみくじの準備ができませんでした。");
+      if (requestedLocale === "en") $("retryLoad").textContent = "Try again";
       $("retryLoad").hidden = false;
+      if (config && data && sound) $("languageSelect").disabled = false;
       console.warn(error.message);
     }
   }
   $("drawButton").addEventListener("click", draw);
+  $("languageSelect").addEventListener("change", event => changeLocale(event.target.value));
   $("againButton").addEventListener("click", () => { entry(); $("drawButton").focus({preventScroll:true}); window.scrollTo(0, 0); });
   $("retryLoad").addEventListener("click", load);
   if ("IntersectionObserver" in window) {
@@ -188,10 +298,10 @@
     silence();
     mapDialog.showModal();
     if ($("mapDestinations").children.length) return;
-    $("mapStatus").textContent = "準備中…";
+    mapState = "loading"; $("mapStatus").textContent = ui.preparing;
     try {
       // Read the authoritative portal list without running Forest scripts or audio.
-      const response = await fetch(new URL("../index.html", source));
+      const response = await fetch(new URL("../forest.html", source));
       if (!response.ok) throw new Error("Map unavailable");
       const forest = new DOMParser().parseFromString(await response.text(), "text/html");
       const links = [...forest.querySelectorAll(".forest-portal, #fixedObservatoryPortal")];
@@ -202,23 +312,29 @@
         link.className = "map-destination";
         const url = new URL(portal.getAttribute("href"), response.url);
         if (!["https:", "http:"].includes(url.protocol)) continue;
+        if (url.origin === location.origin && !url.pathname.endsWith("/tea_room.html")) url.searchParams.set("lang",locale);
         link.href = url.href;
         const original = portal.querySelector("img");
         if (original) {
           const image = document.createElement("img");
-          image.src = new URL(original.getAttribute("src"), response.url).href;
+          image.dataset.japaneseSrc = new URL(original.getAttribute("src"), response.url).href;
+          const type = window.TeaMerryForestUI.key(portal);
+          image.src = new URL(window.TeaMerryForestUI.image(type, image.dataset.japaneseSrc, locale), response.url).href;
           image.alt = "";
           link.append(image);
         }
         const label = document.createElement("span");
-        label.textContent = (portal.getAttribute("aria-label") || "森の入口").replace(/へ$/, "");
+        link.dataset.portal = [...portal.classList].find(value => value.startsWith("forest-portal--")) || "";
+        link.dataset.japanese = (portal.getAttribute("aria-label") || "森の入口").replace(/へ$/, "");
+        label.textContent = window.TeaMerryForestUI.label(window.TeaMerryForestUI.key(portal), link.dataset.japanese, locale);
         link.append(label);
         fragment.append(link);
       }
       $("mapDestinations").replaceChildren(fragment);
       $("mapStatus").textContent = "";
+      mapState = "";
     } catch {
-      $("mapStatus").textContent = "案内図の行き先を読み込めませんでした。閉じて、もう一度開いてください。";
+      mapState = "error"; $("mapStatus").textContent = ui.mapError;
     }
   });
   $("closeMap").addEventListener("click", () => mapDialog.close());

@@ -47,6 +47,7 @@
       const marker = markers.children[index];
       marker.style.setProperty("--map-x", `${x / world.offsetWidth * 100}%`);
       marker.style.setProperty("--map-y", `${y / world.offsetHeight * 100}%`);
+      marker.style.setProperty("--map-ui-width", `${portal.offsetWidth / world.offsetWidth * 100}%`);
     });
   };
   // Reuse actual portal URLs and artwork instead of maintaining a second route list.
@@ -77,10 +78,49 @@
     const marker = document.createElement("span");
     marker.className = "forest-map-marker";
     marker.dataset.mapNumber = String(index + 1);
-    marker.textContent = numbers[index];
+    const mapArtwork = document.createElement("img");
+    mapArtwork.src = image.getAttribute("src");
+    mapArtwork.alt = "";
+    marker.append(mapArtwork);
+    const mapNumber = document.createElement("span");
+    mapNumber.className = "forest-map-marker-number";
+    mapNumber.textContent = numbers[index];
+    marker.append(mapNumber);
     marker.setAttribute("aria-label", `${index + 1} ${label.textContent}`);
     markers.append(marker);
   }
+  const originalLabels = mapPortals.map(portal => portal.dataset.japaneseLabel || portal.getAttribute("aria-label"));
+  function localizeMap() {
+    const ui = window.TeaMerryForestUI;
+    if (!ui) return;
+    const locale = document.documentElement.lang;
+    const english = locale === "en";
+    overlay.setAttribute("aria-label", english ? "Explore the Forest" : "森の移動");
+    mapButton.querySelector("span").textContent = english ? "Map" : "案内図";
+    mapButton.title = english ? "Forest Map" : "森の案内図";
+    stick.setAttribute("aria-label", english ? "Move around the Forest" : "森の移動スティック");
+    stick.title = english ? "Move around the Forest" : "森の移動";
+    dialog.querySelector("h2").textContent = english ? "Forest Map" : "森の案内図";
+    const close = dialog.querySelector(".forest-map-close");
+    close.title = english ? "Close" : "閉じる";
+    close.setAttribute("aria-label", close.title);
+    dialog.querySelector(".forest-map-overview").setAttribute("aria-label", english ? "Map of the Forest entrances" : "森の全体地図");
+    dialog.querySelector(".forest-map-image").alt = english ? "Forest map with seven numbered entrances. Match each number to the list below." : "夕日の映る湖と川を囲む森。左に温泉と茶房、右に洞窟と星風のテラスがあります。";
+    dialog.querySelector(".forest-map-note").textContent = english ? "Choose a numbered entrance below." : "時間とともに、森の表情が変わります。";
+    mapPortals.forEach((portal, index) => {
+      const link = destinations.children[index];
+      link.querySelector("img").src = portal.querySelector("img").src;
+      markers.children[index].querySelector("img").src = portal.querySelector("img").src;
+      link.querySelector(".forest-map-card-name").textContent = ui.label(ui.key(portal), originalLabels[index], locale).replace(/へ$/, "");
+      if (locale === "ja" && ui.key(portal) === "fortune") {
+        link.querySelector(".forest-map-card-name").replaceChildren(document.createTextNode("フォーチュン"), document.createElement("wbr"), document.createTextNode("クッキー"));
+      }
+      markers.children[index].setAttribute("aria-label", (index + 1) + " " + link.textContent);
+    });
+    updateMarkers();
+  }
+  window.addEventListener("teamerry:forest-locale", localizeMap);
+  localizeMap();
   document.body.append(dialog);
   let pointer = null;
   let frame = 0;
@@ -186,24 +226,8 @@
     const rect = dialog.getBoundingClientRect();
     if (event.target === dialog && (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom)) dialog.close();
   });
-  let originalNameCopy = null;
-  let mobileNameCopy = "";
-  const syncNameCopy = (nameOpen) => {
-    const message = document.getElementById("nameModalMessage");
-    if (!message) return;
-    if (!mobile.matches) {
-      if (originalNameCopy !== null && message.textContent === mobileNameCopy) message.innerHTML = originalNameCopy;
-      originalNameCopy = null;
-      return;
-    }
-    if (!nameOpen || document.getElementById("forestNameInput")?.hidden) return;
-    if (message.textContent !== mobileNameCopy) originalNameCopy = message.innerHTML;
-    mobileNameCopy = "呼んでほしい名前があれば教えてね。";
-    message.textContent = mobileNameCopy;
-  };
   const sync = () => {
     const nameOpen = modal && !modal.classList.contains("hidden");
-    syncNameCopy(nameOpen);
     overlay.classList.toggle("is-blocked", Boolean(nameOpen));
     if (nameOpen || !mobile.matches) stop();
     if (!mobile.matches) {

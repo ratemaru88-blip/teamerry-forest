@@ -75,6 +75,22 @@
     background: #fffefaeb; color: #233d30; border: 1px solid #fff9; border-radius: 50%;
     font: 700 14px/1 sans-serif; box-shadow: 0 1px 2px #0004;
   }
+  .forest-map-marker > img { display: none; }
+  .forest-map-marker-number { display: contents; }
+  html[lang="en"] .forest-map-marker {
+    width: clamp(26px, var(--map-ui-width), 48px); height: 32px;
+    border: 0; border-radius: 0; background: transparent; box-shadow: none;
+  }
+  html[lang="en"] .forest-map-marker > img {
+    display: block; width: 100%; height: 100%; object-fit: contain;
+    filter: drop-shadow(0 1px 2px #07180ee6);
+  }
+  html[lang="en"] .forest-map-marker-number {
+    position: absolute; top: -5px; right: -7px; display: grid; place-items: center;
+    width: 17px; height: 17px; border-radius: 50%;
+    background: #fffefa; color: #233d30; box-shadow: 0 1px 3px #0008;
+    font: 700 15px/1 sans-serif;
+  }
   .forest-map-destinations { display: grid; gap: 4px; }
   .forest-map-card {
     display: grid; grid-template-columns: 18px 42px minmax(0, 1fr);

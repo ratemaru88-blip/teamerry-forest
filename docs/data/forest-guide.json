@@ -31,7 +31,8 @@
       "trigger": "walking",
       "text": "この小道、もう少し先まで一緒に歩いてみようか。",
       "priority": 10,
-      "oncePerVisit": true
+      "oncePerVisit": true,
+      "textEn": "Shall we walk a little farther along this path together?"
     },
     {
       "id": "guide_walking_rest",
@@ -39,7 +40,8 @@
       "trigger": "walking",
       "text": "急がなくていいよ。気になる景色があったら、ひと休みしよう。",
       "priority": 10,
-      "oncePerVisit": true
+      "oncePerVisit": true,
+      "textEn": "There is no hurry. If a view catches your eye, let’s take a little break."
     },
     {
       "id": "guide_walking_acorn",
@@ -47,7 +49,8 @@
       "trigger": "walking",
       "text": "金のどんぐり、どこかに隠れているかな。一緒に探してみよう。",
       "priority": 5,
-      "oncePerVisit": true
+      "oncePerVisit": true,
+      "textEn": "Could a golden acorn be hiding nearby? Let’s look together."
     },
     {
       "id": "guide_entry",
@@ -55,7 +58,8 @@
       "trigger": "entry",
       "text": "{displayName}、こんにちは。この森はいつでも無料で遊べるよ。気が向いたときに、ふらっと来てね。",
       "priority": 100,
-      "oncePerVisit": true
+      "oncePerVisit": true,
+      "textEn": "Hello, {displayName}! This forest is always free to explore. Drop by whenever you feel like it."
     },
     {
       "id": "guide_map_hint",
@@ -64,7 +68,8 @@
       "trigger": "idle",
       "text": "どこへ行こうか迷ったら、右上の案内図を見てね。",
       "priority": 20,
-      "oncePerVisit": true
+      "oncePerVisit": true,
+      "textEn": "If you are wondering where to go, take a look at the map in the top right."
     },
     {
       "id": "guide_stroll_hint",
@@ -73,7 +78,8 @@
       "trigger": "idle",
       "text": "左下のスティックで、もう少し先まで歩いてみようか。",
       "priority": 20,
-      "oncePerVisit": true
+      "oncePerVisit": true,
+      "textEn": "Shall we walk a little farther using the stick in the bottom left?"
     },
     {
       "id": "guide_pc_sunset",
@@ -82,7 +88,8 @@
       "platform": "pc",
       "text": "この森ね、パソコンで見ると夕日の色が少しずつ変わるんだよ。",
       "priority": 10,
-      "oncePerVisit": true
+      "oncePerVisit": true,
+      "textEn": "On a computer, you can watch the sunset colors in this forest slowly change."
     },
     {
       "id": "guide_cacao_hint",
@@ -91,7 +98,8 @@
       "trigger": "idle",
       "text": "たまにカカオが、ひょこっと現れることもあるよ。",
       "priority": 5,
-      "oncePerVisit": true
+      "oncePerVisit": true,
+      "textEn": "Sometimes Cacao pops out to say hello, too."
     },
     {
       "id": "guide_observatory",
@@ -100,7 +108,8 @@
       "targetArea": "observatory",
       "text": "星風テラスでは、ボトルメールや願い星を楽しめるよ。",
       "priority": 30,
-      "oncePerVisit": true
+      "oncePerVisit": true,
+      "textEn": "At Starwind Terrace, you can enjoy bottle mail and wish stars."
     },
     {
       "id": "guide_omikuji",
@@ -109,7 +118,8 @@
       "targetArea": "shrine",
       "text": "今日のおみくじ、引いてみる？",
       "priority": 30,
-      "oncePerVisit": true
+      "oncePerVisit": true,
+      "textEn": "Would you like to draw your forest fortune today?"
     },
     {
       "id": "guide_game",
@@ -118,7 +128,8 @@
       "targetArea": "game",
       "text": "雫ゲームの赤い毒キノコには気をつけてね。",
       "priority": 30,
-      "oncePerVisit": true
+      "oncePerVisit": true,
+      "textEn": "Watch out for the red poisonous mushrooms in the Forest Dew Game."
     },
     {
       "id": "guide_quiet",
@@ -126,7 +137,8 @@
       "trigger": "idle",
       "text": "今日はずいぶん静かだね。少しだけ、森の音を聞いていこうか。",
       "priority": 10,
-      "oncePerVisit": true
+      "oncePerVisit": true,
+      "textEn": "It is so peaceful today. Shall we listen to the sounds of the forest for a while?"
     },
     {
       "id": "guide_acorn",
@@ -134,7 +146,8 @@
       "trigger": "idle",
       "text": "金のどんぐりを見つけたら触ってみてね。森の小さな出来事に会えるよ。",
       "priority": 10,
-      "oncePerVisit": true
+      "oncePerVisit": true,
+      "textEn": "If you find a golden acorn, give it a tap. A little forest surprise awaits."
     }
   ]
 }

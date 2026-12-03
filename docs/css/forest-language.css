@@ -1,0 +1,5 @@
+.forest-language{position:fixed;top:8px;right:8px;z-index:10000;display:flex;gap:4px;padding:4px;border-radius:10px;background:rgba(23,31,24,.82)}.forest-language button{font:14px system-ui,sans-serif;min-height:36px;padding:4px 10px;color:#fff3d8;border:1px solid #a68c57;background:transparent;border-radius:6px;cursor:pointer}.forest-language button[aria-pressed=true]{background:#f4e1b5;color:#34291b}.forest-language button:focus-visible{outline:2px solid white;outline-offset:2px}
+
+.forest-language--forest{left:8px;right:auto}
+
+html.is-profile-open .forest-language{display:none}

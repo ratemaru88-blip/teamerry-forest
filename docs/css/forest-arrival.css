@@ -1,0 +1,6 @@
+html[data-forest-arrival]::after { content: ""; position: fixed; inset: 0; z-index: 2147483647; background: #fff; }
+.forest-arrival-mist { position: fixed; inset: 0; z-index: 2147483646; pointer-events: none; overflow: hidden; }
+.forest-arrival-mist span { position: absolute; inset: -3%; }
+.forest-arrival-veil { background: white; }
+.forest-arrival-near { background: radial-gradient(ellipse at 28% 70%, white, rgba(255,255,255,.2) 72%, transparent); }
+.forest-arrival-far { background: radial-gradient(ellipse at 74% 30%, white, rgba(255,255,255,.3) 70%, transparent); }

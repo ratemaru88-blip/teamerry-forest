@@ -1,0 +1,5 @@
+/* Keep each entrance's existing center and hit box when artwork ratios differ. */
+.forest-portal[data-english-ui] { aspect-ratio: var(--ui-aspect); }
+.forest-portal[data-english-ui] > img { width: 100%; height: 100%; object-fit: contain; }
+/* The supplied English onsen sign is horizontal; widen only this locale. */
+.forest-portal--onsen[data-english-ui] { --portal-size: 180px; left: 178px; top: 720px; aspect-ratio: 3 / 1; }

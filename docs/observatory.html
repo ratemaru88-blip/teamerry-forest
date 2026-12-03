@@ -1,6 +1,7 @@
 <!DOCTYPE html>
-<html lang="ja">
+<html lang="ja" translate="no">
 <head>
+    <meta name="google" content="notranslate">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -11,6 +12,10 @@
     <link href="https://fonts.googleapis.com/css2?family=Kiwi+Maru:wght@400;500&family=Yomogi&family=Zen+Kurenaido&display=swap" rel="stylesheet">
     <link rel="icon" href="./assets/icons/favicon.ico">
     <link rel="stylesheet" href="./css/observatory.css?v=2026.10.07-day-actions">
+    <link rel="stylesheet" href="./css/observatory-localization.css?v=20261129">
+    <link rel="stylesheet" href="./css/hokkori-english.css?v=20261130">
+    <link rel="stylesheet" href="./css/integration-artwork.css?v=20261130">
+  <link rel="stylesheet" href="./css/forest-language.css?v=20261130">
 </head>
 
 <body>
@@ -293,7 +298,7 @@
                         aria-labelledby="bottlePrivacyTitle">
 
                         <p
-                            id="bottlePrivacyTitle"
+                            id="bottlePrivacyTitle" data-lill-text-id="ui:html:9089"
                             class="bottle-privacy-title">
 
                             選んでください。
@@ -305,8 +310,8 @@
                             class="bottle-privacy-choice"
                             data-bottle-public="true">
 
-                            <span>森の掲示板に貼ってもいいよ。</span>
-                            <small>今日のほっこりに選ばれることがあります。</small>
+                            <span data-lill-text-id="ui:html:9392">森の掲示板に貼ってもいいよ。</span>
+                            <small data-lill-text-id="ui:html:9450">今日のほっこりに選ばれることがあります。</small>
 
                         </button>
 
@@ -315,15 +320,15 @@
                             class="bottle-privacy-choice"
                             data-bottle-public="false">
 
-                            <span>ただの独り言。</span>
-                            <small>森にひっそり流します。</small>
+                            <span data-lill-text-id="ui:html:9747">ただの独り言。</span>
+                            <small data-lill-text-id="ui:html:9798">森にひっそり流します。</small>
 
                         </button>
 
                         <button
                             type="button"
                             class="bottle-privacy-cancel"
-                            data-bottle-privacy-cancel>
+                            data-bottle-privacy-cancel data-lill-text-id="ui:html:10048">
 
                             やっぱりやめる
 
@@ -390,7 +395,7 @@
                         aria-labelledby="wishPrivacyTitle">
 
                         <p
-                            id="wishPrivacyTitle"
+                            id="wishPrivacyTitle" data-lill-text-id="ui:html:11935"
                             class="wish-privacy-title">
 
                             願い星をどう届けますか？
@@ -400,7 +405,7 @@
                         <button
                             type="button"
                             class="wish-privacy-choice"
-                            data-wish-public="true">
+                            data-wish-public="true" data-lill-text-id="ui:html:12200">
 
                             掲示板に表示してもいい。
 
@@ -409,7 +414,7 @@
                         <button
                             type="button"
                             class="wish-privacy-choice"
-                            data-wish-public="false">
+                            data-wish-public="false" data-lill-text-id="ui:html:12471">
 
                             ただ夜空にとばす
 
@@ -418,7 +423,7 @@
                         <button
                             type="button"
                             class="wish-privacy-cancel"
-                            data-wish-privacy-cancel>
+                            data-wish-privacy-cancel data-lill-text-id="ui:html:12738">
 
                             やめる
 
@@ -560,13 +565,20 @@
 
     <audio id="observatoryBgmAudio" preload="auto" loop aria-hidden="true"></audio>
 
-    <script src="./js/dialogueEngine.js?v=2026.07.18-hotspot-map"></script>
+    <script src="./js/forest-ui-images.js?v=20261129"></script>
+    <script src="./js/lill-localization-data.js?v=20261129"></script>
+    <script src="./js/observatory-localization.js?v=20261129"></script>
+    <script src="./js/dialogueEngine.js?v=20261129-lill-locale"></script>
     <script src="./today-hokkori.js?v=2026.07.18-hotspot-map"></script>
     <link rel="stylesheet" href="./css/submissions.css?v=20261008">
     <script src="./js/submission-config.js?v=20261008"></script>
-    <script src="./js/submissions.js?v=20261008"></script>
-    <script src="./observatory.js?v=2026.10.08-submissions"></script>
+    <script src="./js/submissions.js?v=20261129-lill-locale"></script>
+    <script src="./js/wish-english.js?v=20261130"></script>
+    <script src="./js/bottle-english.js?v=20261130"></script>
+    <script src="./js/integration-artwork.js?v=20261130"></script>
+    <script src="./observatory.js?v=20261129-lill-locale"></script>
     <script src="./js/build-info-badge.js?v=2026.07.18-hotspot-map"></script>
 
+    <script src="./js/forest-language.js?v=20261130"></script>
 </body>
 </html>

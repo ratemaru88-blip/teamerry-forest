@@ -1,0 +1,212 @@
+{
+  "locale": "en",
+  "sourceFile": "TeaMerry_森のおみくじ_日英対訳25種_改訂版_20261120.xlsx",
+  "sourceSheet": "25種 日英確定案",
+  "results": [
+    {
+      "resultId": "forest-fortune-01",
+      "rank": "Excellent Luck",
+      "title": "Cozy Day",
+      "main": "Just as you wrap both hands around a warm drink, a quiet warmth gathers around you today. Every conversation will come together softly, on the other side of the steam.",
+      "item": "Green keychain strap",
+      "quip": "Too much warmth or caffeine? Better be careful."
+    },
+    {
+      "resultId": "forest-fortune-02",
+      "rank": "Excellent Luck",
+      "title": "Lucky Drops",
+      "main": "Little \"thank yous\" add up, and by afternoon, you might just see a rainbow.\nCatch every little droplet without letting a single one slip away.",
+      "item": "Three-color ballpoint pen",
+      "quip": "A day wrapped in kindness. Don't forget to say thank you."
+    },
+    {
+      "resultId": "forest-fortune-03",
+      "rank": "Excellent Luck",
+      "title": "Forest Magic",
+      "main": "The fog is lifting, and sunlight is breaking through.\nIt feels like nothing but good things are waiting for you.\nTake a deep breath of the forest air. Now, take a step forward.",
+      "item": "New Sneakers",
+      "quip": "I have a feeling something good is going to happen. I can't wait!"
+    },
+    {
+      "resultId": "forest-fortune-04",
+      "rank": "Excellent Luck",
+      "title": "Smile Power",
+      "main": "You wake up feeling refreshed. Something good might happen today.\nSay hello to yourself in the mirror. Your hair is still a mess from sleeping.\nBut even that messy-haired version of you is pretty lovable.",
+      "item": "Hand Mirror",
+      "quip": "Mirror image or not, that smile is still yours. So cute!"
+    },
+    {
+      "resultId": "forest-fortune-05",
+      "rank": "Excellent Luck",
+      "title": "Soft Surroundings",
+      "main": "Today, you're as soft and fluffy as a freshly baked baguette.\nThere's no need to push yourself. Today, you may find yourself noticing the kindness all around you.\nEnjoy a warm cup of tea, and be a little kinder to yourself, too.",
+      "item": "Tumbler",
+      "quip": "Soft? Have you ever tried biting into the crust?"
+    },
+    {
+      "resultId": "forest-fortune-06",
+      "rank": "Excellent Luck",
+      "title": "Quiet Moments",
+      "main": "The wind chime does not ring. And yet, deep in your ears, something is sounding, softly. If you can hear it — that is today's fortune.",
+      "item": "Forest-scented bath salts",
+      "quip": "So quiet you can almost hear the peace. I like it."
+    },
+    {
+      "resultId": "forest-fortune-07",
+      "rank": "Very Good Luck",
+      "title": "Mellow Mood",
+      "main": "When someone is talking, a few extra nods might bring you good luck.\nJust nodding quietly can make a conversation feel a little warmer.\nAt the bottom of your cup, a little happiness is quietly waiting.",
+      "item": "Fleece-Lined Slippers",
+      "quip": "Be kind to others. Be kind to yourself. That's what matters most."
+    },
+    {
+      "resultId": "forest-fortune-08",
+      "rank": "Very Good Luck",
+      "title": "Sleepy Morning",
+      "main": "You couldn't get up this morning, and you're annoyed at yourself. But if you were laughing in your dream, that's enough. Just keep laughing where the dream left off.",
+      "item": "Body pillow",
+      "quip": "You look tired. How about a nice cup of tea?"
+    },
+    {
+      "resultId": "forest-fortune-09",
+      "rank": "Very Good Luck",
+      "title": "Autumn Whisper",
+      "main": "As if someone forgot to send a letter, words are scattered at your feet.\nAnd you're probably the one who will pick them up and read them.",
+      "item": "Ocarina",
+      "quip": "Taking your time can lead to new discoveries."
+    },
+    {
+      "resultId": "forest-fortune-10",
+      "rank": "Very Good Luck",
+      "title": "Gentle Breeze",
+      "main": "Today, a gentle breeze gives you a little push forward.\nEven when things don't go as planned, it feels like the air itself is on your side.\nThe more care you put into the little things, the more quietly your luck begins to grow.",
+      "item": "Wind Chime",
+      "quip": "You're doing just fine. Keep going just as you are."
+    },
+    {
+      "resultId": "forest-fortune-11",
+      "rank": "Good Luck",
+      "title": "Fluffy Day",
+      "main": "Someone's laughter softens you, all of a sudden. No need to force a cheer — your spirits rise on their own, like steam. Today, it's better to do the laughing than to be laughed at.",
+      "item": "Handheld massager",
+      "quip": "Every laugh line is a little sign of good luck!"
+    },
+    {
+      "resultId": "forest-fortune-12",
+      "rank": "Good Luck",
+      "title": "Lucky Clover",
+      "main": "You found a four-leaf clover!\nWait... there are seven of them?!\nIs this incredibly lucky, or a little ominous? Hard to tell.",
+      "item": "Plant Encyclopedia",
+      "quip": "Seven four-leaf clovers? Heh heh... Finding a seven-leaf or eight-leaf clover might be even scarier!"
+    },
+    {
+      "resultId": "forest-fortune-13",
+      "rank": "Good Luck",
+      "title": "Happy Accident",
+      "main": "Oops! Your cookie accidentally falls into your milk.\nYou think you've made a mistake, but it turns out to be a surprisingly perfect match.\nSometimes, unexpected discoveries come from little mistakes.",
+      "item": "Doughnut",
+      "quip": "You call that a mistake? I do it every morning."
+    },
+    {
+      "resultId": "forest-fortune-14",
+      "rank": "Good Luck",
+      "title": "Almost Lucky",
+      "main": "Something good seems about to happen — and somehow you trip on the way. But in that stumble, a new discovery is waiting. Not a bad day. Probably.",
+      "item": "Claw machine game",
+      "quip": "Well, at least you got a funny story out of it!"
+    },
+    {
+      "resultId": "forest-fortune-15",
+      "rank": "Very Good Luck",
+      "title": "Full Speed",
+      "main": "You poured too much hot water, and the flavor has entered unknown territory. Sweet? Bitter? Even you can't tell. Today, you are probably a bit like that.",
+      "item": "Yogurt pudding",
+      "quip": "Yogurt pudding: sweet or tangy? One spoonful at a time!"
+    },
+    {
+      "resultId": "forest-fortune-16",
+      "rank": "Good Luck",
+      "title": "Sweet Parade",
+      "main": "A day when every cake you eat resets your fortune. Eat too many, and your luck goes over its calorie limit. Keep the sweetness moderate — and take a bite of reality, too.",
+      "item": "Golden Spoon",
+      "quip": "Dessert goes to a separate stomach. Zero calories, too... really?"
+    },
+    {
+      "resultId": "forest-fortune-17",
+      "rank": "Good Luck",
+      "title": "Take a Look",
+      "main": "It's okay to compromise. It's okay to stop for a while.\nIt just means you're taking the time to look around you.\nAlways trying to reach higher can be exhausting.",
+      "item": "Hourglass",
+      "quip": "Put on your comfy flat shoes and go for a little walk today. Look how beautiful the greenery is!"
+    },
+    {
+      "resultId": "forest-fortune-18",
+      "rank": "Good Luck",
+      "title": "Floating Mood",
+      "main": "Your fortune floated away and vanished.\nAll that remained in your palm was a tiny feather.\nToday is a day to enjoy not knowing what comes next.",
+      "item": "Mystery Novel",
+      "quip": "Every clue must lead somewhere... right?"
+    },
+    {
+      "resultId": "forest-fortune-19",
+      "rank": "Good Luck",
+      "title": "Soft Rain",
+      "main": "The sound tapping at the window calls up an old memory. Almost remembered, never quite — and meanwhile, quietly, your tea goes cold.",
+      "item": "White stapler",
+      "quip": "Beautifully poetic. I understood absolutely none of it."
+    },
+    {
+      "resultId": "forest-fortune-20",
+      "rank": "A Little Luck",
+      "title": "Floating Tea",
+      "main": "Your thoughts are currently floating in mid-air. Stay calm. Settle in slowly, and little by little, the flavor will come out.",
+      "item": "Memory-foam cushion",
+      "quip": "Keep your feet firmly on the ground. Stay grounded."
+    },
+    {
+      "resultId": "forest-fortune-21",
+      "rank": "A Little Luck",
+      "title": "Misty Morning",
+      "main": "Everything looks a little hazy today. There’s no need to rush; the path is still hidden in the mist. Every small step counts as part of the journey.",
+      "item": "Exercise ball",
+      "quip": "The fog clears one little step at a time, apparently."
+    },
+    {
+      "resultId": "forest-fortune-22",
+      "rank": "A Little Luck",
+      "title": "Lukewarm Day",
+      "main": "Today is a day for warming up again. Like lukewarm tea, your heart slowly loosens and unwinds. No need to rush — the flavor arrives a little later.",
+      "item": "Stretchy Cheese",
+      "quip": "Take your time. Even tea needs a moment to steep."
+    },
+    {
+      "resultId": "forest-fortune-23",
+      "rank": "Luck Is Coming",
+      "title": "Little Comfort",
+      "main": "Even on a busy day, leave yourself enough room for one quiet sip. It can change the whole mood. Today, daydreaming might be your most important task.",
+      "item": "Spicy instant noodles",
+      "quip": "Deep breath. Doing absolutely nothing counts sometimes."
+    },
+    {
+      "resultId": "forest-fortune-24",
+      "rank": "Bad Luck",
+      "title": "Caffeine Overload",
+      "main": "You thought you could handle a third cup. Now your heart is dancing a little too much. Take a deep breath, and drink some water.",
+      "item": "Warm Milk",
+      "quip": "Feeling lucky? That might just be the caffeine talking!"
+    },
+    {
+      "resultId": "forest-fortune-25",
+      "rank": "Bad Luck",
+      "title": "Steam Trouble",
+      "main": "Your excitement is up — careful not to talk too much. You're giving off more steam than the tea is. Have a cup, and settle down.",
+      "item": "Lavender tea",
+      "quip": "You’re all steamed up. Everyone else has cooled down!"
+    }
+  ],
+  "secondQuips": [
+    "Wanna draw another fortune? It's not like you get a new future with every one!",
+    "Keep trying till you get a good one. Why not?",
+    "Go ahead, try as many times as you like! They say you make your own destiny... At least, I think someone said that."
+  ]
+}

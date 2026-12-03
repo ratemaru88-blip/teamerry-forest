@@ -241,3 +241,7 @@ body.is-ledger-transition::before {
     width: 24%;
   }
 }
+
+@media (min-width: 769px) {
+  html[lang="en"] .elder-bubble { width: 30%; right: 35%; }
+}

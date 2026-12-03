@@ -188,6 +188,25 @@
     saveForestNameButton.disabled = !canSave;
   }
 
+  function localizeNameModal() {
+    if (!nameModal || (nameModal.dataset.storyStep && nameModal.dataset.storyStep !== "name")) return;
+    const requested = new URLSearchParams(location.search).get("lang");
+    const english = (requested === "en" || (requested !== "ja" && getStoredItem("teaMerryOmikujiLocale") === "en"));
+    const returning = nameModal.dataset.mode === "confirm";
+    document.getElementById("nameModalTitle").textContent = english
+      ? (returning ? "Welcome back to TeaMerry." : "Welcome to TeaMerry.")
+      : (returning ? "おかえりなさい、TeaMerryへ。" : "ようこそ、TeaMerryへ。");
+    document.getElementById("nameModalMessage").textContent = english
+      ? "What would you like me to call you?" : "呼んでほしい名前があれば教えてね。";
+    saveForestNameButton.textContent = english ? "Use this name" : "この名前で決まり";
+    reuseForestNameButton.textContent = english ? "Keep my previous name" : "前回の呼び名のまま";
+    skipForestNameButton.textContent = english ? "Continue as a visitor" : "おさんぽさんで進む";
+    const mintImage = nameModal.querySelector(".tm-mint");
+    if (mintImage) mintImage.alt = english ? "Mint" : "ミント";
+    forestNameInput.setAttribute("aria-label", english ? "Your name" : "呼び名");
+  }
+  window.addEventListener("teamerry:forest-locale", localizeNameModal);
+
   function setNameModalMode(mode) {
     const hasStoredName = Boolean(getStoredItem(TM_NAME_DONE_KEY));
     const isConfirmMode = mode === "confirm" && hasStoredName;
@@ -242,6 +261,7 @@
       document.getElementById("nameModalMessage").textContent =
         "呼んでほしい名前があれば教えてね。";
     }
+    localizeNameModal();
     nameModal.classList.remove("hidden");
     window.setTimeout(placeCaretAtNameEnd, 80);
   }
@@ -2671,7 +2691,10 @@
     });
 
     const video = document.createElement("video");
-    video.src = "./assets/images/yunokaori/yunokaori_opening_pc.webm";
+    const english = window.TeaMerryForestUI?.readLocale() === "en";
+    video.src = english
+      ? "./assets/images/yunokaori/yunokaori_eng/Webp/yunokaori_opening_pc_eng.webm"
+      : "./assets/images/yunokaori/yunokaori_opening_pc.webm";
     video.autoplay = true;
     video.controls = false;
     video.loop = false;
@@ -2693,7 +2716,15 @@
       window.location.href = destination || "./yunokaori.html";
     };
 
-    video.addEventListener("ended", goToYunokaori, { once: true });
+    video.addEventListener("ended", () => {
+      if (english) {
+        const next = new URL(destination || "./yunokaori.html", location.href);
+        next.searchParams.set("lang", "en");
+        next.searchParams.set("opening", "done");
+        destination = next.href;
+      }
+      goToYunokaori();
+    }, { once: true });
     video.addEventListener("error", goToYunokaori, { once: true });
     overlay.appendChild(video);
     document.body.appendChild(overlay);

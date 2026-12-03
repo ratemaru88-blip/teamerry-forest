@@ -12,7 +12,7 @@ function getForestDisplayName() {
 
 function updateWriterNames() {
   document.querySelectorAll("#writerName, #bottleWriterName, #wishWriterName, .writer-name").forEach((element) => {
-    element.textContent = getForestDisplayName();
+    window.TeaMerryLillLocale.writerName(element, getForestDisplayName());
   });
 }
 
@@ -23,6 +23,7 @@ window.TeaMerryForestName = {
 window.getForestDisplayName = getForestDisplayName;
 
 document.addEventListener("DOMContentLoaded", () => {
+  const lillLocale = window.TeaMerryLillLocale;
   const feedbackParams = new URLSearchParams(location.search);
   const musicalFeedback = feedbackParams.get("feedback") === "musical_feedback"
     && feedbackParams.get("work") === "boku-no-takaramono"
@@ -289,25 +290,26 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     if (typeof window.pickCharacterDialogue !== "function") {
-      fairyBalloon.textContent = selectedMessage;
+      showLillSpeech(selectedMessage, `code:selectedMessage:${isNight ? "night" : "day"}`);
       return;
     }
 
     try {
-      const dialogueText = await window.pickCharacterDialogue({
+      const dialogue = await window.pickCharacterDialogue({
         character: "リル",
         place: "星風テラス",
         section: "導入",
         conditionTags: ["入室", isNight ? "夜" : "昼"],
-        time: isNight ? "夜" : "昼"
+        time: isNight ? "夜" : "昼",
+        returnDialogue: true
       });
       if (!lillReactionState && !feedbackFinished) {
-        fairyBalloon.textContent = dialogueText || selectedMessage;
+        showLillSpeech(dialogue?.text || selectedMessage, dialogue?.id || `code:selectedMessage:${isNight ? "night" : "day"}`);
       }
     } catch (error) {
       console.warn("[TeaMerry Observatory] Dialogue Engine character dialogue failed:", error);
       if (!lillReactionState && !feedbackFinished) {
-        fairyBalloon.textContent = selectedMessage;
+        showLillSpeech(selectedMessage, `code:selectedMessage:${isNight ? "night" : "day"}`);
       }
     }
   }
@@ -423,9 +425,9 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   }
 
-  function showLillSpeech(message) {
+  function showLillSpeech(message, id) {
     if (fairyBalloon && message) {
-      fairyBalloon.textContent = message;
+      lillLocale.set(fairyBalloon, id, message);
     }
   }
 
@@ -502,7 +504,7 @@ document.addEventListener("DOMContentLoaded", () => {
       lines: [...selected.lines],
     };
     [fairyImage, fairyBalloon].forEach(element => element?.classList.add("is-reaction-active"));
-    showLillSpeech(lillReactionState.lines[0]);
+    showLillSpeech(lillReactionState.lines[0], `${lillReactionState.setId}#line1`);
     return true;
   }
 
@@ -519,7 +521,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const nextIndex = lillReactionState.currentIndex + 1;
     if (nextIndex < lillReactionState.lines.length) {
       lillReactionState.currentIndex = nextIndex;
-      showLillSpeech(lillReactionState.lines[nextIndex]);
+      showLillSpeech(lillReactionState.lines[nextIndex], `${lillReactionState.setId}#line${nextIndex + 1}`);
       return true;
     }
 
@@ -538,7 +540,7 @@ document.addEventListener("DOMContentLoaded", () => {
       if (feedbackFinished) return;
       feedbackFinished = true;
       if (bottleFlushVideo) bottleFlushVideo.pause();
-      fairyBalloon.textContent = "大切に読ませていただきます。";
+      showLillSpeech("大切に読ませていただきます。", "code:musicalFeedback.thanks");
       window.setTimeout(() => location.assign(new URL("./musical/boku-no-takaramono/pair-preview.html", location.href)), 3500);
       return;
     }
@@ -582,7 +584,8 @@ document.addEventListener("DOMContentLoaded", () => {
       .filter((message) => message.enabled && message.text);
   }
 
-  async function loadWishHokkoriMessages() {
+  async function loadWishHokkoriMessages(forceJapanese = false) {
+    if (!forceJapanese && window.TeaMerryWishEnglish.isEnglish()) return window.TeaMerryWishEnglish.load();
     if (!wishHokkoriMessagesPromise) {
       wishHokkoriMessagesPromise = fetch(wishStarTsvPath)
         .then((response) => {
@@ -711,12 +714,12 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     window.clearTimeout(showLilDriftBottleArrivalMessage.timer);
-    const previousMessage = fairyBalloon.textContent || selectedMessage;
-    fairyBalloon.textContent = driftBottleArrivalText;
+    const previousMessage = lillLocale.capture(fairyBalloon);
+    showLillSpeech(driftBottleArrivalText, "code:driftBottleArrivalText");
 
     showLilDriftBottleArrivalMessage.timer = window.setTimeout(() => {
-      if (!lillReactionState && fairyBalloon.textContent === driftBottleArrivalText) {
-        fairyBalloon.textContent = previousMessage || selectedMessage;
+      if (!lillReactionState && fairyBalloon.dataset.lillTextId === "code:driftBottleArrivalText") {
+        lillLocale.restore(fairyBalloon, previousMessage);
       }
     }, 4600);
   }
@@ -931,6 +934,7 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   function renderDriftBottleLetterBody(message = {}) {
+    if (window.TeaMerryWishEnglish.renderEnglish(message, driftBottleBody)) return;
     if (!driftBottleBody) {
       return;
     }
@@ -990,6 +994,7 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   function fitDriftBottleLetterToPaper() {
+    if (driftBottleBody?.classList.contains("wish-english-body")) return;
     if (!driftBottleBody) {
       return;
     }
@@ -1076,6 +1081,7 @@ document.addEventListener("DOMContentLoaded", () => {
       driftBottleSender.textContent = `${message.displayName || "おさんぽさん"}より`;
     }
 
+    window.TeaMerryWishEnglish.decorateModal(message);
     renderDriftBottleLetterBody(message);
 
     window.clearTimeout(driftBottleModalCloseTimer);
@@ -1106,6 +1112,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     openDriftBottleMessage.current = {
+      ...(message.recordType === "editorial-fiction" ? message : {}),
       id: String(message.id || "").trim(),
       displayName: String(message.displayName || "おさんぽさん").trim() || "おさんぽさん",
       text: String(message.text || "").trim(),
@@ -1273,6 +1280,7 @@ document.addEventListener("DOMContentLoaded", () => {
     sender.className = "hokkori-letter__sender";
     sender.textContent = `${item.displayName || "おさんぽさん"}より`;
 
+    window.TeaMerryBottleEnglish.decorateLetter(item, button, body, sender);
     button.append(body, sender);
     button.addEventListener("click", () => openHokkoriBottleMessage(item, button));
     return button;
@@ -1315,25 +1323,30 @@ document.addEventListener("DOMContentLoaded", () => {
     body.className = "wish-hokkori-star__body";
     body.textContent = preview;
 
+    window.TeaMerryWishEnglish.decorateStar(item, button, body);
     button.append(name, body);
     button.addEventListener("click", () => openHokkoriBottleMessage(item, button));
     return button;
   }
 
   async function renderWishHokkoriStars(targetDate) {
+    const requestId = renderWishHokkoriStars.requestId = (renderWishHokkoriStars.requestId || 0) + 1;
     if (!wishHokkoriStars) {
       return;
     }
 
     wishHokkoriStars.textContent = "";
 
-    const messages = pickDailyWishHokkoriMessages(await loadWishHokkoriMessages(), targetDate || new Date());
+    const messages = pickDailyWishHokkoriMessages(await loadWishHokkoriMessages(), targetDate || window.TeaMerryWishEnglish.dateOverride() || new Date());
+    if (requestId !== renderWishHokkoriStars.requestId) return;
+    wishHokkoriStars.textContent = "";
     messages.forEach((message, index) => {
       wishHokkoriStars.appendChild(createWishHokkoriStarButton(message, index));
     });
   }
 
   async function renderTodayHokkoriBoard(targetDate) {
+    const requestId = renderTodayHokkoriBoard.requestId = (renderTodayHokkoriBoard.requestId || 0) + 1;
     if (!hokkoriBoardLetters || !bottleHokkoriView) {
       return null;
     }
@@ -1344,10 +1357,12 @@ document.addEventListener("DOMContentLoaded", () => {
       return null;
     }
 
-    const rawMessages = await loadDriftBottleRawMessages();
+    const rawMessages = window.TeaMerryBottleEnglish.isEnglish() ? await window.TeaMerryBottleEnglish.load() : await loadDriftBottleRawMessages();
+    if (requestId !== renderTodayHokkoriBoard.requestId) return null;
 
     try {
-      const result = window.TeaMerryTodayHokkori.getTodayHokkori(rawMessages, targetDate || new Date());
+      const result = window.TeaMerryTodayHokkori.getTodayHokkori(rawMessages, targetDate || window.TeaMerryBottleEnglish.dateOverride() || new Date());
+      window.TeaMerryBottleEnglish.decorateResult(result);
       hokkoriBoardLetters.textContent = "";
       result.items.forEach((item, index) => {
         hokkoriBoardLetters.appendChild(createHokkoriLetterButton(item, index));
@@ -1433,7 +1448,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   [bottleWriterName, wishWriterName].forEach((element) => {
     if (element) {
-      element.textContent = getObservatoryDisplayName();
+      window.TeaMerryLillLocale.writerName(element, getObservatoryDisplayName());
     }
   });
 
@@ -1661,7 +1676,18 @@ document.addEventListener("DOMContentLoaded", () => {
     restoreVideoReturnFocus();
   }
 
+  bottleMessageInput?.addEventListener("input", () => bottleMessageInput.setCustomValidity(""));
+
   function openBottlePrivacyModal() {
+    const message = bottleMessageInput?.value || "";
+    if (!message.trim() || message.length > 300) {
+      const japanese = "本文を1〜300文字で入力してください。";
+      bottleMessageInput?.setCustomValidity(lillLocale.text("ui:submissions:1", japanese));
+      bottleMessageInput?.reportValidity();
+      bottleMessageInput?.focus();
+      return;
+    }
+    bottleMessageInput.setCustomValidity("");
     if (!bottlePrivacyModal) {
       startBottleFlush();
       return;
@@ -1700,7 +1726,7 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   function saveBottleMessage(isPublic) {
-    const senderName = (bottleWriterName && bottleWriterName.textContent.trim()) || "おさんぽさん";
+    const senderName = (bottleWriterName && (bottleWriterName.dataset.writerName || bottleWriterName.textContent).trim()) || "おさんぽさん";
     const entry = {
       text: bottleMessageInput ? bottleMessageInput.value : "",
       public: isPublic,
@@ -1741,7 +1767,7 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   function saveWishMessage(isPublic) {
-    const senderName = (wishWriterName && wishWriterName.textContent.trim()) || "おさんぽさん";
+    const senderName = (wishWriterName && (wishWriterName.dataset.writerName || wishWriterName.textContent).trim()) || "おさんぽさん";
     const entry = {
       text: wishMessageInput ? wishMessageInput.value : "",
       public: isPublic,
@@ -1785,7 +1811,7 @@ document.addEventListener("DOMContentLoaded", () => {
       return;
     }
 
-    bottleLimitMessage.textContent = bottleLimitText;
+    lillLocale.set(bottleLimitMessage, "ui:bottleLimitText", bottleLimitText);
     bottleLimitMessage.classList.add("is-visible");
     window.clearTimeout(showBottleLimitMessage.timer);
     showBottleLimitMessage.timer = window.setTimeout(hideBottleLimitMessage, 5200);
@@ -1923,7 +1949,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     if (lanternMessage) {
-      lanternMessage.innerHTML = lantern.message;
+      lillLocale.set(lanternMessage, `code:wishLanternTypes[${wishLanternTypes.indexOf(lantern)}].message`, lantern.message, true);
     }
 
     if (scene) {
@@ -2089,18 +2115,19 @@ document.addEventListener("DOMContentLoaded", () => {
     const disabled = controls.map((control) => control.disabled);
     submissionPending = true; input.readOnly = true;
     controls.forEach((control) => { control.disabled = true; });
-    status.textContent = "送信中…";
+    lillLocale.set(status, "ui:recordSubmission:9", "送信中…");
     try {
-      const name = type === "musical_feedback" ? getMusicalFeedbackName() : (writer && writer.textContent.trim()) || "";
+      const name = type === "musical_feedback" ? getMusicalFeedbackName() : (writer && (writer.dataset.writerName || writer.textContent).trim()) || "";
       await window.TeaMerrySubmissions.send(type, name, input.value, type === "musical_feedback" ? "boku-no-takaramono" : undefined);
-      status.textContent = "";
+      lillLocale.set(status, null, "");
       if (type !== "musical_feedback") window.TeaMerrySubmissions.notice(type === "bottle_mail"
         ? "ボトルメール、ちゃんと届いたよ。大切に読ませていただきます。"
-        : "願い星、ちゃんと届いたよ。大切に読ませていただきます。");
+        : "願い星、ちゃんと届いたよ。大切に読ませていただきます。",
+        type === "bottle_mail" ? "ui:recordSubmission:10" : "ui:recordSubmission:11");
       return true;
     } catch (error) {
       console.error("[TeaMerry submission]", error.message);
-      status.textContent = error.message; return false;
+      lillLocale.set(status, error.localizationId, error.japaneseMessage || error.message); return false;
     } finally {
       submissionPending = false; input.readOnly = false;
       controls.forEach((control, index) => { control.disabled = disabled[index]; });
@@ -2169,6 +2196,8 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
+  window.TeaMerryWishEnglish.connect({pickDaily: pickDailyWishHokkoriMessages, loadJapanese: () => loadWishHokkoriMessages(true), renderStars: renderWishHokkoriStars, open: openHokkoriBottleMessage, showWish: () => showView(wishHokkoriView)});
+  window.TeaMerryBottleEnglish.connect({render: renderTodayHokkoriBoard, loadJapanese: loadDriftBottleRawMessages, open: openHokkoriBottleMessage});
   renderRandomHokkoriFairies(wishHokkoriCharacters, "wish");
   renderWishHokkoriStars();
 
@@ -2179,7 +2208,7 @@ document.addEventListener("DOMContentLoaded", () => {
     title.className = "bottle-feedback-title";
     title.textContent = "感想を書く";
     bottleWriteView.querySelector(".bottle-write-card").appendChild(title);
-    bottleWriterName.textContent = getMusicalFeedbackName();
+    window.TeaMerryLillLocale.writerName(bottleWriterName, getMusicalFeedbackName());
     bottleMessageInput.setAttribute("aria-label", "感想を書く");
     showView(bottleWriteView);
   } else if (initialViewParams.get("wish") === "1") {
@@ -2195,8 +2224,8 @@ document.addEventListener("DOMContentLoaded", () => {
   function getMusicalFeedbackName() {
     // The Mint/bottle name authority is shared; no feedback-specific storage.
     try {
-      if (!localStorage.getItem(TM_DISPLAY_NAME_KEY)) return "お散歩さん";
-    } catch { return "お散歩さん"; }
+      if (!localStorage.getItem(TM_DISPLAY_NAME_KEY)) return "おさんぽさん";
+    } catch { return "おさんぽさん"; }
     return getObservatoryDisplayName();
   }
 });

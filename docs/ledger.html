@@ -1,10 +1,11 @@
 <!DOCTYPE html>
-<html lang="ja">
+<html lang="ja" translate="no" class="notranslate">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="UTF-8"><meta name="google" content="notranslate"><script>try { const requested = new URLSearchParams(location.search).get("lang"); document.documentElement.lang = ["ja", "en"].includes(requested) ? requested : localStorage.getItem("teaMerryOmikujiLocale") === "en" ? "en" : "ja"; } catch {}</script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The Unforgotten Ledger | 忘れじの記録書</title>
   <link rel="stylesheet" href="./ledger.css?v=2026.07.17-09">
+  <link rel="stylesheet" href="./css/forest-language.css?v=20261130">
 </head>
 <body>
   <main class="ledger" id="ledger">
@@ -63,6 +64,8 @@
     </section>
   </main>
 
+  <script src="./js/forest-ui-images.js"></script>
+  <script src="./js/elder-localization.js"></script>
   <script>
     const ledgerContents = document.getElementById("ledgerContents");
     const residentsProfile = document.getElementById("residentsProfile");
@@ -210,7 +213,7 @@
 
       const collection = profileCollections[collectionId] || profileCollections.residents;
       residentsTrack.replaceChildren();
-      residentsProfile?.setAttribute("aria-label", collection.label);
+      residentsProfile?.setAttribute("aria-label", TeaMerryElderUI.text(`ui:ledger:profileCollections.${collectionId}.label`, collection.label));
 
       collection.pages.forEach((resident, index) => {
         const spread = document.createElement("article");
@@ -347,7 +350,7 @@
       if (!talesMessage) return;
 
       window.clearTimeout(talesMessageTimer);
-      talesMessage.textContent = "話す時期が来たら　語ろうかのう…";
+      talesMessage.textContent = TeaMerryElderUI.text("ui:ledger:ledgerTalesMessage");
       talesMessage.classList.remove("is-visible");
       window.requestAnimationFrame(() => {
         talesMessage.classList.add("is-visible");
@@ -378,6 +381,8 @@
       scrollToSnap(1);
     });
 
+    // Profile image dimensions become available after opening the collection.
+    residentsTrack?.addEventListener("load", updatePageButtons, true);
     residentsTrack?.addEventListener("pointerdown", unlockPageOpenSound, { passive: true });
     residentsTrack?.addEventListener("touchstart", unlockPageOpenSound, { passive: true });
 
@@ -400,10 +405,13 @@
 
     if (ledgerCloseButton) {
       ledgerCloseButton.addEventListener("click", () => {
-        window.location.href = "./cave.html";
+        try { sessionStorage.setItem(`teaMerryElder:${new URL(".", location.href).pathname}:return`, "1"); } catch {}
+        window.location.href = TeaMerryElderUI.link("./cave.html");
       });
     }
   </script>
   <script src="./js/build-info-badge.js?v=2026.07.17-09"></script>
+  <script src="./js/forest-language.js?v=20261130"></script>
 </body>
 </html>
+

@@ -1,7 +1,8 @@
 {
   "defaultLocale": "ja",
   "availableLocales": [
-    "ja"
+    "ja",
+    "en"
   ],
   "drawDelayMs": 2000,
   "peekDurationMs": 3000,
@@ -83,7 +84,118 @@
       "item": "🎁 ラッキーアイテム",
       "error": "おみくじの準備ができませんでした。",
       "retry": "読み込み直す",
-      "leaf": "🍃"
+      "leaf": "🍃",
+      "title": "森のおみくじ",
+      "pageTitle": "森のおみくじ | TeaMerry Forest",
+      "language": "表示言語",
+      "drawScene": "森のおみくじをひく",
+      "comment": "森の仲間のひとこと",
+      "character": "森の仲間",
+      "after": "おみくじの後に",
+      "map": "案内図を見る",
+      "mapTitle": "森の案内図",
+      "mapAlt": "夕日の映る湖と川を囲む森の全体地図",
+      "close": "閉じる",
+      "corners": "森のコーナー",
+      "preparing": "準備中…",
+      "entrance": "森の入口",
+      "mapError": "案内図の行き先を読み込めませんでした。閉じて、もう一度開いてください。",
+      "languageError": "言語を切り替えられませんでした。もう一度お試しください。"
+    },
+    "en": {
+      "draw": "Draw a Fortune",
+      "again": "Draw Again",
+      "back": "Back to the Forest",
+      "love": "💓 Love",
+      "money": "💰 Money",
+      "item": "🎁 Lucky Item",
+      "error": "Your fortune could not be prepared. Please try again.",
+      "retry": "Try again",
+      "leaf": "🍃",
+      "title": "Forest Omikuji",
+      "pageTitle": "Forest Omikuji | TeaMerry Forest",
+      "language": "Language",
+      "drawScene": "Draw a forest fortune",
+      "comment": "A word from a forest friend",
+      "character": "A forest friend",
+      "after": "After your fortune",
+      "map": "View the Map",
+      "mapTitle": "Forest Map",
+      "mapAlt": "A map of the forest around the lake and river at sunset",
+      "close": "Close",
+      "corners": "Places in the forest",
+      "preparing": "Getting ready…",
+      "entrance": "Forest entrance",
+      "mapError": "The destinations could not be loaded. Please close the map and open it again.",
+      "languageError": "The language could not be changed. Please try again."
     }
+  },
+  "ranks": {
+    "大吉": {
+      "ja": "大吉",
+      "en": "Excellent Luck",
+      "leaves": 6
+    },
+    "中吉": {
+      "ja": "中吉",
+      "en": "Very Good Luck",
+      "leaves": 5
+    },
+    "吉": {
+      "ja": "吉",
+      "en": "Good Luck",
+      "leaves": 4
+    },
+    "小吉": {
+      "ja": "小吉",
+      "en": "A Little Luck",
+      "leaves": 3
+    },
+    "末吉": {
+      "ja": "末吉",
+      "en": "Luck Is Coming",
+      "leaves": 2
+    },
+    "凶": {
+      "ja": "凶",
+      "en": "Bad Luck",
+      "leaves": 1
+    }
+  },
+  "resultRanks": {
+    "forest-fortune-01": "大吉",
+    "forest-fortune-02": "大吉",
+    "forest-fortune-03": "大吉",
+    "forest-fortune-04": "大吉",
+    "forest-fortune-05": "大吉",
+    "forest-fortune-06": "大吉",
+    "forest-fortune-07": "中吉",
+    "forest-fortune-08": "中吉",
+    "forest-fortune-09": "中吉",
+    "forest-fortune-10": "中吉",
+    "forest-fortune-11": "吉",
+    "forest-fortune-12": "吉",
+    "forest-fortune-13": "吉",
+    "forest-fortune-14": "吉",
+    "forest-fortune-15": "中吉",
+    "forest-fortune-16": "吉",
+    "forest-fortune-17": "吉",
+    "forest-fortune-18": "吉",
+    "forest-fortune-19": "吉",
+    "forest-fortune-20": "小吉",
+    "forest-fortune-21": "小吉",
+    "forest-fortune-22": "小吉",
+    "forest-fortune-23": "末吉",
+    "forest-fortune-24": "凶",
+    "forest-fortune-25": "凶"
+  },
+  "mapLabels": {
+    "forest-portal--game": "Forest Dew Game",
+    "forest-portal--fortune": "Kids’ Fortune Cookie",
+    "forest-portal--shrine": "Forest Omikuji",
+    "forest-portal--onsen": "Yunokaori Onsen",
+    "forest-portal--blog": "The Memory Grotto",
+    "forest-portal--contact": "Maroudo Tea Room",
+    "forest-portal--observatory": "Starwind Terrace"
   }
 }

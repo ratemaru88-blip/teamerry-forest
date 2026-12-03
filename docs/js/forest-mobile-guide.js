@@ -88,7 +88,7 @@
   const readIdle = () => { try { return localStorage.getItem(idleKey) || ""; } catch { return ""; } };
   const load = () => {
     if (loading) return;
-    loading = fetch(new URL("../data/forest-guide.json?v=2026.10.14-home-01", source)).then(response => {
+    loading = fetch(new URL("../data/forest-guide.json?v=20261203-en", source)).then(response => {
       if (!response.ok) throw new Error("Guide data unavailable");
       return response.json();
     }).then(data => {
@@ -149,9 +149,14 @@
       data: visit.data, actor, bubble, now, enteredAt, lastInteraction: visit.lastInteraction, moving, line
     })) { visit.lastSpeech = now; return; }
     if (!line) return;
-    const name = window.getForestDisplayName?.() || "おさんぽさん";
+    const english = window.TeaMerryForestUI?.readLocale() === "en";
+    const originalName = window.getForestDisplayName?.() || "おさんぽさん";
+    const name = english ? (["おさんぽさん", "さんぽさん"].includes(originalName) ? "Forest Friend" : originalName.replace(/さん$/u, "")) : originalName;
+    const message = english ? line.textEn : line.text;
+    bubble.lang = english ? "en" : "ja";
+    bubble.setAttribute("translate", "no");
     bubble.setAttribute("aria-hidden", "false");
-    if (!speech.show(line.text.replaceAll("{displayName}", name), visit.data.speechDurationMs)) return;
+    if (!speech.show(message.replaceAll("{displayName}", name), visit.data.speechDurationMs)) return;
     visit.record(line, now);
     actor.dataset.dialogueId = line.id;
     if (line.trigger === "idle") {
