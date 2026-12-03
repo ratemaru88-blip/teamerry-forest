@@ -2739,7 +2739,10 @@
   drops.forEach((drop) => {
     drop.addEventListener("click", (event) => {
       showMemoryEvent(event.clientX, event.clientY);
-      showToast("雫の中に、小さな森の記憶が映っています。");
+      const english = window.TeaMerryForestUI?.readLocale() === "en";
+      showToast(english
+        ? "A little memory of the forest glimmers inside this dewdrop."
+        : "雫の中に、小さな森の記憶が映っています。");
     });
   });
 
