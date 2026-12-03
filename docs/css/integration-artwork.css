@@ -6,3 +6,29 @@ html[lang="en"] .wish-write-card{background-image:url("../assets/images/observat
 @media(max-width:768px){.observatory-day-english-video{display:none}}
 
 .observatory-day-english-video[hidden]{display:none!important}
+
+/* Keep the foreground bottle board portrait; avoid the legacy grid selector. */
+html[lang="en"] .observatory-view--bottle-hokkori {
+  position: fixed;
+  inset: 0;
+  box-sizing: border-box;
+  min-height: 0;
+  height: 100dvh;
+  padding: 24px 16px;
+  align-items: center;
+  justify-content: center;
+}
+html[lang="en"] .observatory-view--bottle-hokkori .hokkori-board {
+  position: relative;
+  left: auto;
+  top: auto;
+  display: block;
+  flex: 0 0 auto;
+  width: min(390px, calc((100dvh - 48px) * 9 / 16), calc(100vw - 32px));
+  height: auto;
+  max-width: none;
+  max-height: none;
+  aspect-ratio: 9 / 16;
+  transform: none;
+  background-size: contain;
+}
