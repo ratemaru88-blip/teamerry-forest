@@ -6,3 +6,11 @@
 .production-room .tb-layer[data-layer-type="shape"]{background:transparent}
 #roomToolbar .room-title{font-size:17px;margin-right:12px}
 @media(max-width:768px){.production-room main{padding:0}.production-room .scene-panel{padding:0;border:0;border-radius:0}#roomToolbar{font-size:12px;gap:8px}#roomToolbar .room-title{width:100%;text-align:center}}
+
+/* Scene-first public presentation; controls open only on request. */
+.production-room main{padding:0}
+.production-room .scene-panel{padding:0;border:0;border-radius:0;background:transparent;margin:0}
+#roomToolbar{display:none;position:fixed;right:12px;bottom:58px;max-width:min(850px,calc(100vw - 24px));box-sizing:border-box;z-index:10001;border-radius:8px;box-shadow:0 4px 20px #0008}
+#roomToolbar[data-open="true"]{display:flex}
+#roomSettingsToggle{position:fixed;right:12px;bottom:12px;z-index:10002;width:34px;height:34px;padding:0;border-radius:50%;font-size:19px;opacity:.7;background:#20332dcc;color:#efe5cc}
+#roomSettingsToggle:hover,#roomSettingsToggle:focus-visible{opacity:1}
