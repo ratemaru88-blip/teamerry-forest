@@ -1,0 +1,3047 @@
+{
+  "schema": "malt.bell-conversation-test.v1",
+  "source": {
+    "file": "Malt_dialogue_JA_EN_20261209.tsv",
+    "sha256": "668e2d98e6d59471797d8f96961fc6cb76f0b95ed44aa8b2960c4bfc08d69c54",
+    "rows": 136
+  },
+  "intro": {
+    "id": "MALT_BELL_INTRO_001",
+    "lines": {
+      "ja": [
+        "おや、そのベルに気づきましたね。",
+        "私の小話でも聞きたくなったら、鳴らしてくださいね。"
+      ],
+      "en": [
+        "Oh, you've discovered the little bell.",
+        "Just ring it whenever you'd like to hear a story or two."
+      ]
+    }
+  },
+  "topics": [
+    {
+      "id": "MALT_CLICK_001",
+      "category": "chat",
+      "sourceCategory": "CLICK",
+      "context": "モルトをクリック／タップ",
+      "motionHint": "仕事を安全に止める／正面会話",
+      "lines": {
+        "ja": [
+          "おや、何でしょう？"
+        ],
+        "en": [
+          "Oh? What can I do for you?"
+        ]
+      },
+      "sourceRow": 14,
+      "status": "基本案了承・英訳案",
+      "automatic": true,
+      "requiresServed": false
+    },
+    {
+      "id": "MALT_CLICK_002",
+      "category": "chat",
+      "sourceCategory": "CLICK",
+      "context": "モルトをクリック／タップ",
+      "motionHint": "仕事を安全に止める／正面会話",
+      "lines": {
+        "ja": [
+          "はい、どうされました？"
+        ],
+        "en": [
+          "Yes? How can I help?"
+        ]
+      },
+      "sourceRow": 15,
+      "status": "基本案了承・英訳案",
+      "automatic": true,
+      "requiresServed": false
+    },
+    {
+      "id": "MALT_CLICK_003",
+      "category": "chat",
+      "sourceCategory": "CLICK",
+      "context": "モルトをクリック／タップ",
+      "motionHint": "仕事を安全に止める／正面会話",
+      "lines": {
+        "ja": [
+          "ああ、失礼。",
+          "少し夢中になっていました。"
+        ],
+        "en": [
+          "Oh, forgive me.",
+          "I was rather absorbed in my work."
+        ]
+      },
+      "sourceRow": 16,
+      "status": "基本案了承・英訳案",
+      "automatic": true,
+      "requiresServed": false
+    },
+    {
+      "id": "MALT_CLICK_004",
+      "category": "chat",
+      "sourceCategory": "CLICK",
+      "context": "モルトをクリック／タップ",
+      "motionHint": "仕事を安全に止める／正面会話",
+      "lines": {
+        "ja": [
+          "お待たせしました。",
+          "ちょうど片付いたところです。"
+        ],
+        "en": [
+          "Thank you for waiting.",
+          "I’ve just finished up."
+        ]
+      },
+      "sourceRow": 17,
+      "status": "基本案了承・英訳案",
+      "automatic": true,
+      "requiresServed": false
+    },
+    {
+      "id": "MALT_CLICK_005",
+      "category": "chat",
+      "sourceCategory": "CLICK",
+      "context": "モルトをクリック／タップ",
+      "motionHint": "仕事を安全に止める／正面会話",
+      "lines": {
+        "ja": [
+          "ええ、大丈夫ですよ。",
+          "手は動かしていますが、耳は空いていますから。"
+        ],
+        "en": [
+          "Of course.",
+          "My hands are busy, but I’m all ears."
+        ]
+      },
+      "sourceRow": 18,
+      "status": "基本案了承・英訳案",
+      "automatic": true,
+      "requiresServed": false
+    },
+    {
+      "id": "MALT_CLICK_006",
+      "category": "chat",
+      "sourceCategory": "CLICK",
+      "context": "モルトをクリック／タップ",
+      "motionHint": "仕事を安全に止める／正面会話",
+      "lines": {
+        "ja": [
+          "このくらいの仕事でしたら、お話ししながらでもできますよ。"
+        ],
+        "en": [
+          "I can manage this and chat at the same time."
+        ]
+      },
+      "sourceRow": 19,
+      "status": "基本案了承・英訳案",
+      "automatic": true,
+      "requiresServed": false
+    },
+    {
+      "id": "MALT_MUMBLE_001",
+      "category": "daily",
+      "sourceCategory": "MUMBLE",
+      "context": "仕事中・ごく低頻度",
+      "motionHint": "対応する仕事／横向き",
+      "lines": {
+        "ja": [
+          "このカップも長い付き合いですねぇ。"
+        ],
+        "en": [
+          "I’ve had this cup a long time."
+        ]
+      },
+      "sourceRow": 44,
+      "status": "基本案了承・英訳案",
+      "automatic": false,
+      "requiresServed": true
+    },
+    {
+      "id": "MALT_MUMBLE_002",
+      "category": "daily",
+      "sourceCategory": "MUMBLE",
+      "context": "仕事中・ごく低頻度",
+      "motionHint": "対応する仕事／横向き",
+      "lines": {
+        "ja": [
+          "うん、今日の豆もいい香りだ。"
+        ],
+        "en": [
+          "Mm, these beans smell lovely today."
+        ]
+      },
+      "sourceRow": 45,
+      "status": "基本案了承・英訳案",
+      "automatic": false,
+      "requiresServed": false
+    },
+    {
+      "id": "MALT_MUMBLE_003",
+      "category": "daily",
+      "sourceCategory": "MUMBLE",
+      "context": "仕事中・ごく低頻度",
+      "motionHint": "対応する仕事／横向き",
+      "lines": {
+        "ja": [
+          "磨き始めると、なかなかやめられないんですよね。"
+        ],
+        "en": [
+          "Once I start polishing, it’s hard to stop."
+        ]
+      },
+      "sourceRow": 46,
+      "status": "基本案了承・英訳案",
+      "automatic": false,
+      "requiresServed": false
+    },
+    {
+      "id": "MALT_MUMBLE_004",
+      "category": "daily",
+      "sourceCategory": "MUMBLE",
+      "context": "仕事中・ごく低頻度",
+      "motionHint": "対応する仕事／横向き",
+      "lines": {
+        "ja": [
+          "おや、このお皿はどこにしまうんでしたかね。"
+        ],
+        "en": [
+          "Now, where does this saucer belong?"
+        ]
+      },
+      "sourceRow": 47,
+      "status": "基本案了承・英訳案",
+      "automatic": false,
+      "requiresServed": false
+    },
+    {
+      "id": "MALT_MUMBLE_005",
+      "category": "daily",
+      "sourceCategory": "MUMBLE",
+      "context": "仕事中・ごく低頻度",
+      "motionHint": "対応する仕事／横向き",
+      "lines": {
+        "ja": [
+          "茶葉が増えると、棚も増やしたくなる……困ったものです。"
+        ],
+        "en": [
+          "More tea means more shelves...",
+          "Oh dear."
+        ]
+      },
+      "sourceRow": 48,
+      "status": "基本案了承・英訳案",
+      "automatic": false,
+      "requiresServed": false
+    },
+    {
+      "id": "MALT_MUMBLE_006",
+      "category": "daily",
+      "sourceCategory": "MUMBLE",
+      "context": "仕事中・ごく低頻度",
+      "motionHint": "対応する仕事／横向き",
+      "lines": {
+        "ja": [
+          "さて、私も一杯いただきましょうか。"
+        ],
+        "en": [
+          "Perhaps it’s time for a cup of my own."
+        ]
+      },
+      "sourceRow": 49,
+      "status": "基本案了承・英訳案",
+      "automatic": false,
+      "requiresServed": false
+    },
+    {
+      "id": "MALT_MUMBLE_007",
+      "category": "daily",
+      "sourceCategory": "MUMBLE",
+      "context": "仕事中・ごく低頻度",
+      "motionHint": "対応する仕事／横向き",
+      "lines": {
+        "ja": [
+          "このミルも、まだまだ現役ですね。"
+        ],
+        "en": [
+          "This old grinder still works a treat."
+        ]
+      },
+      "sourceRow": 50,
+      "status": "基本案了承・英訳案",
+      "automatic": false,
+      "requiresServed": false
+    },
+    {
+      "id": "MALT_MUMBLE_008",
+      "category": "daily",
+      "sourceCategory": "MUMBLE",
+      "context": "仕事中・ごく低頻度",
+      "motionHint": "対応する仕事／横向き",
+      "lines": {
+        "ja": [
+          "カップはもう十分あるんですが……いいものを見ると、ついねぇ。"
+        ],
+        "en": [
+          "I have quite enough cups already...",
+          "But when I see a lovely one, well..."
+        ]
+      },
+      "sourceRow": 51,
+      "status": "基本案了承・英訳案",
+      "automatic": false,
+      "requiresServed": false
+    },
+    {
+      "id": "MALT_TEA_001",
+      "category": "tea",
+      "sourceCategory": "TEA",
+      "context": "アールグレイ提供時・低頻度",
+      "motionHint": "カップ提供／会話",
+      "lines": {
+        "ja": [
+          "この紅茶、少し柑橘の香りがするでしょう？",
+          "ベルガモットという果物の香りをつけた紅茶なんです。",
+          "私は、カップに顔を近づけたときの香りが好きでしてね。"
+        ],
+        "en": [
+          "Can you smell a hint of citrus?",
+          "This tea is scented with bergamot.",
+          "I love that fragrance as I lift the cup."
+        ]
+      },
+      "sourceRow": 58,
+      "status": "原案・事実再確認対象／英訳案",
+      "automatic": true,
+      "requiresServed": true
+    },
+    {
+      "id": "MALT_TEA_002",
+      "category": "tea",
+      "sourceCategory": "TEA",
+      "context": "ダージリン提供時・低頻度",
+      "motionHint": "カップ提供／会話",
+      "lines": {
+        "ja": [
+          "こちらはダージリン。",
+          "紅茶のシャンパンなんて呼ばれることもあるんですよ。",
+          "いい茶葉は、マスカットのような香りがするんです。",
+          "まずは何も入れずに、どうぞ。"
+        ],
+        "en": [
+          "This is Darjeeling, sometimes called the champagne of teas.",
+          "Some fine Darjeelings have a muscat grape aroma.",
+          "Try it plain first, if you like."
+        ]
+      },
+      "sourceRow": 59,
+      "status": "原案・事実再確認対象／英訳案",
+      "automatic": true,
+      "requiresServed": false
+    },
+    {
+      "id": "MALT_TEA_003",
+      "category": "tea",
+      "sourceCategory": "TEA",
+      "context": "アッサム提供時・低頻度",
+      "motionHint": "カップ提供／会話",
+      "lines": {
+        "ja": [
+          "今日は少し濃いめの紅茶を淹れてみました。",
+          "アッサムという紅茶でしてね。",
+          "ミルクを入れても、しっかりお茶の味が残るんです。",
+          "寒い日には、これがいいんですよ。"
+        ],
+        "en": [
+          "I’ve brewed something a little stronger today.",
+          "Assam has a rich flavor that holds up well to milk.",
+          "Lovely on a cold day."
+        ]
+      },
+      "sourceRow": 60,
+      "status": "原案・事実再確認対象／英訳案",
+      "automatic": true,
+      "requiresServed": false
+    },
+    {
+      "id": "MALT_TEA_004",
+      "category": "tea",
+      "sourceCategory": "TEA",
+      "context": "ウバ提供時・低頻度",
+      "motionHint": "カップ提供／会話",
+      "lines": {
+        "ja": [
+          "この紅茶は、少し変わった香りがするんです。",
+          "ウバというスリランカのお茶で、ものによってはミントのような香りもするんですよ。",
+          "お茶の香りというのは、奥が深いものですね。"
+        ],
+        "en": [
+          "This tea has an unusual fragrance.",
+          "Some Uva teas from Sri Lanka have a mint-like note.",
+          "Tea has so many secrets, doesn’t it?"
+        ]
+      },
+      "sourceRow": 61,
+      "status": "原案・事実再確認対象／英訳案",
+      "automatic": true,
+      "requiresServed": true
+    },
+    {
+      "id": "MALT_TEA_005",
+      "category": "tea",
+      "sourceCategory": "TEA",
+      "context": "ディンブラ提供時・低頻度",
+      "motionHint": "カップ提供／会話",
+      "lines": {
+        "ja": [
+          "何を飲もうか迷ったときは、私はこの紅茶を選ぶことがありましてね。",
+          "ディンブラという、スリランカのお茶です。",
+          "香りも味も、うまくまとまっているんですよ。"
+        ],
+        "en": [
+          "When I can’t decide, I sometimes reach for this tea.",
+          "It’s Dimbula, from Sri Lanka.",
+          "The flavor and aroma are nicely balanced."
+        ]
+      },
+      "sourceRow": 62,
+      "status": "原案・事実再確認対象／英訳案",
+      "automatic": true,
+      "requiresServed": true
+    },
+    {
+      "id": "MALT_TEA_006",
+      "category": "tea",
+      "sourceCategory": "TEA",
+      "context": "キームン提供時・低頻度",
+      "motionHint": "カップ提供／会話",
+      "lines": {
+        "ja": [
+          "今日は中国の紅茶をお淹れしました。",
+          "キームンといいましてね。",
+          "ほのかに煙を思わせる香りがするものもあるんです。",
+          "ゆっくり味わいたくなる紅茶ですよ。"
+        ],
+        "en": [
+          "Today I’ve brewed a Chinese black tea.",
+          "It’s called Keemun. Some have a delicate smoky note.",
+          "A tea to savor slowly."
+        ]
+      },
+      "sourceRow": 63,
+      "status": "原案・事実再確認対象／英訳案",
+      "automatic": true,
+      "requiresServed": false
+    },
+    {
+      "id": "MALT_TEA_007",
+      "category": "tea",
+      "sourceCategory": "TEA",
+      "context": "ラプサンスーチョン提供時・低頻度",
+      "motionHint": "カップ提供／会話",
+      "lines": {
+        "ja": [
+          "おや、焚き火のような香りがしますか？",
+          "これはラプサンスーチョン。",
+          "昔ながらの製法では、松の木の煙で茶葉に香りをつけるんです。",
+          "森の焚き火を思い出す紅茶でしょう？"
+        ],
+        "en": [
+          "Does it remind you of a campfire?",
+          "Traditional Lapsang Souchong is scented with pine smoke.",
+          "Rather like a fire in the forest, isn’t it?"
+        ]
+      },
+      "sourceRow": 64,
+      "status": "原案・事実再確認対象／英訳案",
+      "automatic": true,
+      "requiresServed": false
+    },
+    {
+      "id": "MALT_TEA_008",
+      "category": "tea",
+      "sourceCategory": "TEA",
+      "context": "イングリッシュブレックファスト提供時・低頻度",
+      "motionHint": "カップ提供／会話",
+      "lines": {
+        "ja": [
+          "朝食に合わせる紅茶というのもありましてね。",
+          "イングリッシュブレックファストといって、しっかりした味わいの茶葉をブレンドするんです。",
+          "トーストでも焼きたくなりますね。"
+        ],
+        "en": [
+          "Some teas are made to go with breakfast.",
+          "English Breakfast is a blend with a full, hearty flavor.",
+          "Makes me want a slice of toast."
+        ]
+      },
+      "sourceRow": 65,
+      "status": "原案・事実再確認対象／英訳案",
+      "automatic": true,
+      "requiresServed": false
+    },
+    {
+      "id": "MALT_TEA_009",
+      "category": "tea",
+      "sourceCategory": "TEA",
+      "context": "セイロンティー提供時・低頻度",
+      "motionHint": "カップ提供／会話",
+      "lines": {
+        "ja": [
+          "セイロンというのは、スリランカの昔の名前なんですよ。",
+          "国の名前は変わりましたが、紅茶には今もその名前が残っているんです。",
+          "名前にも歴史があるものですね。"
+        ],
+        "en": [
+          "Ceylon is the former name of Sri Lanka.",
+          "The country’s name changed, but the tea kept its old name.",
+          "Even names have stories."
+        ]
+      },
+      "sourceRow": 66,
+      "status": "原案・事実再確認対象／英訳案",
+      "automatic": true,
+      "requiresServed": false
+    },
+    {
+      "id": "MALT_TEA_010",
+      "category": "tea",
+      "sourceCategory": "TEA",
+      "context": "アップルティー提供時・低頻度",
+      "motionHint": "カップ提供／会話",
+      "lines": {
+        "ja": [
+          "今日はリンゴの香りの紅茶をどうぞ。",
+          "乾燥させたリンゴの果肉を、茶葉に混ぜたものもあるんですよ。",
+          "お茶と果物というのも、なかなかいい組み合わせですね。"
+        ],
+        "en": [
+          "Here is some apple-scented tea today.",
+          "Some blends contain pieces of dried apple.",
+          "Fruit and tea make a lovely pair."
+        ]
+      },
+      "sourceRow": 67,
+      "status": "原案・事実再確認対象／英訳案",
+      "automatic": true,
+      "requiresServed": false
+    },
+    {
+      "id": "MALT_TEA_011",
+      "category": "tea",
+      "sourceCategory": "TEA",
+      "context": "カモミール提供時・低頻度",
+      "motionHint": "カップ提供／会話",
+      "lines": {
+        "ja": [
+          "小さな白い花から、こんな香りがするんですよ。",
+          "カモミールの名前には、ギリシャ語で「大地のリンゴ」という意味があるそうです。",
+          "なるほど、少しリンゴに似た香りでしょう？"
+        ],
+        "en": [
+          "Such a lovely scent from tiny white flowers.",
+          "Chamomile gets its name from Greek words meaning ground apple.",
+          "It does smell a little like apples, doesn’t it?"
+        ]
+      },
+      "sourceRow": 68,
+      "status": "原案・事実再確認対象／英訳案",
+      "automatic": true,
+      "requiresServed": false
+    },
+    {
+      "id": "MALT_TEA_012",
+      "category": "tea",
+      "sourceCategory": "TEA",
+      "context": "ラベンダー提供時・低頻度",
+      "motionHint": "カップ提供／会話",
+      "lines": {
+        "ja": [
+          "今日はラベンダーのお茶をどうぞ。",
+          "香りを楽しむだけでなく、飲用の花を使ってお茶にもできるんですよ。",
+          "私は少し控えめに淹れるのが好きでしてね。"
+        ],
+        "en": [
+          "Try some lavender tea today.",
+          "The edible flowers make a fragrant infusion.",
+          "I prefer to brew it rather lightly."
+        ]
+      },
+      "sourceRow": 69,
+      "status": "原案・事実再確認対象／英訳案",
+      "automatic": true,
+      "requiresServed": false
+    },
+    {
+      "id": "MALT_TEA_013",
+      "category": "tea",
+      "sourceCategory": "TEA",
+      "context": "ペパーミント提供時・低頻度",
+      "motionHint": "カップ提供／会話",
+      "lines": {
+        "ja": [
+          "温かいお茶なのに、口の中が少し涼しく感じるでしょう？",
+          "ペパーミントという葉を使っているんです。",
+          "なんとも不思議なお茶ですね。"
+        ],
+        "en": [
+          "It’s warm, yet it feels cool in your mouth, doesn’t it?",
+          "That’s peppermint leaves at work.",
+          "A curious little tea."
+        ]
+      },
+      "sourceRow": 70,
+      "status": "原案・事実再確認対象／英訳案",
+      "automatic": true,
+      "requiresServed": false
+    },
+    {
+      "id": "MALT_TEA_014",
+      "category": "tea",
+      "sourceCategory": "TEA",
+      "context": "レモンバーム提供時・低頻度",
+      "motionHint": "カップ提供／会話",
+      "lines": {
+        "ja": [
+          "レモンを入れたような香りがしますか？",
+          "実はレモンではなく、レモンバームという葉っぱなんです。",
+          "森には面白い植物がたくさんありますね。"
+        ],
+        "en": [
+          "Can you smell lemon?",
+          "There is no lemon in this one, just lemon balm leaves.",
+          "The forest has so many curious plants."
+        ]
+      },
+      "sourceRow": 71,
+      "status": "原案・事実再確認対象／英訳案",
+      "automatic": true,
+      "requiresServed": false
+    },
+    {
+      "id": "MALT_TEA_015",
+      "category": "tea",
+      "sourceCategory": "TEA",
+      "context": "ローズヒップ提供時・低頻度",
+      "motionHint": "カップ提供／会話",
+      "lines": {
+        "ja": [
+          "バラというと、皆さん花を思い浮かべますよね。",
+          "でも、花が咲いたあとにできる実も、お茶に使えるんですよ。",
+          "今日はそのローズヒップのお茶です。"
+        ],
+        "en": [
+          "Roses usually make us think of flowers.",
+          "But the fruit that forms afterward can be brewed into tea.",
+          "That’s rosehip tea, which we’re having today."
+        ]
+      },
+      "sourceRow": 72,
+      "status": "原案・事実再確認対象／英訳案",
+      "automatic": true,
+      "requiresServed": false
+    },
+    {
+      "id": "MALT_TEA_016",
+      "category": "tea",
+      "sourceCategory": "TEA",
+      "context": "ハイビスカス提供時・低頻度",
+      "motionHint": "カップ提供／会話",
+      "lines": {
+        "ja": [
+          "きれいな赤色でしょう？",
+          "ハイビスカスのお茶には、ローゼルという植物が使われているんですよ。",
+          "白いカップに入れると、この色がよく映えるんです。"
+        ],
+        "en": [
+          "Such a beautiful red, isn’t it?",
+          "Hibiscus tea is made from a plant called roselle.",
+          "The color looks especially lovely in a white cup."
+        ]
+      },
+      "sourceRow": 73,
+      "status": "原案・事実再確認対象／英訳案",
+      "automatic": true,
+      "requiresServed": false
+    },
+    {
+      "id": "MALT_TEA_017",
+      "category": "tea",
+      "sourceCategory": "TEA",
+      "context": "ルイボス提供時・低頻度",
+      "motionHint": "カップ提供／会話",
+      "lines": {
+        "ja": [
+          "こちらは、ずいぶん遠いところから来たお茶なんです。",
+          "南アフリカの植物でしてね。",
+          "ルイボスという名前は、赤い茂みという意味だそうです。",
+          "一杯のお茶で、ちょっと旅をした気分になりますね。"
+        ],
+        "en": [
+          "This tea has traveled a long way.",
+          "It’s from South Africa. Rooibos means red bush.",
+          "A little journey in a single cup."
+        ]
+      },
+      "sourceRow": 74,
+      "status": "原案・事実再確認対象／英訳案",
+      "automatic": true,
+      "requiresServed": false
+    },
+    {
+      "id": "MALT_TEA_018",
+      "category": "tea",
+      "sourceCategory": "TEA",
+      "context": "レモングラス提供時・低頻度",
+      "motionHint": "カップ提供／会話",
+      "lines": {
+        "ja": [
+          "このお茶、もともとは細長い草の葉なんですよ。",
+          "レモングラスといいまして、名前のとおりレモンのような香りがするんです。",
+          "見た目からは、ちょっと想像できませんね。"
+        ],
+        "en": [
+          "This tea comes from long, slender blades of grass.",
+          "It’s lemongrass, and it smells just as its name suggests.",
+          "You wouldn’t guess it from the look of it."
+        ]
+      },
+      "sourceRow": 75,
+      "status": "原案・事実再確認対象／英訳案",
+      "automatic": true,
+      "requiresServed": true
+    },
+    {
+      "id": "MALT_TEA_019",
+      "category": "tea",
+      "sourceCategory": "TEA",
+      "context": "エルダーフラワー提供時・低頻度",
+      "motionHint": "カップ提供／会話",
+      "lines": {
+        "ja": [
+          "今日はニワトコの花のお茶です。",
+          "エルダーフラワーと呼ばれる、小さな花を使ったお茶なんですよ。",
+          "エルダーさんのことを思い出しますね。"
+        ],
+        "en": [
+          "Today we have elderflower tea.",
+          "It’s made from the little blossoms of the elder tree.",
+          "It reminds me of Elder."
+        ]
+      },
+      "sourceRow": 76,
+      "status": "原案・事実再確認対象／英訳案",
+      "automatic": true,
+      "requiresServed": false
+    },
+    {
+      "id": "MALT_TEA_020",
+      "category": "tea",
+      "sourceCategory": "TEA",
+      "context": "リンデンフラワー提供時・低頻度",
+      "motionHint": "カップ提供／会話",
+      "lines": {
+        "ja": [
+          "こちらはリンデンフラワー。",
+          "西洋ボダイジュの花のお茶です。",
+          "草花だけでなく、木に咲く花からもお茶ができるんですよ。",
+          "森は、私にとって宝物のような場所です。"
+        ],
+        "en": [
+          "This is linden blossom tea.",
+          "Even the flowers of trees can make a lovely infusion.",
+          "The forest is a treasure to me."
+        ]
+      },
+      "sourceRow": 77,
+      "status": "原案・事実再確認対象／英訳案",
+      "automatic": true,
+      "requiresServed": false
+    },
+    {
+      "id": "MALT_FOREST_001",
+      "category": "forest",
+      "sourceCategory": "FOREST",
+      "context": "アコ",
+      "motionHint": "会話／関連動作",
+      "lines": {
+        "ja": [
+          "アコさんがね、どんぐりを大事そうに抱えて歩いていましたよ。",
+          "……何に使うんでしょうねぇ。"
+        ],
+        "en": [
+          "I saw Aco carrying an acorn ever so carefully.",
+          "I wonder what it’s for."
+        ]
+      },
+      "sourceRow": 118,
+      "status": "追加候補・未確定",
+      "automatic": true,
+      "requiresServed": false
+    },
+    {
+      "id": "MALT_FOREST_002",
+      "category": "forest",
+      "sourceCategory": "FOREST",
+      "context": "リル",
+      "motionHint": "会話／関連動作",
+      "lines": {
+        "ja": [
+          "星風テラスから見る夜空はきれいですよ。",
+          "リルさんも、あそこがお気に入りのようで。"
+        ],
+        "en": [
+          "The night sky from the terrace is lovely.",
+          "Lilu seems rather fond of it, too."
+        ]
+      },
+      "sourceRow": 119,
+      "status": "追加候補・未確定",
+      "automatic": true,
+      "requiresServed": false
+    },
+    {
+      "id": "MALT_FOREST_003",
+      "category": "forest",
+      "sourceCategory": "FOREST",
+      "context": "茶々爺",
+      "motionHint": "会話／関連動作",
+      "lines": {
+        "ja": [
+          "茶々爺さんが、先日いらっしゃいましてね。",
+          "コーヒーをお出ししたら、お茶の話をずっとしておられました。"
+        ],
+        "en": [
+          "Chachajii came by the other day.",
+          "I served coffee, and we talked about tea the whole time."
+        ]
+      },
+      "sourceRow": 120,
+      "status": "追加候補・未確定",
+      "automatic": true,
+      "requiresServed": true
+    },
+    {
+      "id": "MALT_FOREST_004",
+      "category": "forest",
+      "sourceCategory": "FOREST",
+      "context": "季節",
+      "motionHint": "会話／関連動作",
+      "lines": {
+        "ja": [
+          "この頃、森の風が少し変わってきましたね。",
+          "季節というのは、静かにやってくるものですね。"
+        ],
+        "en": [
+          "The forest breeze has changed a little lately.",
+          "Seasons arrive so quietly."
+        ]
+      },
+      "sourceRow": 121,
+      "status": "追加候補・未確定",
+      "automatic": true,
+      "requiresServed": false
+    },
+    {
+      "id": "MALT_FOREST_005",
+      "category": "forest",
+      "sourceCategory": "FOREST",
+      "context": "ラヴィ",
+      "motionHint": "会話／関連動作",
+      "lines": {
+        "ja": [
+          "ラヴィさんにも、今度このお茶をお出ししましょうかね。"
+        ],
+        "en": [
+          "Perhaps I’ll serve Lavi this tea next time."
+        ]
+      },
+      "sourceRow": 122,
+      "status": "追加候補・未確定",
+      "automatic": true,
+      "requiresServed": true
+    },
+    {
+      "id": "MALT_FOREST_006",
+      "category": "forest",
+      "sourceCategory": "FOREST",
+      "context": "エルダー",
+      "motionHint": "会話／関連動作",
+      "lines": {
+        "ja": [
+          "エルダーさんとお茶を飲んでいると、つい昔のお話に聞き入ってしまいましてね。"
+        ],
+        "en": [
+          "When I share tea with Elder, I get lost in the old stories."
+        ]
+      },
+      "sourceRow": 123,
+      "status": "追加候補・未確定",
+      "automatic": true,
+      "requiresServed": false
+    },
+    {
+      "id": "MALT_FOREST_007",
+      "category": "forest",
+      "sourceCategory": "FOREST",
+      "context": "エルダー",
+      "motionHint": "会話／関連動作",
+      "lines": {
+        "ja": [
+          "この森の昔のことでしたら、エルダーさんに聞いてみると面白いですよ。"
+        ],
+        "en": [
+          "If you’re curious about the forest long ago, Elder has some lovely stories."
+        ]
+      },
+      "sourceRow": 124,
+      "status": "追加候補・未確定",
+      "automatic": true,
+      "requiresServed": false
+    },
+    {
+      "id": "MALT_CUP_001",
+      "category": "cup",
+      "sourceCategory": "CUP",
+      "context": "器に対応する場合",
+      "motionHint": "会話／関連動作",
+      "lines": {
+        "ja": [
+          "今日はこのカップにしましょう。",
+          "私のお気に入りなんですよ。"
+        ],
+        "en": [
+          "Let’s use this cup today.",
+          "It’s one of my favorites."
+        ]
+      },
+      "sourceRow": 130,
+      "status": "追加候補・未確定",
+      "automatic": true,
+      "requiresServed": true
+    },
+    {
+      "id": "MALT_CUP_002",
+      "category": "cup",
+      "sourceCategory": "CUP",
+      "context": "葉模様",
+      "motionHint": "会話／関連動作",
+      "lines": {
+        "ja": [
+          "この葉っぱの模様、森に似合うと思いませんか？"
+        ],
+        "en": [
+          "Don’t these little leaves suit the forest?"
+        ]
+      },
+      "sourceRow": 131,
+      "status": "追加候補・未確定",
+      "automatic": true,
+      "requiresServed": false
+    },
+    {
+      "id": "MALT_CUP_003",
+      "category": "cup",
+      "sourceCategory": "CUP",
+      "context": "古い器",
+      "motionHint": "会話／関連動作",
+      "lines": {
+        "ja": [
+          "少し古いカップですが、手に馴染むんです。"
+        ],
+        "en": [
+          "It’s an old cup, but it feels just right in my hands."
+        ]
+      },
+      "sourceRow": 132,
+      "status": "追加候補・未確定",
+      "automatic": true,
+      "requiresServed": false
+    },
+    {
+      "id": "MALT_CUP_004",
+      "category": "cup",
+      "sourceCategory": "CUP",
+      "context": "青い器",
+      "motionHint": "会話／関連動作",
+      "lines": {
+        "ja": [
+          "今日は、こちらの青いカップで。",
+          "紅茶の色がよく映えるんです。"
+        ],
+        "en": [
+          "Let’s use this blue cup today.",
+          "It sets off the color of the tea beautifully."
+        ]
+      },
+      "sourceRow": 133,
+      "status": "追加候補・未確定",
+      "automatic": true,
+      "requiresServed": false
+    },
+    {
+      "id": "MALT_CUP_005",
+      "category": "cup",
+      "sourceCategory": "CUP",
+      "context": "器小話",
+      "motionHint": "会話／関連動作",
+      "lines": {
+        "ja": [
+          "このカップ、取っ手の形が少し変わっているでしょう。",
+          "こういう細かなところに、職人さんの個性が出るんですよ。"
+        ],
+        "en": [
+          "Notice the unusual handle?",
+          "Little details like that reveal the maker’s character."
+        ]
+      },
+      "sourceRow": 134,
+      "status": "追加候補・未確定",
+      "automatic": true,
+      "requiresServed": true
+    },
+    {
+      "id": "MALT_CUP_006",
+      "category": "cup",
+      "sourceCategory": "CUP",
+      "context": "古い器",
+      "motionHint": "会話／関連動作",
+      "lines": {
+        "ja": [
+          "新しいものもいいんですが、昔の器には、また違った味わいがありましてね。"
+        ],
+        "en": [
+          "New pieces are lovely, but old ones have a charm of their own."
+        ]
+      },
+      "sourceRow": 135,
+      "status": "追加候補・未確定",
+      "automatic": true,
+      "requiresServed": false
+    },
+    {
+      "id": "MALT_COFFEE_001",
+      "category": "coffee",
+      "sourceCategory": "COFFEE",
+      "context": "ミル",
+      "motionHint": "会話／関連動作",
+      "lines": {
+        "ja": [
+          "電動のものも便利なんですけどね。",
+          "私は、この豆を挽く音が好きなんです。"
+        ],
+        "en": [
+          "Electric grinders are handy, of course.",
+          "But I love the sound of grinding beans by hand."
+        ]
+      },
+      "sourceRow": 136,
+      "status": "追加候補・未確定",
+      "automatic": true,
+      "requiresServed": false
+    },
+    {
+      "id": "MALT_TEA_OTHER_001",
+      "category": "tea",
+      "sourceCategory": "TEA_OTHER",
+      "context": "お茶小話",
+      "motionHint": "会話／関連動作",
+      "lines": {
+        "ja": [
+          "お茶というのは面白いですね。",
+          "同じ茶葉でも、淹れ方ひとつで違う表情を見せてくれます。"
+        ],
+        "en": [
+          "Tea is fascinating.",
+          "The same leaves can taste quite different depending on how you brew them."
+        ]
+      },
+      "sourceRow": 137,
+      "status": "追加候補・未確定",
+      "automatic": true,
+      "requiresServed": false
+    }
+  ],
+  "motions": [
+    {
+      "kind": "wipe",
+      "id": "MLT-043",
+      "sprite": "bell-motion-wipe.png",
+      "originalUrl": "malt_wipe_saucer_000_v02_mlt-043.gif",
+      "webp": "malt_wipe_saucer_000_v02_mlt-043_q80.webp",
+      "sourceSHA256": "b7e2e5f71580a69ab5905b9d38f7ba2df31b337a0cb837d54d665047ad6f3705",
+      "width": 280,
+      "height": 701,
+      "bodyHeight": 621,
+      "durationMs": 1840,
+      "frames": [
+        {
+          "index": 0,
+          "durationMs": 230,
+          "footX": 144,
+          "footY": 651,
+          "bounds": [
+            16,
+            27,
+            268,
+            651
+          ]
+        },
+        {
+          "index": 1,
+          "durationMs": 230,
+          "footX": 141,
+          "footY": 651,
+          "bounds": [
+            11,
+            30,
+            266,
+            651
+          ]
+        },
+        {
+          "index": 2,
+          "durationMs": 230,
+          "footX": 137,
+          "footY": 651,
+          "bounds": [
+            9,
+            29,
+            262,
+            651
+          ]
+        },
+        {
+          "index": 3,
+          "durationMs": 230,
+          "footX": 134,
+          "footY": 651,
+          "bounds": [
+            5,
+            28,
+            259,
+            651
+          ]
+        },
+        {
+          "index": 4,
+          "durationMs": 230,
+          "footX": 144,
+          "footY": 651,
+          "bounds": [
+            16,
+            30,
+            269,
+            651
+          ]
+        },
+        {
+          "index": 5,
+          "durationMs": 230,
+          "footX": 141.5,
+          "footY": 651,
+          "bounds": [
+            14,
+            30,
+            267,
+            651
+          ]
+        },
+        {
+          "index": 6,
+          "durationMs": 230,
+          "footX": 137.5,
+          "footY": 651,
+          "bounds": [
+            11,
+            30,
+            263,
+            651
+          ]
+        },
+        {
+          "index": 7,
+          "durationMs": 230,
+          "footX": 135,
+          "footY": 651,
+          "bounds": [
+            8,
+            30,
+            261,
+            651
+          ]
+        }
+      ],
+      "normalization": "足元のみフレームごと固定。倍率は素材ごと固定。"
+    },
+    {
+      "source": "[local source retained in release archive]",
+      "action": "look_left",
+      "sha256": "3ee6b07c3e0df7e50fc8abf4b737facc0f4c36c0b00bc50eb822b165b728ace9",
+      "width": 443,
+      "height": 443,
+      "frames": [
+        {
+          "index": 0,
+          "durationMs": 260,
+          "footX": 223.5,
+          "footY": 418,
+          "bounds": [
+            139,
+            5,
+            308,
+            418
+          ]
+        },
+        {
+          "index": 1,
+          "durationMs": 260,
+          "footX": 222.5,
+          "footY": 419,
+          "bounds": [
+            138,
+            5,
+            307,
+            419
+          ]
+        },
+        {
+          "index": 2,
+          "durationMs": 260,
+          "footX": 223.5,
+          "footY": 418,
+          "bounds": [
+            139,
+            5,
+            308,
+            418
+          ]
+        },
+        {
+          "index": 3,
+          "durationMs": 260,
+          "footX": 224,
+          "footY": 418,
+          "bounds": [
+            139,
+            4,
+            309,
+            418
+          ]
+        },
+        {
+          "index": 4,
+          "durationMs": 260,
+          "footX": 223,
+          "footY": 418,
+          "bounds": [
+            138,
+            5,
+            308,
+            418
+          ]
+        },
+        {
+          "index": 5,
+          "durationMs": 260,
+          "footX": 222.5,
+          "footY": 418,
+          "bounds": [
+            138,
+            6,
+            307,
+            418
+          ]
+        },
+        {
+          "index": 6,
+          "durationMs": 260,
+          "footX": 223,
+          "footY": 418,
+          "bounds": [
+            138,
+            6,
+            308,
+            418
+          ]
+        },
+        {
+          "index": 7,
+          "durationMs": 260,
+          "footX": 224,
+          "footY": 418,
+          "bounds": [
+            139,
+            6,
+            309,
+            418
+          ]
+        }
+      ],
+      "frameDurationsMs": [
+        260,
+        260,
+        260,
+        260,
+        260,
+        260,
+        260,
+        260
+      ],
+      "durationMs": 2080,
+      "bounds": [
+        [
+          139,
+          5,
+          308,
+          418
+        ],
+        [
+          138,
+          5,
+          307,
+          419
+        ],
+        [
+          139,
+          5,
+          308,
+          418
+        ],
+        [
+          139,
+          4,
+          309,
+          418
+        ],
+        [
+          138,
+          5,
+          308,
+          418
+        ],
+        [
+          138,
+          6,
+          307,
+          418
+        ],
+        [
+          138,
+          6,
+          308,
+          418
+        ],
+        [
+          139,
+          6,
+          309,
+          418
+        ]
+      ],
+      "transparent": true,
+      "id": "MALT_ADD_20261210_LOOK_LEFT",
+      "kind": "look_left",
+      "label": "左を見る",
+      "originalUrl": "malt_look_left_v01_add20261210.gif",
+      "sprite": "malt_look_left_v01_add20261210.png",
+      "bodyHeight": 413,
+      "status": "TEST・制作者確認待ち",
+      "conversationAllowed": false
+    },
+    {
+      "source": "[local source retained in release archive]",
+      "action": "unclassified",
+      "sha256": "5325d5cdab1a92759d08453dedb6c953687c898b85221b1d0cd61ec42fc2f4e1",
+      "width": 269,
+      "height": 512,
+      "frames": [
+        {
+          "index": 0,
+          "durationMs": 140,
+          "footX": 146,
+          "footY": 473,
+          "bounds": [
+            42,
+            15,
+            247,
+            473
+          ]
+        },
+        {
+          "index": 1,
+          "durationMs": 140,
+          "footX": 146,
+          "footY": 473,
+          "bounds": [
+            42,
+            14,
+            247,
+            473
+          ]
+        },
+        {
+          "index": 2,
+          "durationMs": 140,
+          "footX": 146,
+          "footY": 473,
+          "bounds": [
+            40,
+            15,
+            247,
+            473
+          ]
+        },
+        {
+          "index": 3,
+          "durationMs": 140,
+          "footX": 146,
+          "footY": 473,
+          "bounds": [
+            22,
+            15,
+            247,
+            473
+          ]
+        },
+        {
+          "index": 4,
+          "durationMs": 140,
+          "footX": 146,
+          "footY": 473,
+          "bounds": [
+            16,
+            15,
+            248,
+            473
+          ]
+        },
+        {
+          "index": 5,
+          "durationMs": 140,
+          "footX": 146,
+          "footY": 473,
+          "bounds": [
+            2,
+            15,
+            249,
+            473
+          ]
+        },
+        {
+          "index": 6,
+          "durationMs": 140,
+          "footX": 146,
+          "footY": 473,
+          "bounds": [
+            2,
+            16,
+            248,
+            473
+          ]
+        },
+        {
+          "index": 7,
+          "durationMs": 140,
+          "footX": 146,
+          "footY": 473,
+          "bounds": [
+            5,
+            16,
+            248,
+            472
+          ]
+        },
+        {
+          "index": 8,
+          "durationMs": 140,
+          "footX": 146,
+          "footY": 473,
+          "bounds": [
+            13,
+            16,
+            247,
+            473
+          ]
+        },
+        {
+          "index": 9,
+          "durationMs": 140,
+          "footX": 146,
+          "footY": 473,
+          "bounds": [
+            5,
+            16,
+            247,
+            473
+          ]
+        },
+        {
+          "index": 10,
+          "durationMs": 140,
+          "footX": 146,
+          "footY": 473,
+          "bounds": [
+            5,
+            16,
+            248,
+            473
+          ]
+        },
+        {
+          "index": 11,
+          "durationMs": 140,
+          "footX": 146,
+          "footY": 473,
+          "bounds": [
+            5,
+            16,
+            248,
+            473
+          ]
+        }
+      ],
+      "frameDurationsMs": [
+        140,
+        140,
+        140,
+        140,
+        140,
+        140,
+        140,
+        140,
+        140,
+        140,
+        140,
+        140
+      ],
+      "durationMs": 1680,
+      "bounds": [
+        [
+          42,
+          15,
+          247,
+          473
+        ],
+        [
+          42,
+          14,
+          247,
+          473
+        ],
+        [
+          40,
+          15,
+          247,
+          473
+        ],
+        [
+          22,
+          15,
+          247,
+          473
+        ],
+        [
+          16,
+          15,
+          248,
+          473
+        ],
+        [
+          2,
+          15,
+          249,
+          473
+        ],
+        [
+          2,
+          16,
+          248,
+          473
+        ],
+        [
+          5,
+          16,
+          248,
+          472
+        ],
+        [
+          13,
+          16,
+          247,
+          473
+        ],
+        [
+          5,
+          16,
+          247,
+          473
+        ],
+        [
+          5,
+          16,
+          248,
+          473
+        ],
+        [
+          5,
+          16,
+          248,
+          473
+        ]
+      ],
+      "transparent": true,
+      "id": "MALT_ADD_20261210_TALK_FRONT_GESTURE",
+      "kind": "talk_front_gesture",
+      "label": "正面の身振り会話",
+      "originalUrl": "malt_talk_front_gesture_v01_add20261210.gif",
+      "sprite": "malt_talk_front_gesture_v01_add20261210.png",
+      "bodyHeight": 458,
+      "status": "TEST・制作者確認待ち",
+      "conversationAllowed": true,
+      "normalization": "全コマ共通の足元原点(146,473)。手を含む全身幅の中心は使用しない。倍率固定。",
+      "anchor": {
+        "x": 146,
+        "y": 473,
+        "method": "fixed-foot-anchor"
+      }
+    },
+    {
+      "kind": "coffee_work",
+      "id": "MALT_COFFEE_WORK_20261210",
+      "sprite": "bell-motion-coffee-work-20261210.png",
+      "width": 313,
+      "height": 627,
+      "bodyHeight": 593,
+      "frames": [
+        {
+          "index": 0,
+          "durationMs": 240,
+          "footX": 156.5,
+          "footY": 603,
+          "bounds": [
+            26,
+            10,
+            296,
+            603
+          ]
+        },
+        {
+          "index": 1,
+          "durationMs": 240,
+          "footX": 155.5,
+          "footY": 602,
+          "bounds": [
+            26,
+            10,
+            295,
+            602
+          ]
+        },
+        {
+          "index": 2,
+          "durationMs": 240,
+          "footX": 156,
+          "footY": 602,
+          "bounds": [
+            21,
+            10,
+            294,
+            602
+          ]
+        },
+        {
+          "index": 3,
+          "durationMs": 240,
+          "footX": 156.5,
+          "footY": 602,
+          "bounds": [
+            19,
+            10,
+            296,
+            602
+          ]
+        },
+        {
+          "index": 4,
+          "durationMs": 240,
+          "footX": 156,
+          "footY": 603,
+          "bounds": [
+            17,
+            10,
+            294,
+            603
+          ]
+        },
+        {
+          "index": 5,
+          "durationMs": 240,
+          "footX": 155.5,
+          "footY": 603,
+          "bounds": [
+            17,
+            11,
+            295,
+            603
+          ]
+        },
+        {
+          "index": 6,
+          "durationMs": 240,
+          "footX": 156.5,
+          "footY": 603,
+          "bounds": [
+            19,
+            11,
+            295,
+            603
+          ]
+        },
+        {
+          "index": 7,
+          "durationMs": 240,
+          "footX": 156.5,
+          "footY": 603,
+          "bounds": [
+            23,
+            10,
+            295,
+            603
+          ]
+        }
+      ],
+      "durationMs": 1920
+    },
+    {
+      "kind": "idle_wipe",
+      "id": "MALT_IDLE_WIPE_SILENT_20261210",
+      "sprite": "bell-idle-wipe-silent-20261210.png",
+      "originalUrl": "malt_wipe_saucer_000_v02_mlt-043.gif",
+      "webp": "malt_wipe_saucer_000_v02_mlt-043_q80.webp",
+      "sourceSHA256": "b7e2e5f71580a69ab5905b9d38f7ba2df31b337a0cb837d54d665047ad6f3705",
+      "width": 280,
+      "height": 701,
+      "bodyHeight": 621,
+      "durationMs": 1840,
+      "frames": [
+        {
+          "index": 0,
+          "durationMs": 230,
+          "footX": 144,
+          "footY": 651,
+          "bounds": [
+            16,
+            27,
+            268,
+            651
+          ]
+        },
+        {
+          "index": 1,
+          "durationMs": 230,
+          "footX": 141,
+          "footY": 651,
+          "bounds": [
+            11,
+            30,
+            266,
+            651
+          ]
+        },
+        {
+          "index": 2,
+          "durationMs": 230,
+          "footX": 137,
+          "footY": 651,
+          "bounds": [
+            9,
+            29,
+            262,
+            651
+          ]
+        },
+        {
+          "index": 3,
+          "durationMs": 230,
+          "footX": 134,
+          "footY": 651,
+          "bounds": [
+            5,
+            28,
+            259,
+            651
+          ]
+        },
+        {
+          "index": 4,
+          "durationMs": 230,
+          "footX": 144,
+          "footY": 651,
+          "bounds": [
+            16,
+            30,
+            269,
+            651
+          ]
+        },
+        {
+          "index": 5,
+          "durationMs": 230,
+          "footX": 141.5,
+          "footY": 651,
+          "bounds": [
+            14,
+            30,
+            267,
+            651
+          ]
+        },
+        {
+          "index": 6,
+          "durationMs": 230,
+          "footX": 137.5,
+          "footY": 651,
+          "bounds": [
+            11,
+            30,
+            263,
+            651
+          ]
+        },
+        {
+          "index": 7,
+          "durationMs": 230,
+          "footX": 135,
+          "footY": 651,
+          "bounds": [
+            8,
+            30,
+            261,
+            651
+          ]
+        }
+      ],
+      "normalization": "足元のみフレームごと固定。倍率は素材ごと固定。"
+    },
+    {
+      "kind": "shelf_put",
+      "id": "MLT-117",
+      "label": "棚へ食器を置く",
+      "sprite": "malt_put_dish_135_v01_mlt-117.png",
+      "originalUrl": "malt_put_dish_135_v01_mlt-117.gif",
+      "source": "[local source retained in release archive]",
+      "sourceSHA256": "48ab9c46b81c99af8e2037c5ede9db6acffc65deb653f4411f5ce328f4314d67",
+      "width": 443,
+      "height": 443,
+      "bodyHeight": 428,
+      "frames": [
+        {
+          "index": 0,
+          "durationMs": 320,
+          "footX": 226.5,
+          "footY": 434,
+          "bounds": [
+            122,
+            6,
+            332,
+            434
+          ]
+        },
+        {
+          "index": 1,
+          "durationMs": 320,
+          "footX": 226.5,
+          "footY": 434,
+          "bounds": [
+            122,
+            6,
+            339,
+            434
+          ]
+        },
+        {
+          "index": 2,
+          "durationMs": 320,
+          "footX": 226.5,
+          "footY": 434,
+          "bounds": [
+            123,
+            6,
+            365,
+            434
+          ]
+        },
+        {
+          "index": 3,
+          "durationMs": 320,
+          "footX": 226.5,
+          "footY": 434,
+          "bounds": [
+            124,
+            6,
+            374,
+            434
+          ]
+        },
+        {
+          "index": 4,
+          "durationMs": 320,
+          "footX": 226.5,
+          "footY": 434,
+          "bounds": [
+            123,
+            7,
+            372,
+            433
+          ]
+        },
+        {
+          "index": 5,
+          "durationMs": 320,
+          "footX": 226.5,
+          "footY": 434,
+          "bounds": [
+            122,
+            7,
+            355,
+            433
+          ]
+        },
+        {
+          "index": 6,
+          "durationMs": 320,
+          "footX": 226.5,
+          "footY": 434,
+          "bounds": [
+            123,
+            7,
+            338,
+            433
+          ]
+        },
+        {
+          "index": 7,
+          "durationMs": 320,
+          "footX": 226.5,
+          "footY": 434,
+          "bounds": [
+            123,
+            7,
+            321,
+            433
+          ]
+        }
+      ],
+      "durationMs": 2560,
+      "normalization": "倍率固定、横原点固定。歩行は支持足の最下点を接地線へ補正。",
+      "corrections": [
+        {
+          "frame": 0,
+          "offsetY": 0
+        },
+        {
+          "frame": 1,
+          "offsetY": 0
+        },
+        {
+          "frame": 2,
+          "offsetY": 0
+        },
+        {
+          "frame": 3,
+          "offsetY": 0
+        },
+        {
+          "frame": 4,
+          "offsetY": 0
+        },
+        {
+          "frame": 5,
+          "offsetY": 0
+        },
+        {
+          "frame": 6,
+          "offsetY": 0
+        },
+        {
+          "frame": 7,
+          "offsetY": 0
+        }
+      ],
+      "status": "TEST・制作者確認待ち",
+      "autoCandidate": true
+    },
+    {
+      "kind": "route_turn_in",
+      "id": "MLT-119",
+      "label": "背面から正面へ回転",
+      "sprite": "malt_turn_180_to_000_v01_mlt-119.png",
+      "originalUrl": "malt_turn_180_to_000_v01_mlt-119.gif",
+      "source": "[local source retained in release archive]",
+      "sourceSHA256": "f122523996037115b5854ee89e0f37c421887cb0422328819325f773dae79a3f",
+      "width": 256,
+      "height": 768,
+      "bodyHeight": 552,
+      "frames": [
+        {
+          "index": 0,
+          "durationMs": 220,
+          "footX": 132.5,
+          "footY": 665,
+          "bounds": [
+            15,
+            113,
+            253,
+            665
+          ]
+        },
+        {
+          "index": 1,
+          "durationMs": 220,
+          "footX": 132.5,
+          "footY": 665,
+          "bounds": [
+            29,
+            113,
+            253,
+            665
+          ]
+        },
+        {
+          "index": 2,
+          "durationMs": 220,
+          "footX": 132.5,
+          "footY": 665,
+          "bounds": [
+            31,
+            113,
+            237,
+            667
+          ]
+        },
+        {
+          "index": 3,
+          "durationMs": 220,
+          "footX": 132.5,
+          "footY": 665,
+          "bounds": [
+            24,
+            113,
+            230,
+            670
+          ]
+        },
+        {
+          "index": 4,
+          "durationMs": 220,
+          "footX": 132.5,
+          "footY": 665,
+          "bounds": [
+            39,
+            113,
+            237,
+            675
+          ]
+        },
+        {
+          "index": 5,
+          "durationMs": 220,
+          "footX": 132.5,
+          "footY": 665,
+          "bounds": [
+            31,
+            113,
+            227,
+            676
+          ]
+        },
+        {
+          "index": 6,
+          "durationMs": 220,
+          "footX": 132.5,
+          "footY": 665,
+          "bounds": [
+            20,
+            113,
+            234,
+            675
+          ]
+        },
+        {
+          "index": 7,
+          "durationMs": 220,
+          "footX": 132.5,
+          "footY": 665,
+          "bounds": [
+            9,
+            112,
+            247,
+            673
+          ]
+        }
+      ],
+      "durationMs": 1760,
+      "normalization": "倍率固定、横原点固定。歩行は支持足の最下点を接地線へ補正。",
+      "corrections": [
+        {
+          "frame": 0,
+          "offsetY": 0
+        },
+        {
+          "frame": 1,
+          "offsetY": 0
+        },
+        {
+          "frame": 2,
+          "offsetY": 0
+        },
+        {
+          "frame": 3,
+          "offsetY": 0
+        },
+        {
+          "frame": 4,
+          "offsetY": 0
+        },
+        {
+          "frame": 5,
+          "offsetY": 0
+        },
+        {
+          "frame": 6,
+          "offsetY": 0
+        },
+        {
+          "frame": 7,
+          "offsetY": 0
+        }
+      ],
+      "status": "TEST・制作者確認待ち",
+      "autoCandidate": true
+    },
+    {
+      "kind": "route_walk_out",
+      "id": "MLT-124",
+      "label": "背面歩行・接地補正版",
+      "sprite": "malt_walk_180_v01_mlt-124_gait-v02.png",
+      "originalUrl": "malt_walk_180_v01_mlt-124.gif",
+      "source": "[local source retained in release archive]",
+      "sourceSHA256": "1f9e4a601eb47fe7a82d8c5978297a90301761649629bd6f76be13c723c2e884",
+      "width": 443,
+      "height": 443,
+      "bodyHeight": 411,
+      "frames": [
+        {
+          "index": 0,
+          "durationMs": 230,
+          "footX": 222,
+          "footY": 420,
+          "bounds": [
+            129,
+            9,
+            320,
+            420
+          ]
+        },
+        {
+          "index": 1,
+          "durationMs": 230,
+          "footX": 222,
+          "footY": 420,
+          "bounds": [
+            126,
+            9,
+            319,
+            420
+          ]
+        },
+        {
+          "index": 2,
+          "durationMs": 230,
+          "footX": 222,
+          "footY": 420,
+          "bounds": [
+            124,
+            9,
+            315,
+            421
+          ]
+        },
+        {
+          "index": 3,
+          "durationMs": 230,
+          "footX": 222,
+          "footY": 420,
+          "bounds": [
+            128,
+            8,
+            315,
+            421
+          ]
+        },
+        {
+          "index": 4,
+          "durationMs": 230,
+          "footX": 222,
+          "footY": 420,
+          "bounds": [
+            130,
+            11,
+            317,
+            412
+          ]
+        },
+        {
+          "index": 5,
+          "durationMs": 230,
+          "footX": 222,
+          "footY": 420,
+          "bounds": [
+            135,
+            11,
+            319,
+            415
+          ]
+        },
+        {
+          "index": 6,
+          "durationMs": 230,
+          "footX": 222,
+          "footY": 420,
+          "bounds": [
+            132,
+            11,
+            319,
+            416
+          ]
+        },
+        {
+          "index": 7,
+          "durationMs": 230,
+          "footX": 222,
+          "footY": 420,
+          "bounds": [
+            131,
+            11,
+            320,
+            415
+          ]
+        }
+      ],
+      "durationMs": 1840,
+      "normalization": "倍率固定、横原点固定。歩行は支持足の最下点を接地線へ補正。",
+      "corrections": [
+        {
+          "frame": 0,
+          "offsetY": 0
+        },
+        {
+          "frame": 1,
+          "offsetY": 0
+        },
+        {
+          "frame": 2,
+          "offsetY": -1
+        },
+        {
+          "frame": 3,
+          "offsetY": -1
+        },
+        {
+          "frame": 4,
+          "offsetY": 8
+        },
+        {
+          "frame": 5,
+          "offsetY": 5
+        },
+        {
+          "frame": 6,
+          "offsetY": 4
+        },
+        {
+          "frame": 7,
+          "offsetY": 5
+        }
+      ],
+      "status": "TEST・制作者確認待ち",
+      "autoCandidate": true,
+      "loopIndices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "stopIndex": 7,
+      "cycleDurationMs": 1610,
+      "gaitNote": "末尾の停止コマ7を歩行ループから外し、到着時だけ使用。速度と移動を同じ7コマ周期へ同期。足の形状自体は再生成していない。"
+    },
+    {
+      "kind": "route_walk_in",
+      "id": "MLT-126",
+      "label": "正面歩行・接地補正版",
+      "sprite": "malt_walk_000_v01_mlt-126_gait-v02.png",
+      "originalUrl": "malt_walk_000_v01_mlt-126.gif",
+      "source": "[local source retained in release archive]",
+      "sourceSHA256": "5324709791c732be47d6fd307de85e790b32afe512a4623a7174c3e713e27ce1",
+      "width": 443,
+      "height": 443,
+      "bodyHeight": 423,
+      "frames": [
+        {
+          "index": 0,
+          "durationMs": 180,
+          "footX": 224.5,
+          "footY": 429,
+          "bounds": [
+            123,
+            6,
+            325,
+            429
+          ]
+        },
+        {
+          "index": 1,
+          "durationMs": 180,
+          "footX": 224.5,
+          "footY": 429,
+          "bounds": [
+            125,
+            6,
+            324,
+            431
+          ]
+        },
+        {
+          "index": 2,
+          "durationMs": 180,
+          "footX": 224.5,
+          "footY": 429,
+          "bounds": [
+            128,
+            6,
+            325,
+            431
+          ]
+        },
+        {
+          "index": 3,
+          "durationMs": 180,
+          "footX": 224.5,
+          "footY": 429,
+          "bounds": [
+            124,
+            6,
+            329,
+            430
+          ]
+        },
+        {
+          "index": 4,
+          "durationMs": 180,
+          "footX": 224.5,
+          "footY": 429,
+          "bounds": [
+            119,
+            6,
+            326,
+            427
+          ]
+        },
+        {
+          "index": 5,
+          "durationMs": 180,
+          "footX": 224.5,
+          "footY": 429,
+          "bounds": [
+            119,
+            6,
+            327,
+            430
+          ]
+        },
+        {
+          "index": 6,
+          "durationMs": 180,
+          "footX": 224.5,
+          "footY": 429,
+          "bounds": [
+            119,
+            6,
+            330,
+            431
+          ]
+        },
+        {
+          "index": 7,
+          "durationMs": 180,
+          "footX": 224.5,
+          "footY": 429,
+          "bounds": [
+            118,
+            6,
+            332,
+            433
+          ]
+        }
+      ],
+      "durationMs": 1440,
+      "normalization": "倍率固定、横原点固定。歩行は支持足の最下点を接地線へ補正。",
+      "corrections": [
+        {
+          "frame": 0,
+          "offsetY": 0
+        },
+        {
+          "frame": 1,
+          "offsetY": -2
+        },
+        {
+          "frame": 2,
+          "offsetY": -2
+        },
+        {
+          "frame": 3,
+          "offsetY": -1
+        },
+        {
+          "frame": 4,
+          "offsetY": 2
+        },
+        {
+          "frame": 5,
+          "offsetY": -1
+        },
+        {
+          "frame": 6,
+          "offsetY": -2
+        },
+        {
+          "frame": 7,
+          "offsetY": -4
+        }
+      ],
+      "status": "TEST・制作者確認待ち",
+      "autoCandidate": true,
+      "loopIndices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "stopIndex": 7,
+      "cycleDurationMs": 1260,
+      "gaitNote": "末尾の停止コマ7を歩行ループから外し、到着時だけ使用。速度と移動を同じ7コマ周期へ同期。足の形状自体は再生成していない。"
+    },
+    {
+      "kind": "route_window_look",
+      "id": "MLT-127",
+      "label": "窓を見る",
+      "sprite": "malt_look_window_225_v01_mlt-127.png",
+      "originalUrl": "malt_look_window_225_v01_mlt-127.gif",
+      "source": "[local source retained in release archive]",
+      "sourceSHA256": "4d93a2692f9fd44fdd0d9f292fecca1a43b54bc50e4d1f68f813fd84f13bf867",
+      "width": 443,
+      "height": 443,
+      "bodyHeight": 423,
+      "frames": [
+        {
+          "index": 0,
+          "durationMs": 180,
+          "footX": 213,
+          "footY": 432,
+          "bounds": [
+            131,
+            9,
+            317,
+            432
+          ]
+        },
+        {
+          "index": 1,
+          "durationMs": 180,
+          "footX": 213,
+          "footY": 432,
+          "bounds": [
+            132,
+            9,
+            318,
+            432
+          ]
+        },
+        {
+          "index": 2,
+          "durationMs": 180,
+          "footX": 213,
+          "footY": 432,
+          "bounds": [
+            133,
+            9,
+            325,
+            432
+          ]
+        },
+        {
+          "index": 3,
+          "durationMs": 180,
+          "footX": 213,
+          "footY": 432,
+          "bounds": [
+            134,
+            10,
+            327,
+            432
+          ]
+        },
+        {
+          "index": 4,
+          "durationMs": 180,
+          "footX": 213,
+          "footY": 432,
+          "bounds": [
+            133,
+            9,
+            326,
+            432
+          ]
+        },
+        {
+          "index": 5,
+          "durationMs": 180,
+          "footX": 213,
+          "footY": 432,
+          "bounds": [
+            132,
+            9,
+            326,
+            432
+          ]
+        },
+        {
+          "index": 6,
+          "durationMs": 180,
+          "footX": 213,
+          "footY": 432,
+          "bounds": [
+            133,
+            9,
+            326,
+            432
+          ]
+        },
+        {
+          "index": 7,
+          "durationMs": 180,
+          "footX": 213,
+          "footY": 432,
+          "bounds": [
+            134,
+            9,
+            327,
+            432
+          ]
+        }
+      ],
+      "durationMs": 1440,
+      "normalization": "倍率固定、横原点固定。歩行は支持足の最下点を接地線へ補正。",
+      "corrections": [
+        {
+          "frame": 0,
+          "offsetY": 0
+        },
+        {
+          "frame": 1,
+          "offsetY": 0
+        },
+        {
+          "frame": 2,
+          "offsetY": 0
+        },
+        {
+          "frame": 3,
+          "offsetY": 0
+        },
+        {
+          "frame": 4,
+          "offsetY": 0
+        },
+        {
+          "frame": 5,
+          "offsetY": 0
+        },
+        {
+          "frame": 6,
+          "offsetY": 0
+        },
+        {
+          "frame": 7,
+          "offsetY": 0
+        }
+      ],
+      "status": "TEST・制作者確認待ち",
+      "autoCandidate": true
+    }
+  ],
+  "speech": {
+    "minMs": 1000,
+    "maxMs": 2200,
+    "jaMsPerChar": 65,
+    "enMsPerChar": 28,
+    "attentionMs": 260
+  },
+  "sound": {
+    "available": true,
+    "url": "malt_call_bell_01.mp3",
+    "volume": 0.7,
+    "loop": false,
+    "source": "[local source retained in release archive]",
+    "sourceSHA256": "0d0a4a2bd7858ac276adb31f43e006dfa4e5820d7f1a72635b4e7f85217ded01",
+    "bytes": 21465
+  },
+  "visitor": {
+    "storageKey": "malt.tearoom.visitor.v1",
+    "productionConnected": false,
+    "reason": "既存接客TESTはrealVisitorDataConnected:false。正式訪問者のベル初回説明フィールドは確認できず、TEST専用の永続アダプターを使用。"
+  },
+  "bubbleProfiles": {
+    "desktop": {
+      "fontSize": 20,
+      "maxWidth": 680,
+      "minWidth": 380
+    },
+    "mobile": {
+      "fontSize": 18,
+      "maxWidth": 520,
+      "minWidth": 270
+    }
+  },
+  "mouthSix": {
+    "id": "MALT_MOUTH_MEDIUM_20261210",
+    "sprite": "malt-mouth-medium-20261210-atlas.png",
+    "source": "[local source retained in release archive]",
+    "sourceSHA256": "6091a56bde8debfa490d41743ab414b969595024f02a2cdb98cd5c682e69463e",
+    "labels": [
+      "closed",
+      "a",
+      "i",
+      "u",
+      "e",
+      "o"
+    ],
+    "cellWidth": 256,
+    "cellHeight": 128,
+    "frameMs": 290,
+    "sequence": [
+      0,
+      2,
+      1,
+      2,
+      0,
+      2,
+      4,
+      0
+    ],
+    "target": {
+      "x": 470.2,
+      "y": 310.9,
+      "width": 194.56,
+      "height": 156.16
+    },
+    "crop": {
+      "x": 75,
+      "y": 247,
+      "width": 370,
+      "height": 125
+    },
+    "flapPatterns": [
+      [
+        0,
+        2,
+        1,
+        2,
+        0,
+        2,
+        4,
+        0
+      ],
+      [
+        0,
+        1,
+        2,
+        0,
+        2,
+        4,
+        2,
+        0
+      ],
+      [
+        0,
+        2,
+        4,
+        2,
+        0,
+        1,
+        2,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        1,
+        2,
+        0,
+        4,
+        0
+      ]
+    ],
+    "flapNote": "通常会話は閉じ口・あ・い・えのみ。う・おは使わず、8拍ごとに異なる並びを選ぶ。静止確認の6口形は保持。",
+    "directPatch": true,
+    "ratioAdjustment": {
+      "scaleX": 0.76,
+      "scaleY": 1.22,
+      "fixedCenter": [
+        569,
+        378
+      ],
+      "offsetYFromInitial": 6
+    }
+  },
+  "frontGifEnabled": true,
+  "motionPlaybackRate": 0.5,
+  "conversationLife": {
+    "blinkSprite": "malt-front-blink-eyes-20261210.png",
+    "blinkTargets": [
+      {
+        "x": 447,
+        "y": 219,
+        "width": 76,
+        "height": 70
+      },
+      {
+        "x": 603,
+        "y": 219,
+        "width": 76,
+        "height": 70
+      }
+    ],
+    "blinkMinMs": 4200,
+    "blinkMaxMs": 7800,
+    "blinkDurationMs": 320,
+    "firstWorkMs": 8000,
+    "workMinMs": 14000,
+    "workMaxMs": 22000,
+    "workKinds": [
+      "wipe",
+      "coffee_work"
+    ],
+    "sourceBlinkSHA256": "d282da891ab689598113c7020dc1c645cc31b258b4a3d07159f5cd24ff6defa1",
+    "wipeRepeatCount": 5
+  },
+  "idleWork": {
+    "delayMs": 3200,
+    "wipeMinCycles": 6,
+    "wipeMaxCycles": 9,
+    "glanceMs": 3200,
+    "enabled": true
+  },
+  "roomRoutes": {
+    "weatherLines": {
+      "sunny": [
+        {
+          "id": "MALT_SUN_001",
+          "lines": {
+            "ja": [
+              "今日は気持ちのいい日ですね。"
+            ],
+            "en": [
+              "It’s a lovely day today."
+            ]
+          }
+        },
+        {
+          "id": "MALT_SUN_002",
+          "lines": {
+            "ja": [
+              "窓の外を眺めていると、つい仕事の手が止まりましてね。"
+            ],
+            "en": [
+              "I sometimes forget my work when I look out the window."
+            ]
+          }
+        },
+        {
+          "id": "MALT_SUN_003",
+          "lines": {
+            "ja": [
+              "こんな日は、森の散歩も楽しそうですね。"
+            ],
+            "en": [
+              "A lovely day for a walk in the forest."
+            ]
+          }
+        },
+        {
+          "id": "MALT_SUN_004",
+          "lines": {
+            "ja": [
+              "今日は木漏れ日がきれいですね。"
+            ],
+            "en": [
+              "The sunlight through the leaves is lovely today."
+            ]
+          }
+        }
+      ],
+      "rain": [
+        {
+          "id": "MALT_RAIN_001",
+          "lines": {
+            "ja": [
+              "今日はよく降りますね。",
+              "雨がやむまで、ごゆっくり。"
+            ],
+            "en": [
+              "It’s really coming down today.",
+              "Stay until the rain passes, if you like."
+            ]
+          }
+        },
+        {
+          "id": "MALT_RAIN_002",
+          "lines": {
+            "ja": [
+              "雨の日は、お茶を淹れる音がよく聞こえるんですよ。"
+            ],
+            "en": [
+              "On rainy days, I seem to hear the tea being poured more clearly."
+            ]
+          }
+        },
+        {
+          "id": "MALT_RAIN_003",
+          "lines": {
+            "ja": [
+              "雨音というのも、なかなかいい音楽ですね。"
+            ],
+            "en": [
+              "The sound of rain makes rather lovely music."
+            ]
+          }
+        },
+        {
+          "id": "MALT_RAIN_004",
+          "lines": {
+            "ja": [
+              "こんな日は、温かいミルクティーもいいものですよ。"
+            ],
+            "en": [
+              "A warm milk tea is lovely on a day like this."
+            ]
+          }
+        },
+        {
+          "id": "MALT_RAIN_005",
+          "lines": {
+            "ja": [
+              "雨音を聞きながらのお茶も、いいものですよ。"
+            ],
+            "en": [
+              "Tea with the sound of rain is a lovely thing."
+            ]
+          }
+        }
+      ],
+      "snow": [
+        {
+          "id": "MALT_SNOW_001",
+          "lines": {
+            "ja": [
+              "おや、ずいぶん降ってきましたね。"
+            ],
+            "en": [
+              "Oh, the snow is really coming down."
+            ]
+          }
+        },
+        {
+          "id": "MALT_SNOW_002",
+          "lines": {
+            "ja": [
+              "森もすっかり雪化粧です。"
+            ],
+            "en": [
+              "The forest is all dressed in white."
+            ]
+          }
+        },
+        {
+          "id": "MALT_SNOW_003",
+          "lines": {
+            "ja": [
+              "外は寒いでしょう。",
+              "ここで少し温まっていってください。"
+            ],
+            "en": [
+              "It must be cold out there.",
+              "Stay and warm up a little."
+            ]
+          }
+        },
+        {
+          "id": "MALT_SNOW_004",
+          "lines": {
+            "ja": [
+              "雪の日は不思議と森が静かになるんですよ。"
+            ],
+            "en": [
+              "The forest grows strangely quiet when it snows."
+            ]
+          }
+        },
+        {
+          "id": "MALT_SNOW_005",
+          "lines": {
+            "ja": [
+              "こんな日は、シナモンの香りが恋しくなりましてね。"
+            ],
+            "en": [
+              "On days like this, I long for the scent of cinnamon."
+            ]
+          }
+        }
+      ],
+      "night": [
+        {
+          "id": "MALT_NIGHT_001",
+          "lines": {
+            "ja": [
+              "すっかり日が暮れましたね。"
+            ],
+            "en": [
+              "Night has settled in."
+            ]
+          }
+        },
+        {
+          "id": "MALT_NIGHT_002",
+          "lines": {
+            "ja": [
+              "夜の森も、なかなかいいものですよ。"
+            ],
+            "en": [
+              "The forest is lovely at night, too."
+            ]
+          }
+        },
+        {
+          "id": "MALT_NIGHT_003",
+          "lines": {
+            "ja": [
+              "今夜は星風テラスから、きれいな星が見えるかもしれませんね。"
+            ],
+            "en": [
+              "You might see some lovely stars from the terrace tonight."
+            ]
+          }
+        },
+        {
+          "id": "MALT_NIGHT_004",
+          "lines": {
+            "ja": [
+              "こんな時間には、カフェインの入っていないお茶もいいですよ。"
+            ],
+            "en": [
+              "A caffeine-free tea can be lovely at this hour."
+            ]
+          }
+        },
+        {
+          "id": "MALT_NIGHT_005",
+          "lines": {
+            "ja": [
+              "今日も一日、お疲れさまでした。"
+            ],
+            "en": [
+              "I hope you can unwind after your day."
+            ]
+          }
+        },
+        {
+          "id": "MALT_NIGHT_006",
+          "lines": {
+            "ja": [
+              "夜の森は静かでしょう。",
+              "私もこの時間が好きなんです。"
+            ],
+            "en": [
+              "The forest is quiet at night, isn’t it?",
+              "I’m fond of this hour."
+            ]
+          }
+        }
+      ]
+    },
+    "weatherAssets": {
+      "sunny": "window-weather-sunny.webp",
+      "rain": "window-weather-rain.webp",
+      "snow": "window-weather-snow.webp",
+      "night": "window-weather-night.webp"
+    },
+    "landscapeId": "lyr_fa95febeaea84013",
+    "defaultWeather": "sunny",
+    "destinations": {
+      "desktop": {
+        "shelf": {
+          "x": 1120,
+          "y": 920,
+          "scale": 0.9
+        },
+        "window": {
+          "x": 870,
+          "y": 900,
+          "scale": 0.9
+        },
+        "backroom": {
+          "x": 1530,
+          "y": 870,
+          "scale": 0.86
+        }
+      },
+      "mobile": {
+        "shelf": {
+          "x": 1190,
+          "y": 1660,
+          "scale": 0.9
+        },
+        "window": {
+          "x": 900,
+          "y": 1640,
+          "scale": 0.9
+        },
+        "backroom": {
+          "x": 1680,
+          "y": 1610,
+          "scale": 0.86
+        }
+      }
+    },
+    "shelfActionPending": false,
+    "autoEnabled": true,
+    "walkPlaybackRate": 0.85,
+    "turnPlaybackRate": 2,
+    "backroomForeground": {
+      "desktop": "lyr_e32891f833b14ff8",
+      "mobile": "lyr_2eb76521e33468a0"
+    },
+    "backroomInteriorLayer": "lyr_6ab92ea036f248f3"
+  }
+}

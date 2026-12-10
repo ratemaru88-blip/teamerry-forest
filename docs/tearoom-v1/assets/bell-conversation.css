@@ -1,0 +1,4 @@
+#scene .call-bell{pointer-events:auto!important;cursor:pointer}#scene .call-bell:focus-visible{outline:2px solid #e7d69d;outline-offset:3px}.bell-leaf-press{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;object-fit:contain;clip-path:polygon(30% 0,68% 0,68% 32%,30% 32%);pointer-events:none}#bellAudit{font-size:12px}#bellStatus{color:#ebd7a3}.bell-test-controls a{color:#d8dfaa}.bell-talk-canvas{background:transparent}.bell-test-controls select{max-width:230px}
+
+/* Malt TEST only: passive automatic conversation surface. */
+.collection-bubble{cursor:default}.collection-bubble::after,.collection-bubble::before{display:none!important;content:none!important}

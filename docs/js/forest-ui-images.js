@@ -6,7 +6,7 @@
     shrine: ["forest-fortune", "Forest Fortune", "600 / 599"],
     onsen: ["yukemuri-onsen", "Yukemuri Onsen", "150 / 500"],
     blog: ["unforgotten-cave", "The Unforgotten Cave", "500 / 227"],
-    contact: [null, null, "700 / 568"],
+    contact: ["marrows-tea-room", "Marrow’s Tea Room", "700 / 568"],
     observatory: [null, "Starwind Terrace", "638 / 1318"]
   };
   const key = portal => [...portal.classList].find(name => name.startsWith("forest-portal--"))?.replace("forest-portal--", "");
@@ -26,6 +26,7 @@
   function apply(locale) {
     document.documentElement.lang = locale;
     for (const {portal,type,img,src,aria,alt} of portals) {
+      if (type === "contact") portal.href = `./tea_room.html?lang=${locale}`;
       if (type === "fortune") portal.href = `./kids-fortune-cookie/?entrance=1&lang=${locale}`;
       img.src = image(type,src,locale);
       img.alt = locale === "en" ? label(type,aria,locale) : alt;

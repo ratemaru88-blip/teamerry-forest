@@ -1,0 +1,26 @@
+{
+  "testOnly": false,
+  "status": "provisional",
+  "bgm": {
+    "title": "A Little Woodland Café",
+    "url": "tea-room-bgm-woodland-cafe.mp3",
+    "source": "[local source retained in release archive]",
+    "sourceSHA256": "326ceb0835d68cd5b6969e71b2a9fba251f7369e4402bc4246b51ccd78476a46",
+    "volume": 0.1,
+    "fadeInSeconds": 3,
+    "loop": true
+  },
+  "chime": {
+    "title": "ドアチャイム4",
+    "url": "tea-room-door-chime-04.mp3",
+    "source": "[local source retained in release archive]",
+    "requestedSource": "[local source retained in release archive]",
+    "sourceSHA256": "371b27c50e72d555bdc882752219b3c1e6b4f209e3ed6b61292c4410fa317228",
+    "volume": 0.7,
+    "loop": false
+  },
+  "settingsKey": "malt-tearoom-audio-v1",
+  "se": {
+    "volume": 0.28
+  }
+}
