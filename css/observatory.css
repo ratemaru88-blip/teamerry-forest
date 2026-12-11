@@ -73,6 +73,7 @@ body {
 
 /* 妖精エリア */
 .fairy-area {
+  --fairy-top: 61.053%;
   position: absolute;
   inset: 0;
   z-index: 30;
@@ -81,8 +82,8 @@ body {
 
 .fairy {
   position: absolute;
-  left: 44.01%;
-  top: 55.74%;
+  left: 44.538%;
+  top: var(--fairy-top);
   width: 16.3%;
   height: auto;
   filter: drop-shadow(0 8px 10px rgba(0, 0, 0, 0.35));
@@ -91,8 +92,10 @@ body {
 
 .fairy-balloon {
   position: absolute;
-  left: 35.89%;
-  top: 43.24%;
+  left: 37.033%;
+  /* Anchor the balloon bottom above Lill as its text wraps on resize. */
+  top: auto;
+  bottom: calc(100% - var(--fairy-top) + 26px);
   box-sizing: border-box;
   width: 31.88%;
   min-width: 0;
@@ -836,7 +839,7 @@ body {
   color: #4d3b2f;
   background:
     linear-gradient(180deg, rgba(255, 252, 238, 0.9), rgba(244, 225, 187, 0.88)),
-    url("../assets/images/observatory/bottle_mail/paper_letter_v01.png");
+    url("../assets/images/observatory/bottle_mail/paper_letter_v01.webp");
   background-position: center;
   background-size: 100% 100%;
   background-repeat: no-repeat;

@@ -12,7 +12,7 @@ function getForestDisplayName() {
 
 function updateWriterNames() {
   document.querySelectorAll("#writerName, #bottleWriterName, #wishWriterName, .writer-name").forEach((element) => {
-    element.textContent = getForestDisplayName();
+    window.TeaMerryLillLocale.writerName(element, getForestDisplayName());
   });
 }
 
@@ -23,6 +23,7 @@ window.TeaMerryForestName = {
 window.getForestDisplayName = getForestDisplayName;
 
 document.addEventListener("DOMContentLoaded", () => {
+  const lillLocale = window.TeaMerryLillLocale;
   const feedbackParams = new URLSearchParams(location.search);
   const musicalFeedback = feedbackParams.get("feedback") === "musical_feedback"
     && feedbackParams.get("work") === "boku-no-takaramono"
@@ -89,7 +90,8 @@ document.addEventListener("DOMContentLoaded", () => {
   const driftBottleArrivalAudio = typeof Audio === "function" ? new Audio(driftBottleArrivalSePath) : null;
   const observatoryBgmAudio = document.getElementById("observatoryBgmAudio");
   const driftBottleModalCloseDuration = 520;
-  let observatoryVideoFallbackTimer = null;
+  let cancelObservatoryVideoFallback = null;
+  let observatoryBgmController = null;
   let observatoryVideoReturnFocus = null;
   let driftBottleModalCloseTimer = null;
   let wishHokkoriMessagesPromise = null;
@@ -166,7 +168,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   if (driftBottleArrivalAudio) {
     driftBottleArrivalAudio.volume = 0.45;
-    driftBottleArrivalAudio.preload = "auto";
+    driftBottleArrivalAudio.preload = "none";
   }
 
   updateWriterNames();
@@ -193,54 +195,165 @@ document.addEventListener("DOMContentLoaded", () => {
     if (!observatoryBgmAudio) {
       return;
     }
-    observatoryBgmAudio.src = isNight ? observatoryNightBgmPath : observatoryDayBgmPath;
+
+    const targetVolume = 0.16;
+    const introReadingMs = 5000;
+    const quietMs = 3000;
+    const fadeMs = 4000;
+    const bgmPath = isNight ? observatoryNightBgmPath : observatoryDayBgmPath;
+    let state = "waiting-intro";
+    let introTimer = null;
+    let quietTimer = null;
+    let fadeFrame = null;
+    let loadStarted = false;
+    let startDue = false;
+    let gestureRetryArmed = false;
+    let playPending = false;
+
     observatoryBgmAudio.loop = true;
-    observatoryBgmAudio.volume = 0.16;
-    observatoryBgmAudio.preload = "auto";
-    let bgmUnlocked = false;
-    window.TeaMerryObservatoryBgm = {
-      audio: observatoryBgmAudio,
-      mode: isNight ? "night" : "day",
-      path: observatoryBgmAudio.src,
-      play: () => tryPlayObservatoryBgm(),
+    observatoryBgmAudio.volume = 0;
+    observatoryBgmAudio.preload = "none";
+
+    const publishState = () => {
+      window.TeaMerryObservatoryBgm = {
+        audio: observatoryBgmAudio,
+        mode: isNight ? "night" : "day",
+        path: bgmPath,
+        play: () => tryPlay(),
+        state,
+        targetVolume,
+        introReadingMs,
+        quietMs,
+        fadeMs,
+      };
     };
 
-    const removeUnlockListeners = () => {
-      document.removeEventListener("pointerdown", handleBgmUnlock, true);
-      document.removeEventListener("click", handleBgmUnlock, true);
-      document.removeEventListener("keydown", handleBgmUnlock, true);
-      window.removeEventListener("message", handleBgmMessage);
+    const ensureLoaded = () => {
+      if (loadStarted) return;
+      loadStarted = true;
+      observatoryBgmAudio.src = bgmPath;
+      observatoryBgmAudio.preload = "auto";
+      observatoryBgmAudio.load();
     };
 
-    const handleBgmMessage = (event) => {
-      if (event?.data?.type === "tbalance-native-unlock-audio") {
-        tryPlayObservatoryBgm();
+    const fadeIn = () => {
+      if (state === "fading" || state === "playing") return;
+      state = "fading";
+      publishState();
+      const startedAt = performance.now();
+      const step = (now) => {
+        const progress = Math.min(1, (now - startedAt) / fadeMs);
+        // ゆっくり立ち上がる ease-in-out。最終音量は既存の0.16を維持する。
+        const eased = progress < 0.5
+          ? 2 * progress * progress
+          : 1 - Math.pow(-2 * progress + 2, 2) / 2;
+        observatoryBgmAudio.volume = targetVolume * eased;
+        if (progress < 1) {
+          fadeFrame = window.requestAnimationFrame(step);
+        } else {
+          fadeFrame = null;
+          observatoryBgmAudio.volume = targetVolume;
+          state = "playing";
+          publishState();
+        }
+      };
+      fadeFrame = window.requestAnimationFrame(step);
+    };
+
+    const armGestureRetry = () => {
+      if (gestureRetryArmed) return;
+      gestureRetryArmed = true;
+      const retry = () => {
+        document.removeEventListener("pointerdown", retry, true);
+        document.removeEventListener("click", retry, true);
+        document.removeEventListener("keydown", retry, true);
+        gestureRetryArmed = false;
+        if (startDue) void tryPlay();
+      };
+      document.addEventListener("pointerdown", retry, { once: true, capture: true });
+      document.addEventListener("click", retry, { once: true, capture: true });
+      document.addEventListener("keydown", retry, { once: true, capture: true });
+    };
+
+    const tryPlay = async () => {
+      if (!startDue || playPending || state === "fading" || state === "playing") return;
+      playPending = true;
+      ensureLoaded();
+      observatoryBgmAudio.volume = 0;
+      try {
+        await observatoryBgmAudio.play();
+        fadeIn();
+      } catch (error) {
+        // 自動再生が許可されていない場合は、静寂条件を満たした後の
+        // 次のユーザー操作でフェードインする。導入前に鳴らすことはしない。
+        state = "waiting-gesture";
+        publishState();
+        armGestureRetry();
+      } finally {
+        playPending = false;
       }
     };
 
-    function tryPlayObservatoryBgm() {
-      if (bgmUnlocked && !observatoryBgmAudio.paused) {
-        return Promise.resolve();
+    const beginQuietPeriod = (reason) => {
+      if (state !== "waiting-intro" && state !== "intro-reading") return;
+      window.clearTimeout(introTimer);
+      introTimer = null;
+      state = "quiet";
+      publishState();
+      // 静かな時間の間に読み込みだけ進め、音はまだ出さない。
+      ensureLoaded();
+      quietTimer = window.setTimeout(() => {
+        quietTimer = null;
+        startDue = true;
+        state = "starting";
+        publishState();
+        void tryPlay();
+      }, quietMs);
+      if (reason) {
+        window.TeaMerryObservatoryBgm.introEndReason = reason;
       }
-      return observatoryBgmAudio.play()
-        .then(() => {
-          bgmUnlocked = true;
-          removeUnlockListeners();
-        })
-        .catch(() => {
-          bgmUnlocked = false;
-        });
-    }
+    };
 
-    function handleBgmUnlock() {
-      tryPlayObservatoryBgm();
-    }
+    observatoryBgmController = {
+      introShown() {
+        if (state !== "waiting-intro") return;
+        state = "intro-reading";
+        publishState();
+        // 現行の導入は1行表示で明示的な終了イベントがないため、
+        // 表示後の読了時間を会話終了として扱う。
+        introTimer = window.setTimeout(() => beginQuietPeriod("reading-time"), introReadingMs);
+      },
+      introFinished(reason = "skipped") {
+        beginQuietPeriod(reason);
+      },
+      get state() {
+        return state;
+      },
+    };
 
-    document.addEventListener("pointerdown", handleBgmUnlock, true);
-    document.addEventListener("click", handleBgmUnlock, true);
-    document.addEventListener("keydown", handleBgmUnlock, true);
-    window.addEventListener("message", handleBgmMessage);
-    tryPlayObservatoryBgm();
+    window.addEventListener("message", (event) => {
+      if (event.origin === window.location.origin && event.data?.type === "tbalance-native-unlock-audio") {
+        void tryPlay();
+      }
+    });
+    publishState();
+
+    // 導入会話を表示しない入口（感想フォーム等）では、表示を優先した後、
+    // 静かな時間を置いてから開始する。再訪時も導入が再表示される現行仕様では
+    // introShown() 側が先に働き、このフォールバックは二重開始しない。
+    if (musicalFeedback) {
+      const schedule = () => beginQuietPeriod("no-intro");
+      if (document.readyState === "complete") window.setTimeout(schedule, 1500);
+      else window.addEventListener("load", () => window.setTimeout(schedule, 1500), { once: true });
+    }
+  }
+
+  function notifyObservatoryIntroShown() {
+    observatoryBgmController?.introShown();
+  }
+
+  function notifyObservatoryIntroFinished(reason) {
+    observatoryBgmController?.introFinished(reason);
   }
 
   const fairies = [
@@ -308,35 +421,44 @@ document.addEventListener("DOMContentLoaded", () => {
   fairyImage.alt = selectedFairy.alt;
 
   async function setInitialFairyMessage() {
-    if (feedbackFinished) return;
+    if (feedbackFinished) {
+      notifyObservatoryIntroFinished("feedback-finished");
+      return;
+    }
     if (!fairyBalloon) {
+      notifyObservatoryIntroFinished("no-balloon");
       return;
     }
 
     if (lillReactionState) {
+      notifyObservatoryIntroFinished("reaction-active");
       return;
     }
 
     if (typeof window.pickCharacterDialogue !== "function") {
-      fairyBalloon.textContent = selectedMessage;
+      showLillSpeech(selectedMessage, `code:selectedMessage:${isNight ? "night" : "day"}`);
+      notifyObservatoryIntroShown();
       return;
     }
 
     try {
-      const dialogueText = await window.pickCharacterDialogue({
+      const dialogue = await window.pickCharacterDialogue({
         character: "リル",
         place: "星風テラス",
         section: "導入",
         conditionTags: ["入室", isNight ? "夜" : "昼"],
-        time: isNight ? "夜" : "昼"
+        time: isNight ? "夜" : "昼",
+        returnDialogue: true
       });
       if (!lillReactionState && !feedbackFinished) {
-        fairyBalloon.textContent = dialogueText || selectedMessage;
+        showLillSpeech(dialogue?.text || selectedMessage, dialogue?.id || `code:selectedMessage:${isNight ? "night" : "day"}`);
+        notifyObservatoryIntroShown();
       }
     } catch (error) {
       console.warn("[TeaMerry Observatory] Dialogue Engine character dialogue failed:", error);
       if (!lillReactionState && !feedbackFinished) {
-        fairyBalloon.textContent = selectedMessage;
+        showLillSpeech(selectedMessage, `code:selectedMessage:${isNight ? "night" : "day"}`);
+        notifyObservatoryIntroShown();
       }
     }
   }
@@ -475,9 +597,9 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   }
 
-  function showLillSpeech(message) {
+  function showLillSpeech(message, id) {
     if (fairyBalloon && message) {
-      fairyBalloon.textContent = message;
+      lillLocale.set(fairyBalloon, id, message);
     }
   }
 
@@ -554,7 +676,7 @@ document.addEventListener("DOMContentLoaded", () => {
       lines: [...selected.lines],
     };
     [fairyImage, fairyBalloon].forEach(element => element?.classList.add("is-reaction-active"));
-    showLillSpeech(lillReactionState.lines[0]);
+    showLillSpeech(lillReactionState.lines[0], `${lillReactionState.setId}#line1`);
     return true;
   }
 
@@ -571,7 +693,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const nextIndex = lillReactionState.currentIndex + 1;
     if (nextIndex < lillReactionState.lines.length) {
       lillReactionState.currentIndex = nextIndex;
-      showLillSpeech(lillReactionState.lines[nextIndex]);
+      showLillSpeech(lillReactionState.lines[nextIndex], `${lillReactionState.setId}#line${nextIndex + 1}`);
       return true;
     }
 
@@ -590,7 +712,7 @@ document.addEventListener("DOMContentLoaded", () => {
       if (feedbackFinished) return;
       feedbackFinished = true;
       if (bottleFlushVideo) bottleFlushVideo.pause();
-      fairyBalloon.textContent = "大切に読ませていただきます。";
+      showLillSpeech("大切に読ませていただきます。", "code:musicalFeedback.thanks");
       window.setTimeout(() => location.assign(new URL("./musical/boku-no-takaramono/pair-preview.html", location.href)), 3500);
       return;
     }
@@ -634,7 +756,8 @@ document.addEventListener("DOMContentLoaded", () => {
       .filter((message) => message.enabled && message.text);
   }
 
-  async function loadWishHokkoriMessages() {
+  async function loadWishHokkoriMessages(forceJapanese = false) {
+    if (!forceJapanese && window.TeaMerryWishEnglish.isEnglish()) return window.TeaMerryWishEnglish.load();
     if (!wishHokkoriMessagesPromise) {
       wishHokkoriMessagesPromise = fetch(wishStarTsvPath)
         .then((response) => {
@@ -763,12 +886,12 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     window.clearTimeout(showLilDriftBottleArrivalMessage.timer);
-    const previousMessage = fairyBalloon.textContent || selectedMessage;
-    fairyBalloon.textContent = driftBottleArrivalText;
+    const previousMessage = lillLocale.capture(fairyBalloon);
+    showLillSpeech(driftBottleArrivalText, "code:driftBottleArrivalText");
 
     showLilDriftBottleArrivalMessage.timer = window.setTimeout(() => {
-      if (!lillReactionState && fairyBalloon.textContent === driftBottleArrivalText) {
-        fairyBalloon.textContent = previousMessage || selectedMessage;
+      if (!lillReactionState && fairyBalloon.dataset.lillTextId === "code:driftBottleArrivalText") {
+        lillLocale.restore(fairyBalloon, previousMessage);
       }
     }, 4600);
   }
@@ -983,6 +1106,7 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   function renderDriftBottleLetterBody(message = {}) {
+    if (window.TeaMerryWishEnglish.renderEnglish(message, driftBottleBody)) return;
     if (!driftBottleBody) {
       return;
     }
@@ -1042,6 +1166,7 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   function fitDriftBottleLetterToPaper() {
+    if (driftBottleBody?.classList.contains("wish-english-body")) return;
     if (!driftBottleBody) {
       return;
     }
@@ -1128,6 +1253,7 @@ document.addEventListener("DOMContentLoaded", () => {
       driftBottleSender.textContent = `${message.displayName || "おさんぽさん"}より`;
     }
 
+    window.TeaMerryWishEnglish.decorateModal(message);
     renderDriftBottleLetterBody(message);
 
     window.clearTimeout(driftBottleModalCloseTimer);
@@ -1148,6 +1274,7 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   function openHokkoriBottleMessage(message, triggerElement) {
+    window.StarwindLite?.ensurePaper();
     if (!message || !driftBottleModal) {
       console.error("[TeaMerry Observatory] Drift bottle letter UI is not available for hokkori.");
       return;
@@ -1158,6 +1285,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     openDriftBottleMessage.current = {
+      ...(message.recordType === "editorial-fiction" ? message : {}),
       id: String(message.id || "").trim(),
       displayName: String(message.displayName || "おさんぽさん").trim() || "おさんぽさん",
       text: String(message.text || "").trim(),
@@ -1194,7 +1322,6 @@ document.addEventListener("DOMContentLoaded", () => {
     playDriftBottleReceiveAnimation.isPlaying = true;
 
     let isFinished = false;
-    let fallbackTimer = null;
 
     const finish = () => {
       if (isFinished) {
@@ -1202,9 +1329,6 @@ document.addEventListener("DOMContentLoaded", () => {
       }
 
       isFinished = true;
-      window.clearTimeout(fallbackTimer);
-      driftBottleReceiveVideo.removeEventListener("ended", finish);
-      driftBottleReceiveVideo.removeEventListener("error", finish);
       playDriftBottleReceiveAnimation.isPlaying = false;
       driftBottleReceive.classList.add("is-ending");
       window.setTimeout(() => {
@@ -1218,25 +1342,16 @@ document.addEventListener("DOMContentLoaded", () => {
     driftBottleReceive.classList.add("is-active");
     driftBottleReceive.setAttribute("aria-hidden", "false");
 
-    driftBottleReceiveVideo.removeEventListener("ended", finish);
-    driftBottleReceiveVideo.removeEventListener("error", finish);
-    driftBottleReceiveVideo.addEventListener("ended", finish, { once: true });
-    driftBottleReceiveVideo.addEventListener("error", finish, { once: true });
-
-    try {
-      driftBottleReceiveVideo.currentTime = 0;
-      const playPromise = driftBottleReceiveVideo.play();
-      if (playPromise && typeof playPromise.catch === "function") {
-        playPromise.catch(finish);
-      }
-    } catch (error) {
-      finish();
-    }
-
-    fallbackTimer = window.setTimeout(finish, 12000);
+    window.StarwindLite?.ensurePaper();
+    playVideoWithFallback(driftBottleReceiveVideo, {
+      fallbackDuration: 12000,
+      onFinish: finish,
+      registerGlobal: false,
+    });
   }
 
   function openDriftBottleMessage() {
+    window.StarwindLite?.ensurePaper();
     if (!openDriftBottleMessage.current || !driftBottleModal) {
       return;
     }
@@ -1325,6 +1440,7 @@ document.addEventListener("DOMContentLoaded", () => {
     sender.className = "hokkori-letter__sender";
     sender.textContent = `${item.displayName || "おさんぽさん"}より`;
 
+    window.TeaMerryBottleEnglish.decorateLetter(item, button, body, sender);
     button.append(body, sender);
     button.addEventListener("click", () => openHokkoriBottleMessage(item, button));
     return button;
@@ -1367,25 +1483,30 @@ document.addEventListener("DOMContentLoaded", () => {
     body.className = "wish-hokkori-star__body";
     body.textContent = preview;
 
+    window.TeaMerryWishEnglish.decorateStar(item, button, body);
     button.append(name, body);
     button.addEventListener("click", () => openHokkoriBottleMessage(item, button));
     return button;
   }
 
   async function renderWishHokkoriStars(targetDate) {
+    const requestId = renderWishHokkoriStars.requestId = (renderWishHokkoriStars.requestId || 0) + 1;
     if (!wishHokkoriStars) {
       return;
     }
 
     wishHokkoriStars.textContent = "";
 
-    const messages = pickDailyWishHokkoriMessages(await loadWishHokkoriMessages(), targetDate || new Date());
+    const messages = pickDailyWishHokkoriMessages(await loadWishHokkoriMessages(), targetDate || window.TeaMerryWishEnglish.dateOverride() || new Date());
+    if (requestId !== renderWishHokkoriStars.requestId) return;
+    wishHokkoriStars.textContent = "";
     messages.forEach((message, index) => {
       wishHokkoriStars.appendChild(createWishHokkoriStarButton(message, index));
     });
   }
 
   async function renderTodayHokkoriBoard(targetDate) {
+    const requestId = renderTodayHokkoriBoard.requestId = (renderTodayHokkoriBoard.requestId || 0) + 1;
     if (!hokkoriBoardLetters || !bottleHokkoriView) {
       return null;
     }
@@ -1396,10 +1517,12 @@ document.addEventListener("DOMContentLoaded", () => {
       return null;
     }
 
-    const rawMessages = await loadDriftBottleRawMessages();
+    const rawMessages = window.TeaMerryBottleEnglish.isEnglish() ? await window.TeaMerryBottleEnglish.load() : await loadDriftBottleRawMessages();
+    if (requestId !== renderTodayHokkoriBoard.requestId) return null;
 
     try {
-      const result = window.TeaMerryTodayHokkori.getTodayHokkori(rawMessages, targetDate || new Date());
+      const result = window.TeaMerryTodayHokkori.getTodayHokkori(rawMessages, targetDate || window.TeaMerryBottleEnglish.dateOverride() || new Date());
+      window.TeaMerryBottleEnglish.decorateResult(result);
       hokkoriBoardLetters.textContent = "";
       result.items.forEach((item, index) => {
         hokkoriBoardLetters.appendChild(createHokkoriLetterButton(item, index));
@@ -1485,7 +1608,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   [bottleWriterName, wishWriterName].forEach((element) => {
     if (element) {
-      element.textContent = getObservatoryDisplayName();
+      window.TeaMerryLillLocale.writerName(element, getObservatoryDisplayName());
     }
   });
 
@@ -1541,43 +1664,139 @@ document.addEventListener("DOMContentLoaded", () => {
     observatoryVideoReturnFocus = null;
   }
 
-  function scheduleVideoFallback(duration = 16000) {
-    window.clearTimeout(observatoryVideoFallbackTimer);
-    observatoryVideoFallbackTimer = window.setTimeout(() => {
-      closeViews();
-      consumePendingLillActionReaction();
-    }, duration);
+  function clearObservatoryVideoFallback() {
+    if (!cancelObservatoryVideoFallback) return;
+    const cancel = cancelObservatoryVideoFallback;
+    cancelObservatoryVideoFallback = null;
+    cancel();
   }
 
-  function playObservatoryVideo(video, onFailure) {
+  /*
+   * 動画演出の共通再生処理。
+   * - フォールバックは操作時ではなく、実際の playing イベントから開始する。
+   * - 再生途中の waiting / stalled では残り時間を止め、読み込み待ちで
+   *   演出が途中終了しないようにする。
+   * - ended / error / 再生開始できない場合のウォッチドッグでは、
+   *   既存の終了処理（onFinish）へ必ず戻す。
+   */
+  function playVideoWithFallback(video, {
+    fallbackDuration = 16000,
+    loadTimeout = 45000,
+    onFinish,
+    registerGlobal = true,
+  } = {}) {
+    if (registerGlobal) clearObservatoryVideoFallback();
     if (!video) {
-      if (typeof onFailure === "function") {
-        onFailure();
+      onFinish?.();
+      return () => {};
+    }
+
+    let finished = false;
+    let started = false;
+    let fallbackTimer = null;
+    let loadTimer = null;
+    let remainingMs = fallbackDuration;
+    let segmentStartedAt = null;
+
+    const cleanup = () => {
+      window.clearTimeout(fallbackTimer);
+      window.clearTimeout(loadTimer);
+      fallbackTimer = null;
+      loadTimer = null;
+      video.removeEventListener("playing", onPlaying);
+      video.removeEventListener("waiting", onWaiting);
+      video.removeEventListener("stalled", onWaiting);
+      video.removeEventListener("ended", finish);
+      video.removeEventListener("error", finish);
+      if (cancelObservatoryVideoFallback === cancel) {
+        cancelObservatoryVideoFallback = null;
       }
-      return;
-    }
+    };
 
-    const playPromise = video.play();
-    if (!playPromise || typeof playPromise.catch !== "function") {
-      return;
-    }
+    const cancel = () => {
+      if (finished) return;
+      finished = true;
+      cleanup();
+    };
 
-    playPromise.catch(() => {
-      if (video.muted) {
-        if (typeof onFailure === "function") {
-          onFailure();
-        }
+    const finish = () => {
+      if (finished) return;
+      finished = true;
+      cleanup();
+      onFinish?.();
+    };
+
+    const scheduleFallback = () => {
+      window.clearTimeout(fallbackTimer);
+      segmentStartedAt = performance.now();
+      fallbackTimer = window.setTimeout(finish, Math.max(0, remainingMs));
+    };
+
+    const pauseFallback = () => {
+      if (!started || fallbackTimer === null) return;
+      remainingMs = Math.max(0, remainingMs - (performance.now() - segmentStartedAt));
+      window.clearTimeout(fallbackTimer);
+      fallbackTimer = null;
+      segmentStartedAt = null;
+    };
+
+    const onPlaying = () => {
+      if (finished) return;
+      window.clearTimeout(loadTimer);
+      loadTimer = null;
+      if (!started) {
+        started = true;
+        const remainingVideoMs = Number.isFinite(video.duration)
+          ? Math.max(0, (video.duration - video.currentTime) * 1000 + 2000)
+          : 0;
+        // 受信動画のように既存フォールバックが尺より短い場合も、
+        // 実際の再生が終わる前に強制終了しない。
+        remainingMs = Math.max(fallbackDuration, remainingVideoMs);
+      }
+      if (fallbackTimer === null) scheduleFallback();
+    };
+
+    const onWaiting = () => {
+      pauseFallback();
+      // A stalled connection must eventually return to the existing completion flow.
+      window.clearTimeout(loadTimer);
+      loadTimer = window.setTimeout(finish, loadTimeout);
+    };
+
+    video.addEventListener("playing", onPlaying);
+    video.addEventListener("waiting", onWaiting);
+    video.addEventListener("stalled", onWaiting);
+    video.addEventListener("ended", finish);
+    video.addEventListener("error", finish);
+
+    if (registerGlobal) cancelObservatoryVideoFallback = cancel;
+    loadTimer = window.setTimeout(finish, loadTimeout);
+
+    window.StarwindLite?.ensureVideo(video);
+    try {
+      video.currentTime = 0;
+    } catch (error) {
+      // メタデータ取得前でも play() 側で先頭から再生される。
+    }
+    playObservatoryVideo(video, finish, () => finished);
+    return cancel;
+  }
+
+  function playObservatoryVideo(video, onFailure, isFinished = () => false) {
+    const attempt = () => {
+      try { return Promise.resolve(video.play()); }
+      catch (error) { return Promise.reject(error); }
+    };
+    void attempt().catch((error) => {
+      if (isFinished() || (error?.name === "AbortError" && !video.error)) return;
+      if (error?.name !== "NotAllowedError" || video.muted) {
+        onFailure?.();
         return;
       }
       video.muted = true;
-      const mutedPlayPromise = video.play();
-      if (mutedPlayPromise && typeof mutedPlayPromise.catch === "function") {
-        mutedPlayPromise.catch(() => {
-          if (typeof onFailure === "function") {
-            onFailure();
-          }
-        });
-      }
+      void attempt().catch((retryError) => {
+        if (!isFinished() && !(retryError?.name === "AbortError" && !video.error)) onFailure?.();
+      });
     });
   }
 
@@ -1736,7 +1955,7 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   function closeViews() {
-    window.clearTimeout(observatoryVideoFallbackTimer);
+    clearObservatoryVideoFallback();
     closeBottlePrivacyModal();
     closeWishPrivacyModal();
     closeDriftBottleMessage();
@@ -1745,7 +1964,18 @@ document.addEventListener("DOMContentLoaded", () => {
     restoreVideoReturnFocus();
   }
 
+  bottleMessageInput?.addEventListener("input", () => bottleMessageInput.setCustomValidity(""));
+
   function openBottlePrivacyModal() {
+    const message = bottleMessageInput?.value || "";
+    if (!message.trim() || message.length > 300) {
+      const japanese = "本文を1〜300文字で入力してください。";
+      bottleMessageInput?.setCustomValidity(lillLocale.text("ui:submissions:1", japanese));
+      bottleMessageInput?.reportValidity();
+      bottleMessageInput?.focus();
+      return;
+    }
+    bottleMessageInput.setCustomValidity("");
     if (!bottlePrivacyModal) {
       startBottleFlush();
       return;
@@ -1784,7 +2014,7 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   function saveBottleMessage(isPublic) {
-    const senderName = (bottleWriterName && bottleWriterName.textContent.trim()) || "おさんぽさん";
+    const senderName = (bottleWriterName && (bottleWriterName.dataset.writerName || bottleWriterName.textContent).trim()) || "おさんぽさん";
     const entry = {
       text: bottleMessageInput ? bottleMessageInput.value : "",
       public: isPublic,
@@ -1825,7 +2055,7 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   function saveWishMessage(isPublic) {
-    const senderName = (wishWriterName && wishWriterName.textContent.trim()) || "おさんぽさん";
+    const senderName = (wishWriterName && (wishWriterName.dataset.writerName || wishWriterName.textContent).trim()) || "おさんぽさん";
     const entry = {
       text: wishMessageInput ? wishMessageInput.value : "",
       public: isPublic,
@@ -1869,7 +2099,7 @@ document.addEventListener("DOMContentLoaded", () => {
       return;
     }
 
-    bottleLimitMessage.textContent = bottleLimitText;
+    lillLocale.set(bottleLimitMessage, "ui:bottleLimitText", bottleLimitText);
     bottleLimitMessage.classList.add("is-visible");
     window.clearTimeout(showBottleLimitMessage.timer);
     showBottleLimitMessage.timer = window.setTimeout(hideBottleLimitMessage, 5200);
@@ -1943,12 +2173,13 @@ document.addEventListener("DOMContentLoaded", () => {
       return;
     }
 
-    bottleFlushVideo.currentTime = 0;
-    playObservatoryVideo(bottleFlushVideo, () => {
-      closeViews();
-      consumePendingLillActionReaction();
+    playVideoWithFallback(bottleFlushVideo, {
+      fallbackDuration: 16000,
+      onFinish: () => {
+        closeViews();
+        consumePendingLillActionReaction();
+      },
     });
-    scheduleVideoFallback();
   }
 
   function stopWishLanternSequence() {
@@ -2004,7 +2235,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     if (lanternMessage) {
-      lanternMessage.innerHTML = lantern.message;
+      lillLocale.set(lanternMessage, `code:wishLanternTypes[${wishLanternTypes.indexOf(lantern)}].message`, lantern.message, true);
     }
 
     if (scene) {
@@ -2038,16 +2269,13 @@ document.addEventListener("DOMContentLoaded", () => {
           scene.classList.add("is-playing");
         }
 
-        if (!wishLanternVideo) {
-          return;
-        }
-
-        wishLanternVideo.currentTime = 0;
-        playObservatoryVideo(wishLanternVideo, () => {
-          closeViews();
-          consumePendingLillActionReaction();
+        playVideoWithFallback(wishLanternVideo, {
+          fallbackDuration: 16000,
+          onFinish: () => {
+            closeViews();
+            consumePendingLillActionReaction();
+          },
         });
-        scheduleVideoFallback();
       }, wishLanternPauseDuration);
     }, wishLanternTalkDuration);
   }
@@ -2120,6 +2348,24 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   });
 
+  // 導入会話を読まずに次の行動へ進んだ場合は、その時点を導入終了として扱う。
+  // BGMはすぐには鳴らさず、静かな時間を置いてからフェードインする。
+  [
+    fairyImage,
+    fairyBalloon,
+    bottleMailButton,
+    bottleMailSignButton,
+    bottleMailDeskButton,
+    wishStarButton,
+    bottleHokkoriButton,
+    wishHokkoriButton,
+    hokkoriButton,
+    hokkoriNightButton,
+    driftBottleButton,
+  ].forEach((element) => {
+    element?.addEventListener("click", () => notifyObservatoryIntroFinished("skipped"), { once: true });
+  });
+
   if (driftBottleClose) {
     driftBottleClose.addEventListener("click", closeDriftBottleMessage);
   }
@@ -2167,18 +2413,19 @@ document.addEventListener("DOMContentLoaded", () => {
     const disabled = controls.map((control) => control.disabled);
     submissionPending = true; input.readOnly = true;
     controls.forEach((control) => { control.disabled = true; });
-    status.textContent = "送信中…";
+    lillLocale.set(status, "ui:recordSubmission:9", "送信中…");
     try {
-      const name = type === "musical_feedback" ? getMusicalFeedbackName() : (writer && writer.textContent.trim()) || "";
+      const name = type === "musical_feedback" ? getMusicalFeedbackName() : (writer && (writer.dataset.writerName || writer.textContent).trim()) || "";
       await window.TeaMerrySubmissions.send(type, name, input.value, type === "musical_feedback" ? "boku-no-takaramono" : undefined);
-      status.textContent = "";
+      lillLocale.set(status, null, "");
       if (type !== "musical_feedback") window.TeaMerrySubmissions.notice(type === "bottle_mail"
         ? "ボトルメール、ちゃんと届いたよ。大切に読ませていただきます。"
-        : "願い星、ちゃんと届いたよ。大切に読ませていただきます。");
+        : "願い星、ちゃんと届いたよ。大切に読ませていただきます。",
+        type === "bottle_mail" ? "ui:recordSubmission:10" : "ui:recordSubmission:11");
       return true;
     } catch (error) {
       console.error("[TeaMerry submission]", error.message);
-      status.textContent = error.message; return false;
+      lillLocale.set(status, error.localizationId, error.japaneseMessage || error.message); return false;
     } finally {
       submissionPending = false; input.readOnly = false;
       controls.forEach((control, index) => { control.disabled = disabled[index]; });
@@ -2231,28 +2478,8 @@ document.addEventListener("DOMContentLoaded", () => {
     button.addEventListener("click", closeWishPrivacyModal);
   });
 
-  if (bottleFlushVideo) {
-    bottleFlushVideo.addEventListener("ended", () => {
-      closeViews();
-      consumePendingLillActionReaction();
-    });
-    bottleFlushVideo.addEventListener("error", () => {
-      closeViews();
-      consumePendingLillActionReaction();
-    });
-  }
-
-  if (wishLanternVideo) {
-    wishLanternVideo.addEventListener("ended", () => {
-      closeViews();
-      consumePendingLillActionReaction();
-    });
-    wishLanternVideo.addEventListener("error", () => {
-      closeViews();
-      consumePendingLillActionReaction();
-    });
-  }
-
+  window.TeaMerryWishEnglish.connect({pickDaily: pickDailyWishHokkoriMessages, loadJapanese: () => loadWishHokkoriMessages(true), renderStars: renderWishHokkoriStars, open: openHokkoriBottleMessage, showWish: () => showView(wishHokkoriView)});
+  window.TeaMerryBottleEnglish.connect({render: renderTodayHokkoriBoard, loadJapanese: loadDriftBottleRawMessages, open: openHokkoriBottleMessage});
   renderRandomHokkoriFairies(wishHokkoriCharacters, "wish");
   renderWishHokkoriStars();
 
@@ -2263,14 +2490,17 @@ document.addEventListener("DOMContentLoaded", () => {
     title.className = "bottle-feedback-title";
     title.textContent = "感想を書く";
     bottleWriteView.querySelector(".bottle-write-card").appendChild(title);
-    bottleWriterName.textContent = getMusicalFeedbackName();
+    window.TeaMerryLillLocale.writerName(bottleWriterName, getMusicalFeedbackName());
     bottleMessageInput.setAttribute("aria-label", "感想を書く");
     showView(bottleWriteView);
   } else if (initialViewParams.get("wish") === "1") {
+    notifyObservatoryIntroFinished("initial-view");
     showView(wishWriteView);
   } else if (initialViewParams.get("bottle") === "1") {
+    notifyObservatoryIntroFinished("initial-view");
     showView(bottleWriteView);
   } else if (initialViewParams.get("hokkori") === "1") {
+    notifyObservatoryIntroFinished("initial-view");
     showView(isNight ? wishHokkoriView : bottleHokkoriView);
   }
 
@@ -2279,8 +2509,8 @@ document.addEventListener("DOMContentLoaded", () => {
   function getMusicalFeedbackName() {
     // The Mint/bottle name authority is shared; no feedback-specific storage.
     try {
-      if (!localStorage.getItem(TM_DISPLAY_NAME_KEY)) return "お散歩さん";
-    } catch { return "お散歩さん"; }
+      if (!localStorage.getItem(TM_DISPLAY_NAME_KEY)) return "おさんぽさん";
+    } catch { return "おさんぽさん"; }
     return getObservatoryDisplayName();
   }
 });

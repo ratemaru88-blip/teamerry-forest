@@ -328,6 +328,7 @@
       jsonPath,
       eventContext,
       eventOnly,
+      returnDialogue,
       ...context
     } = options;
 
@@ -366,6 +367,7 @@
     const candidates = getCandidates(buildDialogueContext(options, "character"));
     const selected = selectDialogue(candidates);
 
+    if (options.returnDialogue) return selected || null;
     return selected && selected.text ? selected.text : null;
   }
 

@@ -1,0 +1,34 @@
+html[lang="en"] .hokkori-board{background-image:url("../assets/images/observatory/backgrounds/英語バージョンDATA/星風英語バージョンWebp/bg_bottle_hokkori_mobile_v02_eng.webp");}
+html[lang="en"] .wish-hokkori-board{background-image:url("../assets/images/observatory/backgrounds/英語バージョンDATA/星風英語バージョンWebp/bg_wish_hokkori_mobile_v02_eng.webp");}
+html[lang="en"] .bottle-write-card{background-image:url("../assets/images/observatory/backgrounds/英語バージョンDATA/星風英語バージョンWebp/bg_bottle_hokkori_mobile_eng .webp");}
+html[lang="en"] .wish-write-card{background-image:url("../assets/images/observatory/backgrounds/英語バージョンDATA/星風英語バージョンWebp/bg_wish_mobile_eng.webp");}
+@media(min-width:769px){.observatory-day-english-video{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}.observatory.is-night .observatory-day-english-video{display:none}}
+@media(max-width:768px){.observatory-day-english-video{display:none}}
+
+.observatory-day-english-video[hidden]{display:none!important}
+
+/* Keep the foreground bottle board portrait; avoid the legacy grid selector. */
+html[lang="en"] .observatory-view--bottle-hokkori {
+  position: fixed;
+  inset: 0;
+  box-sizing: border-box;
+  min-height: 0;
+  height: 100dvh;
+  padding: 24px 16px;
+  align-items: center;
+  justify-content: center;
+}
+html[lang="en"] .observatory-view--bottle-hokkori .hokkori-board {
+  position: relative;
+  left: auto;
+  top: auto;
+  display: block;
+  flex: 0 0 auto;
+  width: min(390px, calc((100dvh - 48px) * 9 / 16), calc(100vw - 32px));
+  height: auto;
+  max-width: none;
+  max-height: none;
+  aspect-ratio: 9 / 16;
+  transform: none;
+  background-size: contain;
+}
