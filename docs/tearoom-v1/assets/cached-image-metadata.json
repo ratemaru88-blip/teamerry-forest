@@ -1,0 +1,610 @@
+{
+  "survey": [
+    {
+      "id": "MALT_CUP_001",
+      "bytes": 213882,
+      "sha256": "6fd653979fee62581718bfe477f0c83e4ecc2f11ba3f9f51a19ca45474e711c2",
+      "format": "WEBP",
+      "frames": 1,
+      "width": 1536,
+      "height": 1024,
+      "transparentPixels": 867801,
+      "transparentRatio": 0.5517330169677734,
+      "partialAlphaPixels": 705063,
+      "backgroundTransparent": true,
+      "cornerAlpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bounds": {
+        "left": 168,
+        "top": 145,
+        "right": 1336,
+        "bottom": 902,
+        "width": 1169,
+        "height": 758
+      },
+      "transparentMargins": {
+        "left": 168,
+        "top": 145,
+        "right": 199,
+        "bottom": 121
+      },
+      "enclosedTransparentRegions": [
+        {
+          "pixels": 13565,
+          "x": 1103,
+          "y": 321,
+          "width": 136,
+          "height": 136
+        }
+      ],
+      "handleTransparency": "閉じた透過領域は候補のみ。実際の取っ手は目視確認。",
+      "residueAssessment": "白/黒/市松の目視確認が必要。自動削除・補正はしない。"
+    },
+    {
+      "id": "MALT_CUP_002",
+      "bytes": 312502,
+      "sha256": "55b8754f053ba2cac562c9e5fddbe13d6137f3295a4400da5efde87e5bcbc310",
+      "format": "WEBP",
+      "frames": 1,
+      "width": 1254,
+      "height": 1254,
+      "transparentPixels": 911738,
+      "transparentRatio": 0.5797956904731018,
+      "partialAlphaPixels": 660072,
+      "backgroundTransparent": true,
+      "cornerAlpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bounds": {
+        "left": 44,
+        "top": 182,
+        "right": 1196,
+        "bottom": 1106,
+        "width": 1153,
+        "height": 925
+      },
+      "transparentMargins": {
+        "left": 44,
+        "top": 182,
+        "right": 57,
+        "bottom": 147
+      },
+      "enclosedTransparentRegions": [
+        {
+          "pixels": 4119,
+          "x": 143,
+          "y": 627,
+          "width": 87,
+          "height": 73
+        },
+        {
+          "pixels": 3664,
+          "x": 79,
+          "y": 742,
+          "width": 97,
+          "height": 57
+        },
+        {
+          "pixels": 3284,
+          "x": 798,
+          "y": 837,
+          "width": 103,
+          "height": 58
+        },
+        {
+          "pixels": 2639,
+          "x": 823,
+          "y": 757,
+          "width": 81,
+          "height": 53
+        },
+        {
+          "pixels": 2416,
+          "x": 252,
+          "y": 995,
+          "width": 100,
+          "height": 37
+        },
+        {
+          "pixels": 2403,
+          "x": 406,
+          "y": 1032,
+          "width": 81,
+          "height": 46
+        },
+        {
+          "pixels": 2156,
+          "x": 182,
+          "y": 734,
+          "width": 67,
+          "height": 47
+        },
+        {
+          "pixels": 1982,
+          "x": 726,
+          "y": 935,
+          "width": 68,
+          "height": 46
+        }
+      ],
+      "handleTransparency": "閉じた透過領域は候補のみ。実際の取っ手は目視確認。",
+      "residueAssessment": "白/黒/市松の目視確認が必要。自動削除・補正はしない。"
+    },
+    {
+      "id": "MALT_CUP_003",
+      "bytes": 141128,
+      "sha256": "8854f83206556651776b668c0d54ad353a0b04c862eec4602548b7af99423b80",
+      "format": "WEBP",
+      "frames": 1,
+      "width": 1536,
+      "height": 1024,
+      "transparentPixels": 917854,
+      "transparentRatio": 0.5835558573404948,
+      "partialAlphaPixels": 655010,
+      "backgroundTransparent": true,
+      "cornerAlpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bounds": {
+        "left": 203,
+        "top": 18,
+        "right": 1304,
+        "bottom": 1006,
+        "width": 1102,
+        "height": 989
+      },
+      "transparentMargins": {
+        "left": 203,
+        "top": 18,
+        "right": 231,
+        "bottom": 17
+      },
+      "enclosedTransparentRegions": [
+        {
+          "pixels": 10831,
+          "x": 407,
+          "y": 424,
+          "width": 122,
+          "height": 135
+        },
+        {
+          "pixels": 10644,
+          "x": 992,
+          "y": 427,
+          "width": 120,
+          "height": 139
+        }
+      ],
+      "handleTransparency": "閉じた透過領域は候補のみ。実際の取っ手は目視確認。",
+      "residueAssessment": "白/黒/市松の目視確認が必要。自動削除・補正はしない。"
+    },
+    {
+      "id": "MALT_CUP_004",
+      "bytes": 219474,
+      "sha256": "e4a49ebe09b82d32587b75df6bf70da75b741d2261d115d865139a655cf17975",
+      "format": "WEBP",
+      "frames": 1,
+      "width": 1536,
+      "height": 1024,
+      "transparentPixels": 950132,
+      "transparentRatio": 0.6040776570638021,
+      "partialAlphaPixels": 622732,
+      "backgroundTransparent": true,
+      "cornerAlpha": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "bounds": {
+        "left": 112,
+        "top": 165,
+        "right": 1401,
+        "bottom": 851,
+        "width": 1290,
+        "height": 687
+      },
+      "transparentMargins": {
+        "left": 112,
+        "top": 165,
+        "right": 134,
+        "bottom": 172
+      },
+      "enclosedTransparentRegions": [
+        {
+          "pixels": 6526,
+          "x": 564,
+          "y": 377,
+          "width": 93,
+          "height": 121
+        },
+        {
+          "pixels": 4292,
+          "x": 358,
+          "y": 588,
+          "width": 136,
+          "height": 107
+        },
+        {
+          "pixels": 38,
+          "x": 236,
+          "y": 742,
+          "width": 21,
+          "height": 6
+        }
+      ],
+      "handleTransparency": "閉じた透過領域は候補のみ。実際の取っ手は目視確認。",
+      "residueAssessment": "白/黒/市松の目視確認が必要。自動削除・補正はしない。"
+    },
+    {
+      "id": "MALT_CUP_005",
+      "bytes": 233822,
+      "sha256": "648933809b5ae35a261d902ee077696312328933cf5a4922cf43c1cf6d200a14",
+      "format": "WEBP",
+      "frames": 1,
+      "width": 1254,
+      "height": 1254,
+      "transparentPixels": 833159,
+      "transparentRatio": 0.529825451696517,
+      "partialAlphaPixels": 739236,
+      "backgroundTransparent": true,
+      "cornerAlpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bounds": {
+        "left": 147,
+        "top": 144,
+        "right": 1058,
+        "bottom": 1137,
+        "width": 912,
+        "height": 994
+      },
+      "transparentMargins": {
+        "left": 147,
+        "top": 144,
+        "right": 195,
+        "bottom": 116
+      },
+      "enclosedTransparentRegions": [],
+      "handleTransparency": "閉じた透過領域は候補のみ。実際の取っ手は目視確認。",
+      "residueAssessment": "白/黒/市松の目視確認が必要。自動削除・補正はしない。"
+    },
+    {
+      "id": "MALT_CUP_006",
+      "bytes": 223858,
+      "sha256": "f5385c1d70a57bc672be8b22cc11c72a3c9ad440e397fea2083f7a6b92ae2c8e",
+      "format": "WEBP",
+      "frames": 1,
+      "width": 1086,
+      "height": 1448,
+      "transparentPixels": 912043,
+      "transparentRatio": 0.5799852212488427,
+      "partialAlphaPixels": 660205,
+      "backgroundTransparent": true,
+      "cornerAlpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bounds": {
+        "left": 217,
+        "top": 51,
+        "right": 980,
+        "bottom": 1352,
+        "width": 764,
+        "height": 1302
+      },
+      "transparentMargins": {
+        "left": 217,
+        "top": 51,
+        "right": 105,
+        "bottom": 95
+      },
+      "enclosedTransparentRegions": [
+        {
+          "pixels": 23380,
+          "x": 807,
+          "y": 249,
+          "width": 119,
+          "height": 247
+        }
+      ],
+      "handleTransparency": "閉じた透過領域は候補のみ。実際の取っ手は目視確認。",
+      "residueAssessment": "白/黒/市松の目視確認が必要。自動削除・補正はしない。"
+    },
+    {
+      "id": "MALT_CUP_007",
+      "bytes": 173050,
+      "sha256": "3d233eb056646dfcbe27407a1aa3618f20c3136da8436c72cb30d167bbeac6c8",
+      "format": "WEBP",
+      "frames": 1,
+      "width": 1199,
+      "height": 1312,
+      "transparentPixels": 1114750,
+      "transparentRatio": 0.7086380418641551,
+      "partialAlphaPixels": 458143,
+      "backgroundTransparent": true,
+      "cornerAlpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bounds": {
+        "left": 231,
+        "top": 33,
+        "right": 1122,
+        "bottom": 1259,
+        "width": 892,
+        "height": 1227
+      },
+      "transparentMargins": {
+        "left": 231,
+        "top": 33,
+        "right": 76,
+        "bottom": 52
+      },
+      "enclosedTransparentRegions": [
+        {
+          "pixels": 1063,
+          "x": 330,
+          "y": 1123,
+          "width": 35,
+          "height": 44
+        },
+        {
+          "pixels": 196,
+          "x": 698,
+          "y": 1121,
+          "width": 12,
+          "height": 30
+        }
+      ],
+      "handleTransparency": "閉じた透過領域は候補のみ。実際の取っ手は目視確認。",
+      "residueAssessment": "白/黒/市松の目視確認が必要。自動削除・補正はしない。"
+    },
+    {
+      "id": "MALT_CUP_008",
+      "bytes": 235138,
+      "sha256": "351bfaad5245cd82c4bf9dee19fb1770b1c2354049921c1871bed5b6bf0338da",
+      "format": "WEBP",
+      "frames": 1,
+      "width": 1312,
+      "height": 1199,
+      "transparentPixels": 860394,
+      "transparentRatio": 0.546945879696495,
+      "partialAlphaPixels": 712513,
+      "backgroundTransparent": true,
+      "cornerAlpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bounds": {
+        "left": 169,
+        "top": 125,
+        "right": 1075,
+        "bottom": 1112,
+        "width": 907,
+        "height": 988
+      },
+      "transparentMargins": {
+        "left": 169,
+        "top": 125,
+        "right": 236,
+        "bottom": 86
+      },
+      "enclosedTransparentRegions": [
+        {
+          "pixels": 40966,
+          "x": 280,
+          "y": 452,
+          "width": 180,
+          "height": 332
+        }
+      ],
+      "handleTransparency": "閉じた透過領域は候補のみ。実際の取っ手は目視確認。",
+      "residueAssessment": "白/黒/市松の目視確認が必要。自動削除・補正はしない。"
+    },
+    {
+      "id": "MALT_CUP_009",
+      "bytes": 254918,
+      "sha256": "b9f2f17ccad78fcfc5259fa89d8181de07654f421a646eb3f1b40d62e7df9146",
+      "format": "WEBP",
+      "frames": 1,
+      "width": 1312,
+      "height": 1199,
+      "transparentPixels": 690304,
+      "transparentRatio": 0.4388209686934234,
+      "partialAlphaPixels": 882625,
+      "backgroundTransparent": true,
+      "cornerAlpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bounds": {
+        "left": 93,
+        "top": 60,
+        "right": 1188,
+        "bottom": 1144,
+        "width": 1096,
+        "height": 1085
+      },
+      "transparentMargins": {
+        "left": 93,
+        "top": 60,
+        "right": 123,
+        "bottom": 54
+      },
+      "enclosedTransparentRegions": [
+        {
+          "pixels": 91005,
+          "x": 176,
+          "y": 322,
+          "width": 243,
+          "height": 585
+        }
+      ],
+      "handleTransparency": "閉じた透過領域は候補のみ。実際の取っ手は目視確認。",
+      "residueAssessment": "白/黒/市松の目視確認が必要。自動削除・補正はしない。"
+    },
+    {
+      "id": "MALT_CUP_010",
+      "bytes": 280582,
+      "sha256": "272603b03530e0a445646b2de6caef10cffde3fc5937e0be54f6483ff764b3e0",
+      "format": "WEBP",
+      "frames": 1,
+      "width": 1536,
+      "height": 1024,
+      "transparentPixels": 926670,
+      "transparentRatio": 0.5891609191894531,
+      "partialAlphaPixels": 646194,
+      "backgroundTransparent": true,
+      "cornerAlpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bounds": {
+        "left": 213,
+        "top": 123,
+        "right": 1297,
+        "bottom": 948,
+        "width": 1085,
+        "height": 826
+      },
+      "transparentMargins": {
+        "left": 213,
+        "top": 123,
+        "right": 238,
+        "bottom": 75
+      },
+      "enclosedTransparentRegions": [
+        {
+          "pixels": 36914,
+          "x": 256,
+          "y": 304,
+          "width": 274,
+          "height": 250
+        }
+      ],
+      "handleTransparency": "閉じた透過領域は候補のみ。実際の取っ手は目視確認。",
+      "residueAssessment": "白/黒/市松の目視確認が必要。自動削除・補正はしない。"
+    }
+  ],
+  "actorRef": {
+    "width": 1122,
+    "height": 1402,
+    "transparentPixels": 970998,
+    "transparentRatio": 0.6172732612692334,
+    "partialAlphaPixels": 600844,
+    "backgroundTransparent": true,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bounds": {
+      "left": 260,
+      "top": 11,
+      "right": 861,
+      "bottom": 1369,
+      "width": 602,
+      "height": 1359
+    },
+    "transparentMargins": {
+      "left": 260,
+      "top": 11,
+      "right": 260,
+      "bottom": 32
+    },
+    "enclosedTransparentRegions": [
+      {
+        "pixels": 1184,
+        "x": 344,
+        "y": 785,
+        "width": 40,
+        "height": 92
+      },
+      {
+        "pixels": 1035,
+        "x": 747,
+        "y": 806,
+        "width": 30,
+        "height": 69
+      },
+      {
+        "pixels": 85,
+        "x": 391,
+        "y": 749,
+        "width": 11,
+        "height": 23
+      },
+      {
+        "pixels": 50,
+        "x": 775,
+        "y": 926,
+        "width": 5,
+        "height": 20
+      },
+      {
+        "pixels": 31,
+        "x": 397,
+        "y": 722,
+        "width": 6,
+        "height": 14
+      },
+      {
+        "pixels": 30,
+        "x": 341,
+        "y": 926,
+        "width": 4,
+        "height": 14
+      },
+      {
+        "pixels": 16,
+        "x": 721,
+        "y": 726,
+        "width": 5,
+        "height": 9
+      }
+    ],
+    "handleTransparency": "閉じた透過領域は候補のみ。実際の取っ手は目視確認。",
+    "residueAssessment": "白/黒/市松の目視確認が必要。自動削除・補正はしない。",
+    "footX": 562.5,
+    "footY": 1370
+  },
+  "schema": "malt.cached-image-metadata.v1",
+  "inputSHA256": {
+    "malt_cup_001.webp": "6fd653979fee62581718bfe477f0c83e4ecc2f11ba3f9f51a19ca45474e711c2",
+    "malt_cup_002.webp": "55b8754f053ba2cac562c9e5fddbe13d6137f3295a4400da5efde87e5bcbc310",
+    "malt_cup_003.webp": "8854f83206556651776b668c0d54ad353a0b04c862eec4602548b7af99423b80",
+    "malt_cup_004.webp": "e4a49ebe09b82d32587b75df6bf70da75b741d2261d115d865139a655cf17975",
+    "malt_cup_005.webp": "648933809b5ae35a261d902ee077696312328933cf5a4922cf43c1cf6d200a14",
+    "malt_cup_006.webp": "f5385c1d70a57bc672be8b22cc11c72a3c9ad440e397fea2083f7a6b92ae2c8e",
+    "malt_cup_007.webp": "3d233eb056646dfcbe27407a1aa3618f20c3136da8436c72cb30d167bbeac6c8",
+    "malt_cup_008.webp": "351bfaad5245cd82c4bf9dee19fb1770b1c2354049921c1871bed5b6bf0338da",
+    "malt_cup_009.webp": "b9f2f17ccad78fcfc5259fa89d8181de07654f421a646eb3f1b40d62e7df9146",
+    "malt_cup_010.webp": "272603b03530e0a445646b2de6caef10cffde3fc5937e0be54f6483ff764b3e0",
+    "malt_idle_000.webp": "5741491b32b23744be791fcd84aa8a47e95bb76bf11dfe0ae6be6caa78da145f"
+  }
+}

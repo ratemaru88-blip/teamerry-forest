@@ -1,14 +1,15 @@
 {
-  "testOnly": false,
-  "status": "provisional",
+  "testOnly": true,
+  "status": "independent-performance-test",
   "bgm": {
     "title": "A Little Woodland Café",
     "url": "tea-room-bgm-woodland-cafe.mp3",
     "source": "[local source retained in release archive]",
     "sourceSHA256": "326ceb0835d68cd5b6969e71b2a9fba251f7369e4402bc4246b51ccd78476a46",
     "volume": 0.1,
-    "fadeInSeconds": 3,
-    "loop": true
+    "fadeInSeconds": 9,
+    "loop": true,
+    "quietSeconds": 7
   },
   "chime": {
     "title": "ドアチャイム4",

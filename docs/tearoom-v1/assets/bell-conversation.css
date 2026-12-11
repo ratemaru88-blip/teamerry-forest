@@ -2,3 +2,8 @@
 
 /* Malt TEST only: passive automatic conversation surface. */
 .collection-bubble{cursor:default}.collection-bubble::after,.collection-bubble::before{display:none!important;content:none!important}
+
+/* Keep Android text autosizing consistent; actual DOM content determines height. */
+.collection-bubble{height:auto;min-height:0;max-height:none;overflow:visible;transition:opacity .4s;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+.collection-bubble>span{min-width:0;max-height:none;overflow:visible;line-height:1.6;white-space:break-spaces}
+@media(prefers-reduced-motion:reduce){.collection-bubble{transition:none}}

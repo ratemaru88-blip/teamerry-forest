@@ -7,8 +7,8 @@
       "originalName": "マルトの給仕トレイ持ち上げアニメーション.gif",
       "originalURL": "malt_serve_tray_lift_v01.gif",
       "sourceSHA256": "3b21cec85e19c5c2be8f222789c6fc5605780c588eaf849da30580ba455e4054",
-      "sprite": "malt_serve_tray_lift_v01_frames.png",
-      "hands": "malt_serve_tray_lift_v01_hands.png",
+      "sprite": "malt_serve_tray_lift_v01_frames-lossless.webp",
+      "hands": "malt_serve_tray_lift_v01_hands-runtime-clean.webp",
       "width": 256,
       "height": 768,
       "bodyHeight": 561.5,
@@ -160,8 +160,8 @@
       "originalName": "マルトの丁寧なトレー差し出しアニメーション.gif",
       "originalURL": "malt_serve_tray_forward_v01.gif",
       "sourceSHA256": "72f296b2f930ac03ebe31f5423d649daff8e804256ee76ba2c8ebcfd5260a8d4",
-      "sprite": "malt_serve_tray_forward_v01_frames.png",
-      "hands": "malt_serve_tray_forward_v01_hands.png",
+      "sprite": "malt_serve_tray_forward_v01_frames-lossless.webp",
+      "hands": "malt_serve_tray_forward_v01_hands-runtime-clean.webp",
       "width": 256,
       "height": 768,
       "bodyHeight": 564.5,
@@ -316,8 +316,8 @@
       "originalName": "森のバリスタ、トレーを掲げて歓迎アニメーション.gif",
       "originalURL": "malt_serve_tray_release_v01.gif",
       "sourceSHA256": "03e91970f74a88e9d83a3efc47c3fcd08fce41731a883c83f2cf951284c9c332",
-      "sprite": "malt_serve_tray_release_v01_frames.png",
-      "hands": "malt_serve_tray_release_v01_hands.png",
+      "sprite": "malt_serve_tray_release_v01_frames-lossless.webp",
+      "hands": "malt_serve_tray_release_v01_hands-runtime-clean.webp",
       "width": 443,
       "height": 443,
       "bodyHeight": 416,
@@ -497,5 +497,7 @@
     "removedDurationMs": 286,
     "armSourceTop": 170,
     "reason": "手放し冒頭の顔輪郭の膨らみを避け、開いた手のコマへ早めに切り替える。"
-  }
+  },
+  "handsPreprocessed": true,
+  "handsProcessingVersion": "exact-live-canvas-mask-20261211"
 }

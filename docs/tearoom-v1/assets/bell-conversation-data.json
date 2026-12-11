@@ -1067,7 +1067,7 @@
     {
       "kind": "wipe",
       "id": "MLT-043",
-      "sprite": "bell-motion-wipe.png",
+      "sprite": "bell-motion-wipe-lossless.webp",
       "originalUrl": "malt_wipe_saucer_000_v02_mlt-043.gif",
       "webp": "malt_wipe_saucer_000_v02_mlt-043_q80.webp",
       "sourceSHA256": "b7e2e5f71580a69ab5905b9d38f7ba2df31b337a0cb837d54d665047ad6f3705",
@@ -1345,7 +1345,7 @@
       "kind": "look_left",
       "label": "左を見る",
       "originalUrl": "malt_look_left_v01_add20261210.gif",
-      "sprite": "malt_look_left_v01_add20261210.png",
+      "sprite": "malt_look_left_v01_add20261210-lossless.webp",
       "bodyHeight": 413,
       "status": "TEST・制作者確認待ち",
       "conversationAllowed": false
@@ -1596,7 +1596,7 @@
       "kind": "talk_front_gesture",
       "label": "正面の身振り会話",
       "originalUrl": "malt_talk_front_gesture_v01_add20261210.gif",
-      "sprite": "malt_talk_front_gesture_v01_add20261210.png",
+      "sprite": "malt_talk_front_gesture_v01_add20261210-lossless.webp",
       "bodyHeight": 458,
       "status": "TEST・制作者確認待ち",
       "conversationAllowed": true,
@@ -1610,7 +1610,7 @@
     {
       "kind": "coffee_work",
       "id": "MALT_COFFEE_WORK_20261210",
-      "sprite": "bell-motion-coffee-work-20261210.png",
+      "sprite": "bell-motion-coffee-work-20261210-lossless.webp",
       "width": 313,
       "height": 627,
       "bodyHeight": 593,
@@ -1717,7 +1717,7 @@
     {
       "kind": "idle_wipe",
       "id": "MALT_IDLE_WIPE_SILENT_20261210",
-      "sprite": "bell-idle-wipe-silent-20261210.png",
+      "sprite": "bell-idle-wipe-silent-20261210-lossless.webp",
       "originalUrl": "malt_wipe_saucer_000_v02_mlt-043.gif",
       "webp": "malt_wipe_saucer_000_v02_mlt-043_q80.webp",
       "sourceSHA256": "b7e2e5f71580a69ab5905b9d38f7ba2df31b337a0cb837d54d665047ad6f3705",
@@ -1829,7 +1829,7 @@
       "kind": "shelf_put",
       "id": "MLT-117",
       "label": "棚へ食器を置く",
-      "sprite": "malt_put_dish_135_v01_mlt-117.png",
+      "sprite": "malt_put_dish_135_v01_mlt-117-lossless.webp",
       "originalUrl": "malt_put_dish_135_v01_mlt-117.gif",
       "source": "[local source retained in release archive]",
       "sourceSHA256": "48ab9c46b81c99af8e2037c5ede9db6acffc65deb653f4411f5ce328f4314d67",
@@ -1977,7 +1977,7 @@
       "kind": "route_turn_in",
       "id": "MLT-119",
       "label": "背面から正面へ回転",
-      "sprite": "malt_turn_180_to_000_v01_mlt-119.png",
+      "sprite": "malt_turn_180_to_000_v01_mlt-119-lossless.webp",
       "originalUrl": "malt_turn_180_to_000_v01_mlt-119.gif",
       "source": "[local source retained in release archive]",
       "sourceSHA256": "f122523996037115b5854ee89e0f37c421887cb0422328819325f773dae79a3f",
@@ -2125,7 +2125,7 @@
       "kind": "route_walk_out",
       "id": "MLT-124",
       "label": "背面歩行・接地補正版",
-      "sprite": "malt_walk_180_v01_mlt-124_gait-v02.png",
+      "sprite": "malt_walk_180_v01_mlt-124_gait-v02-lossless.webp",
       "originalUrl": "malt_walk_180_v01_mlt-124.gif",
       "source": "[local source retained in release archive]",
       "sourceSHA256": "1f9e4a601eb47fe7a82d8c5978297a90301761649629bd6f76be13c723c2e884",
@@ -2285,7 +2285,7 @@
       "kind": "route_walk_in",
       "id": "MLT-126",
       "label": "正面歩行・接地補正版",
-      "sprite": "malt_walk_000_v01_mlt-126_gait-v02.png",
+      "sprite": "malt_walk_000_v01_mlt-126_gait-v02-lossless.webp",
       "originalUrl": "malt_walk_000_v01_mlt-126.gif",
       "source": "[local source retained in release archive]",
       "sourceSHA256": "5324709791c732be47d6fd307de85e790b32afe512a4623a7174c3e713e27ce1",
@@ -2445,7 +2445,7 @@
       "kind": "route_window_look",
       "id": "MLT-127",
       "label": "窓を見る",
-      "sprite": "malt_look_window_225_v01_mlt-127.png",
+      "sprite": "malt_look_window_225_v01_mlt-127-lossless.webp",
       "originalUrl": "malt_look_window_225_v01_mlt-127.gif",
       "source": "[local source retained in release archive]",
       "sourceSHA256": "4d93a2692f9fd44fdd0d9f292fecca1a43b54bc50e4d1f68f813fd84f13bf867",
@@ -2625,7 +2625,7 @@
   },
   "mouthSix": {
     "id": "MALT_MOUTH_MEDIUM_20261210",
-    "sprite": "malt-mouth-medium-20261210-atlas.png",
+    "sprite": "malt-mouth-medium-20261210-atlas-lossless.webp",
     "source": "[local source retained in release archive]",
     "sourceSHA256": "6091a56bde8debfa490d41743ab414b969595024f02a2cdb98cd5c682e69463e",
     "labels": [
@@ -2718,7 +2718,7 @@
   "frontGifEnabled": true,
   "motionPlaybackRate": 0.5,
   "conversationLife": {
-    "blinkSprite": "malt-front-blink-eyes-20261210.png",
+    "blinkSprite": "malt-front-blink-eyes-20261210-lossless.webp",
     "blinkTargets": [
       {
         "x": 447,
