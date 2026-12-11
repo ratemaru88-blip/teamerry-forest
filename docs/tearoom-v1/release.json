@@ -138,12 +138,12 @@
     "preserves": "existing published motion, speech, serving, audio, preload and bubble fixes"
   },
   "localization": {
-    "version": "20261212-en",
+    "version": "20261212-en-forest",
     "languages": [
       "ja",
       "en"
     ],
-    "englishArtwork": 8,
+    "englishArtwork": 9,
     "layoutAuthority": "Native23 unchanged; supplied English artwork overlay"
   }
 }
