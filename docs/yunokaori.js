@@ -194,7 +194,8 @@
     const isVideo = /\.(webm|mp4)($|\?)/i.test(source);
     const isBackground = layer.role === "background";
     const target = getClickTarget(layer);
-    const node = target
+    const menu = Boolean(layer.menuKey);
+    const node = menu ? document.createElement("button") : target
       ? document.createElement("a")
       : document.createElement(layer.role === "hit-area" ? "a" : "div");
 
@@ -213,6 +214,13 @@
     node.style.setProperty("--layer-rotation", `${Number(state.rotation) || 0}deg`);
     node.style.transform = `rotate(${Number(state.rotation) || 0}deg)`;
 
+    if (menu) {
+      node.type = "button";
+      node.classList.add("yunokaori-menu-button");
+      node.dataset.menuKey = layer.menuKey;
+      node.disabled = layer.menuKey !== "tubuyaki";
+      if (!node.disabled) node.addEventListener("click", openMusings);
+    }
     applyAnimation(node, layer);
 
     if (target) {
@@ -354,6 +362,7 @@
   }
 
   function playAudio() {
+    if (document.hidden || document.querySelector(".yunokaori-musings[open]")) return;
     getAudios().forEach((audio) => {
       audio.play().then(() => {
         audioState.unlocked = true;
@@ -391,6 +400,68 @@
       audioState.unlockButton = button;
     }
     audioState.unlockButton.classList.toggle("is-visible", Boolean(visible));
+  }
+
+  const lastMusings = { ja: null, en: null };
+  let musingsDialog = null;
+  let musingsOpener = null;
+  function openMusings(event) {
+    if (musingsDialog?.open) return;
+    const english = TeaMerryYunokaoriLocale.english;
+    const language = english ? "en" : "ja";
+    const dialog = document.createElement("dialog");
+    dialog.className = "yunokaori-musings";
+    dialog.setAttribute("aria-label", english ? "Chachajii's Musings" : "茶々爺のつぶやき");
+    const close = document.createElement("button");
+    close.type = "button";
+    close.className = "yunokaori-musings-close";
+    close.textContent = english ? "Close ×" : "閉じる ×";
+    const status = document.createElement("p");
+    status.setAttribute("role", "status");
+    status.textContent = english ? "Loading…" : "読み込み中…";
+    dialog.append(close, status);
+    document.body.append(dialog);
+    musingsDialog = dialog;
+    musingsOpener = event.currentTarget;
+    const resume = getAudios().filter(audio => !audio.paused);
+    pauseAudio();
+    dialog.addEventListener("close", () => {
+      const video = dialog.querySelector("video");
+      if (video) { video.pause(); video.removeAttribute("src"); video.load(); }
+      dialog.remove();
+      musingsDialog = null;
+      if (!document.hidden) resume.forEach(audio => audio.play().catch(() => {}));
+      if (musingsOpener?.isConnected) musingsOpener.focus();
+    }, { once: true });
+    close.addEventListener("click", () => dialog.close());
+    dialog.showModal();
+    fetchJson("./data/yunokaori/musings.json").then(data => {
+      if (!dialog.open) return;
+      const entries = (Array.isArray(data[language]) ? data[language] : []).filter(item =>
+        item.published === true && item.language === language && item.id &&
+        typeof item.src === "string" && /^\.\/assets\/videos\/yunokaori\/.*\.(mp4|webm)$/i.test(item.src) && !item.src.includes(".."));
+      if (!entries.length) {
+        status.textContent = english ? "No videos are available in English yet." : "日本語の動画はまだ登録されていません。";
+        return;
+      }
+      const pool = entries.length > 1 ? entries.filter(item => item.id !== lastMusings[language]) : entries;
+      const selected = pool[Math.floor(Math.random() * pool.length)];
+      lastMusings[language] = selected.id;
+      const video = document.createElement("video");
+      video.controls = true;
+      video.playsInline = true;
+      video.preload = "metadata";
+      video.src = selected.src;
+      video.addEventListener("error", () => {
+        status.hidden = false;
+        status.textContent = english ? "Unable to play this video." : "動画を再生できませんでした。";
+      });
+      dialog.append(video);
+      status.hidden = true;
+      video.play().catch(() => { /* Native controls allow playback after loading. */ });
+    }).catch(() => {
+      if (dialog.open) status.textContent = english ? "Unable to load the video list." : "動画一覧を読み込めませんでした。";
+    });
   }
 
   function clamp(value, min, max) {

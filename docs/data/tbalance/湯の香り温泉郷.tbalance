@@ -190,10 +190,10 @@
         "role": "background"
       },
       {
-        "id": "lyr_07a2c7aeaee74da0",
+        "id": "lyr_yunokaori_tubuyaki",
         "visible": true,
         "locked": false,
-        "link": "https://www.youtube.com/shorts/iSJxSmvZMes",
+        "link": "",
         "hitArea": {
           "enabled": true,
           "visible": false,
@@ -222,32 +222,32 @@
         },
         "transformMode": "normal",
         "type": "image",
-        "name": "今日の格言",
-        "fileName": "kakugen.webp",
-        "assetRef": "ast_95bbfeff043e4caa",
-        "assetId": "ast_95bbfeff043e4caa",
+        "name": "茶々爺のつぶやき",
+        "fileName": "tubuyaki_jp.webp",
+        "assetRef": "ast_yunokaori_tubuyaki",
+        "assetId": "ast_yunokaori_tubuyaki",
         "src": "",
         "desktop": {
-          "x": 844,
-          "y": 366,
-          "width": 360,
-          "height": 112,
+          "x": 815,
+          "y": 350,
+          "width": 410,
+          "height": 108,
           "rotation": 0,
           "visible": true,
           "opacity": 1,
-          "assetRef": "ast_95bbfeff043e4caa",
-          "assetId": "ast_95bbfeff043e4caa"
+          "assetId": "ast_yunokaori_tubuyaki",
+          "assetRef": "ast_yunokaori_tubuyaki"
         },
         "mobile": {
-          "x": 255,
-          "y": 592,
-          "width": 582,
-          "height": 156,
+          "x": 170,
+          "y": 590,
+          "width": 740,
+          "height": 185,
           "rotation": 0,
           "visible": true,
           "opacity": 1,
-          "assetRef": "ast_95bbfeff043e4caa",
-          "assetId": "ast_95bbfeff043e4caa"
+          "assetId": "ast_yunokaori_tubuyaki",
+          "assetRef": "ast_yunokaori_tubuyaki"
         },
         "appearance": {
           "opacity": 1,
@@ -263,30 +263,23 @@
           "keepSquare": false,
           "keepCircle": false
         },
-        "layerId": "lyr_07a2c7aeaee74da0",
-        "displayName": "kakugen",
+        "layerId": "lyr_yunokaori_tubuyaki",
+        "displayName": "茶々爺のつぶやき",
         "visibilityMode": "both",
         "flipX": false,
         "flipY": false,
         "base": {
-          "x": 844,
-          "y": 366,
-          "width": 360,
-          "height": 112,
+          "x": 815,
+          "y": 350,
+          "width": 410,
+          "height": 108,
           "rotation": 0,
           "visible": true,
           "opacity": 1,
-          "assetRef": "ast_95bbfeff043e4caa",
-          "assetId": "ast_95bbfeff043e4caa"
+          "assetId": "ast_yunokaori_tubuyaki",
+          "assetRef": "ast_yunokaori_tubuyaki"
         },
-        "viewportOverrides": {
-          "mobile": {
-            "x": 255,
-            "y": 592,
-            "width": 582,
-            "height": 156
-          }
-        },
+        "viewportOverrides": {},
         "sceneOverrides": {},
         "sceneViewportOverrides": {},
         "animation": {
@@ -300,13 +293,13 @@
           "strength": 30
         },
         "clickAction": {
-          "type": "external",
-          "target": "https://www.youtube.com/shorts/iSJxSmvZMes",
-          "displayMode": "mobile-modal"
-        }
+          "type": "yunokaori-musings",
+          "target": ""
+        },
+        "menuKey": "tubuyaki"
       },
       {
-        "id": "lyr_15065dc32d0f4340",
+        "id": "lyr_yunokaori_zatugaku",
         "visible": true,
         "locked": false,
         "link": "",
@@ -338,32 +331,32 @@
         },
         "transformMode": "normal",
         "type": "image",
-        "name": "今日の一句",
-        "fileName": "younoikku.webp",
-        "assetRef": "ast_3db315d70466462e",
-        "assetId": "ast_3db315d70466462e",
+        "name": "温泉の雑学",
+        "fileName": "zatugaku_jp.webp",
+        "assetRef": "ast_yunokaori_zatugaku",
+        "assetId": "ast_yunokaori_zatugaku",
         "src": "",
         "desktop": {
-          "x": 843,
-          "y": 476,
-          "width": 360,
-          "height": 110,
+          "x": 835,
+          "y": 465,
+          "width": 370,
+          "height": 108,
           "rotation": 0,
           "visible": true,
           "opacity": 1,
-          "assetRef": "ast_3db315d70466462e",
-          "assetId": "ast_3db315d70466462e"
+          "assetId": "ast_yunokaori_zatugaku",
+          "assetRef": "ast_yunokaori_zatugaku"
         },
         "mobile": {
-          "x": 237,
-          "y": 829,
-          "width": 582,
-          "height": 164,
+          "x": 200,
+          "y": 785,
+          "width": 680,
+          "height": 185,
           "rotation": 0,
           "visible": true,
           "opacity": 1,
-          "assetRef": "ast_3db315d70466462e",
-          "assetId": "ast_3db315d70466462e"
+          "assetId": "ast_yunokaori_zatugaku",
+          "assetRef": "ast_yunokaori_zatugaku"
         },
         "appearance": {
           "opacity": 1,
@@ -379,30 +372,23 @@
           "keepSquare": false,
           "keepCircle": false
         },
-        "layerId": "lyr_15065dc32d0f4340",
-        "displayName": "younoikku",
+        "layerId": "lyr_yunokaori_zatugaku",
+        "displayName": "温泉の雑学",
         "visibilityMode": "both",
         "flipX": false,
         "flipY": false,
         "base": {
-          "x": 843,
-          "y": 476,
-          "width": 360,
-          "height": 110,
+          "x": 835,
+          "y": 465,
+          "width": 370,
+          "height": 108,
           "rotation": 0,
           "visible": true,
           "opacity": 1,
-          "assetRef": "ast_3db315d70466462e",
-          "assetId": "ast_3db315d70466462e"
+          "assetId": "ast_yunokaori_zatugaku",
+          "assetRef": "ast_yunokaori_zatugaku"
         },
-        "viewportOverrides": {
-          "mobile": {
-            "x": 237,
-            "y": 829,
-            "width": 582,
-            "height": 164
-          }
-        },
+        "viewportOverrides": {},
         "sceneOverrides": {},
         "sceneViewportOverrides": {},
         "animation": {
@@ -414,13 +400,18 @@
           "repeat": "once",
           "direction": "up",
           "strength": 30
+        },
+        "menuKey": "zatugaku",
+        "clickAction": {
+          "type": "none",
+          "target": ""
         }
       },
       {
-        "id": "lyr_9f2110d9c0a442f5",
+        "id": "lyr_yunokaori_onsen_meguri",
         "visible": true,
         "locked": false,
-        "link": "https://youtube.com/shorts/gWiWwOkVprU?feature=share",
+        "link": "",
         "hitArea": {
           "enabled": true,
           "visible": false,
@@ -449,32 +440,32 @@
         },
         "transformMode": "normal",
         "type": "image",
-        "name": "これまでの湯ことば",
-        "fileName": "koremadeno.webp",
-        "assetRef": "ast_6f6eba12cd504a62",
-        "assetId": "ast_6f6eba12cd504a62",
+        "name": "茶々爺の温泉めぐり",
+        "fileName": "onsen_meguri_jp.webp",
+        "assetRef": "ast_yunokaori_onsen_meguri",
+        "assetId": "ast_yunokaori_onsen_meguri",
         "src": "",
         "desktop": {
-          "x": 843,
-          "y": 603,
-          "width": 360,
-          "height": 112,
+          "x": 835,
+          "y": 580,
+          "width": 370,
+          "height": 108,
           "rotation": 0,
           "visible": true,
           "opacity": 1,
-          "assetRef": "ast_6f6eba12cd504a62",
-          "assetId": "ast_6f6eba12cd504a62"
+          "assetId": "ast_yunokaori_onsen_meguri",
+          "assetRef": "ast_yunokaori_onsen_meguri"
         },
         "mobile": {
-          "x": 248,
-          "y": 1079,
-          "width": 576,
+          "x": 200,
+          "y": 980,
+          "width": 680,
           "height": 185,
           "rotation": 0,
           "visible": true,
           "opacity": 1,
-          "assetRef": "ast_6f6eba12cd504a62",
-          "assetId": "ast_6f6eba12cd504a62"
+          "assetId": "ast_yunokaori_onsen_meguri",
+          "assetRef": "ast_yunokaori_onsen_meguri"
         },
         "appearance": {
           "opacity": 1,
@@ -490,30 +481,23 @@
           "keepSquare": false,
           "keepCircle": false
         },
-        "layerId": "lyr_9f2110d9c0a442f5",
-        "displayName": "koremadeno",
+        "layerId": "lyr_yunokaori_onsen_meguri",
+        "displayName": "茶々爺の温泉めぐり",
         "visibilityMode": "both",
         "flipX": false,
         "flipY": false,
         "base": {
-          "x": 843,
-          "y": 603,
-          "width": 360,
-          "height": 112,
+          "x": 835,
+          "y": 580,
+          "width": 370,
+          "height": 108,
           "rotation": 0,
           "visible": true,
           "opacity": 1,
-          "assetRef": "ast_6f6eba12cd504a62",
-          "assetId": "ast_6f6eba12cd504a62"
+          "assetId": "ast_yunokaori_onsen_meguri",
+          "assetRef": "ast_yunokaori_onsen_meguri"
         },
-        "viewportOverrides": {
-          "mobile": {
-            "x": 248,
-            "y": 1079,
-            "width": 576,
-            "height": 185
-          }
-        },
+        "viewportOverrides": {},
         "sceneOverrides": {},
         "sceneViewportOverrides": {},
         "animation": {
@@ -527,9 +511,119 @@
           "strength": 30
         },
         "clickAction": {
-          "type": "external",
-          "target": "https://youtube.com/shorts/gWiWwOkVprU?feature=share"
-        }
+          "type": "none",
+          "target": ""
+        },
+        "menuKey": "onsen_meguri"
+      },
+      {
+        "id": "lyr_yunokaori_chabanasi",
+        "visible": true,
+        "locked": false,
+        "link": "",
+        "hitArea": {
+          "enabled": true,
+          "visible": false,
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1
+        },
+        "corners": {
+          "topLeft": {
+            "x": 0,
+            "y": 0
+          },
+          "topRight": {
+            "x": 1,
+            "y": 0
+          },
+          "bottomRight": {
+            "x": 1,
+            "y": 1
+          },
+          "bottomLeft": {
+            "x": 0,
+            "y": 1
+          }
+        },
+        "transformMode": "normal",
+        "type": "image",
+        "name": "茶々爺の日本茶ばなし",
+        "fileName": "chabanasi_jp.webp",
+        "assetRef": "ast_yunokaori_chabanasi",
+        "assetId": "ast_yunokaori_chabanasi",
+        "src": "",
+        "desktop": {
+          "x": 835,
+          "y": 695,
+          "width": 370,
+          "height": 108,
+          "rotation": 0,
+          "visible": true,
+          "opacity": 1,
+          "assetId": "ast_yunokaori_chabanasi",
+          "assetRef": "ast_yunokaori_chabanasi"
+        },
+        "mobile": {
+          "x": 200,
+          "y": 1175,
+          "width": 680,
+          "height": 185,
+          "rotation": 0,
+          "visible": true,
+          "opacity": 1,
+          "assetId": "ast_yunokaori_chabanasi",
+          "assetRef": "ast_yunokaori_chabanasi"
+        },
+        "appearance": {
+          "opacity": 1,
+          "brightness": 1,
+          "shadow": "soft",
+          "shadowType": "soft",
+          "shadowSize": 16,
+          "shadowColor": "rgba(0, 0, 0, 0.38)",
+          "shadowOpacity": 38
+        },
+        "constraints": {
+          "keepAspect": true,
+          "keepSquare": false,
+          "keepCircle": false
+        },
+        "layerId": "lyr_yunokaori_chabanasi",
+        "displayName": "茶々爺の日本茶ばなし",
+        "visibilityMode": "both",
+        "flipX": false,
+        "flipY": false,
+        "base": {
+          "x": 835,
+          "y": 695,
+          "width": 370,
+          "height": 108,
+          "rotation": 0,
+          "visible": true,
+          "opacity": 1,
+          "assetId": "ast_yunokaori_chabanasi",
+          "assetRef": "ast_yunokaori_chabanasi"
+        },
+        "viewportOverrides": {},
+        "sceneOverrides": {},
+        "sceneViewportOverrides": {},
+        "animation": {
+          "enabled": true,
+          "type": "pop",
+          "trigger": "load",
+          "duration": 1.6,
+          "delay": 0,
+          "repeat": "once",
+          "direction": "up",
+          "strength": 30
+        },
+        "clickAction": {
+          "type": "none",
+          "target": ""
+        },
+        "menuKey": "chabanasi"
       },
       {
         "id": "lyr_a296c388e4944a42",
@@ -800,6 +894,34 @@
       "displayName": "forest_go_buttan_1",
       "category": "background",
       "relativePath": "assets/backgrounds/forest_go_buttan_1.webp",
+      "mediaType": "image/webp"
+    },
+    {
+      "assetId": "ast_yunokaori_tubuyaki",
+      "displayName": "茶々爺のつぶやき",
+      "category": "ui",
+      "relativePath": "assets/images/yunokaori/menu/jp/tubuyaki_jp.webp",
+      "mediaType": "image/webp"
+    },
+    {
+      "assetId": "ast_yunokaori_zatugaku",
+      "displayName": "温泉の雑学",
+      "category": "ui",
+      "relativePath": "assets/images/yunokaori/menu/jp/zatugaku_jp.webp",
+      "mediaType": "image/webp"
+    },
+    {
+      "assetId": "ast_yunokaori_onsen_meguri",
+      "displayName": "茶々爺の温泉めぐり",
+      "category": "ui",
+      "relativePath": "assets/images/yunokaori/menu/jp/onsen_meguri_jp.webp",
+      "mediaType": "image/webp"
+    },
+    {
+      "assetId": "ast_yunokaori_chabanasi",
+      "displayName": "茶々爺の日本茶ばなし",
+      "category": "ui",
+      "relativePath": "assets/images/yunokaori/menu/jp/chabanasi_jp.webp",
       "mediaType": "image/webp"
     }
   ],

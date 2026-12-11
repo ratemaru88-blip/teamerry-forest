@@ -156,3 +156,12 @@ body {
     background: #04100d;
   }
 }
+
+.yunokaori-menu-button { padding: 0; border: 0; background: transparent; cursor: pointer; }
+.yunokaori-menu-button:disabled { cursor: default; }
+.yunokaori-menu-button:focus-visible { outline: 4px solid #fff7df; outline-offset: 4px; }
+.yunokaori-musings { width: min(960px, calc(100vw - 24px), calc(100dvh - 90px)); max-width: none; max-height: calc(100dvh - 24px); padding: 0; border: 0; overflow: visible; background: #080c0b; color: #fff7df; }
+.yunokaori-musings::backdrop { background: rgba(0,0,0,.82); }
+.yunokaori-musings video { display: block; width: 100%; aspect-ratio: 1; object-fit: contain; background: #000; }
+.yunokaori-musings p { padding: 24px; line-height: 1.6; }
+.yunokaori-musings-close { position: absolute; right: 0; bottom: calc(100% + 8px); min-height: 44px; padding: 8px 16px; border: 1px solid #fff7df; border-radius: 6px; background: #14251f; color: #fff7df; font: inherit; cursor: pointer; }

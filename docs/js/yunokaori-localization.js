@@ -15,6 +15,11 @@
   window.TeaMerryYunokaoriLocale = { english,
     begin(viewport) { buttons = []; opening = english && viewport === "desktop" && !openingDone; },
     adjust(node, layer, viewport, source = "") {
+      if (layer.menuKey) {
+        node.setAttribute("aria-label", english ? ({tubuyaki:"Chachajii's Musings",zatugaku:"Onsen Facts & Trivia",onsen_meguri:"Onsen Journey",chabanasi:"Japanese Tea Stories"})[layer.menuKey] : layer.name);
+        buttons.push(node);
+        if (opening) node.style.visibility = "hidden";
+      }
       if (!english) return;
       const filename = source.split("/").pop();
       const original = Object.keys(labels).find(key => files[key] === filename);
@@ -28,7 +33,7 @@
         if (viewport === "mobile") Object.assign(node.style,{left:"810px",top:"1580px",width:"260px",height:"190px"});
       }
     },
-    asset(source) { return english && files[source.split("/").pop()] ? base + files[source.split("/").pop()] : source; },
+    asset(source) { if (english && source.includes("/menu/jp/")) return source.replace("/menu/jp/", "/menu/en/").replace("_jp.webp", "_en.webp"); return english && files[source.split("/").pop()] ? base + files[source.split("/").pop()] : source; },
     finish(video) {
       if (!english || !video.src.endsWith("yunokaori_opening_pc_eng.webm")) return;
       video.loop = false;

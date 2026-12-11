@@ -1,0 +1,421 @@
+{
+  "version": 1,
+  "ja": [
+    {
+      "id": "ja-001",
+      "language": "ja",
+      "src": "./assets/videos/yunokaori/ja/musing-001.mp4",
+      "title": "茶々爺格言_No01_急ぐ心に茶はにごる_竹林_スクエア",
+      "published": true,
+      "sourceDriveId": "1WP8GvR5o9082VOqCgF3Oyae910OoQg_s"
+    },
+    {
+      "id": "ja-007",
+      "language": "ja",
+      "src": "./assets/videos/yunokaori/ja/musing-007.mp4",
+      "title": "茶々爺格言_No07_失敗は茶葉_竹林_スクエア",
+      "published": true,
+      "sourceDriveId": "1S4QjbNb-WrnVglD5BTRYOsvqsqetwD37"
+    },
+    {
+      "id": "ja-040",
+      "language": "ja",
+      "src": "./assets/videos/yunokaori/ja/musing-040.mp4",
+      "title": "茶々爺格言_No40_加齢臭_温泉地_スクエア",
+      "published": true,
+      "sourceDriveId": "1XqOxt0Ll4TDPOjAsZXqIbhprxc5BXoCw"
+    },
+    {
+      "id": "ja-043",
+      "language": "ja",
+      "src": "./assets/videos/yunokaori/ja/musing-043.mp4",
+      "title": "茶々爺格言_No43_休憩も力_茶室_スクエア",
+      "published": true,
+      "sourceDriveId": "1bx5vxBqNKPNouashTh66hXQCujQaiZx0"
+    },
+    {
+      "id": "ja-044",
+      "language": "ja",
+      "src": "./assets/videos/yunokaori/ja/musing-044.mp4",
+      "title": "茶々爺格言_No44_しもやけ_富士山_スクエア",
+      "published": true,
+      "sourceDriveId": "1ZP3sK-tSueRIM6uL8R9wPQewOgq6YKTS"
+    },
+    {
+      "id": "ja-045",
+      "language": "ja",
+      "src": "./assets/videos/yunokaori/ja/musing-045.mp4",
+      "title": "茶々爺格言_No45_寝ていたい_茶畑_スクエア",
+      "published": true,
+      "sourceDriveId": "1bGv2XX5cMq8Mb1m9ladle_H3_djgR2tV"
+    },
+    {
+      "id": "ja-046",
+      "language": "ja",
+      "src": "./assets/videos/yunokaori/ja/musing-046.mp4",
+      "title": "茶々爺格言_No46_備えた場所_竹林_スクエア",
+      "published": true,
+      "sourceDriveId": "1UFHRY_i93QIOykxQbgnBJ6hGHHuAYQAk"
+    },
+    {
+      "id": "ja-047",
+      "language": "ja",
+      "src": "./assets/videos/yunokaori/ja/musing-047.mp4",
+      "title": "茶々爺格言_No47_もとばかり_温泉地_スクエア",
+      "published": true,
+      "sourceDriveId": "1RF1k4-Qx4ln7_1Y8nFGS-zxZiLT_tp-Y"
+    },
+    {
+      "id": "ja-048",
+      "language": "ja",
+      "src": "./assets/videos/yunokaori/ja/musing-048.mp4",
+      "title": "茶々爺格言_No48_昼寝は資産_茶室_スクエア",
+      "published": true,
+      "sourceDriveId": "1LGpSoAdwL8dsu5ONHrUaMnF0LxiLUi1g"
+    },
+    {
+      "id": "ja-049",
+      "language": "ja",
+      "src": "./assets/videos/yunokaori/ja/musing-049.mp4",
+      "title": "茶々爺格言_No49_口は災い_富士山_スクエア",
+      "published": true,
+      "sourceDriveId": "1mhG5zJE6lh2Yo9jp3r5X6i6V5eFl6fR0"
+    },
+    {
+      "id": "ja-050",
+      "language": "ja",
+      "src": "./assets/videos/yunokaori/ja/musing-050.mp4",
+      "title": "茶々爺格言_No50_二歩目は明日_茶畑_スクエア",
+      "published": true,
+      "sourceDriveId": "1NbZ7E0JZMya1LvZOOsq2ltXxHGLzViFQ"
+    },
+    {
+      "id": "ja-051",
+      "language": "ja",
+      "src": "./assets/videos/yunokaori/ja/musing-051.mp4",
+      "title": "茶々爺格言_No51_休みじゃった_竹林_スクエア",
+      "published": true,
+      "sourceDriveId": "1UvFAZ7DnRvgIeHt4Tp6KcCtGmY4JSjJx"
+    },
+    {
+      "id": "ja-052",
+      "language": "ja",
+      "src": "./assets/videos/yunokaori/ja/musing-052.mp4",
+      "title": "茶々爺格言_No52_メモの場所_温泉地_スクエア",
+      "published": true,
+      "sourceDriveId": "1lCNymw3Xno76TEGQHLXNwnrPb0Gkvp8t"
+    },
+    {
+      "id": "ja-053",
+      "language": "ja",
+      "src": "./assets/videos/yunokaori/ja/musing-053.mp4",
+      "title": "茶々爺格言_No53_産むが易し_茶室_スクエア",
+      "published": true,
+      "sourceDriveId": "1D_seg-LCtW3dzKdcChQ3mKkh0v4X0AgD"
+    },
+    {
+      "id": "ja-054",
+      "language": "ja",
+      "src": "./assets/videos/yunokaori/ja/musing-054.mp4",
+      "title": "茶々爺格言_No54_無駄遣い_富士山_スクエア",
+      "published": true,
+      "sourceDriveId": "1128WiSiK5nccAhhoYMFaGebKtxzxB358"
+    },
+    {
+      "id": "ja-055",
+      "language": "ja",
+      "src": "./assets/videos/yunokaori/ja/musing-055.mp4",
+      "title": "茶々爺格言_No55_何忘れた_茶畑_スクエア",
+      "published": true,
+      "sourceDriveId": "1ySJO7QD-M0uEom8sjc2VyUV5SE3CgXk3"
+    },
+    {
+      "id": "ja-056",
+      "language": "ja",
+      "src": "./assets/videos/yunokaori/ja/musing-056.mp4",
+      "title": "茶々爺格言_No56_根拠はあとから_竹林_スクエア",
+      "published": true,
+      "sourceDriveId": "14lL9E8NrRdI26WvCwUGtUK73i5D52Tyx"
+    },
+    {
+      "id": "ja-057",
+      "language": "ja",
+      "src": "./assets/videos/yunokaori/ja/musing-057.mp4",
+      "title": "茶々爺格言_No57_一兎でええ_温泉地_スクエア",
+      "published": true,
+      "sourceDriveId": "1HtqE6vWE6cmLmFWrDalhavzdycioytcs"
+    }
+  ],
+  "en": [
+    {
+      "id": "en-001",
+      "language": "en",
+      "src": "./assets/videos/yunokaori/en/EN-001.mp4",
+      "title": "EN-001",
+      "published": true,
+      "sourceDriveId": "1RmbErfnd3u4i8VHyH7e8JLQwLnpayP1y",
+      "sourceBytes": 2043363
+    },
+    {
+      "id": "en-002",
+      "language": "en",
+      "src": "./assets/videos/yunokaori/en/EN-002.mp4",
+      "title": "EN-002",
+      "published": true,
+      "sourceDriveId": "1o6-fwFe4ulB-4T9RtYJVytdhn6a7Yxvn",
+      "sourceBytes": 2120408
+    },
+    {
+      "id": "en-003",
+      "language": "en",
+      "src": "./assets/videos/yunokaori/en/EN-003.mp4",
+      "title": "EN-003",
+      "published": true,
+      "sourceDriveId": "1lfzvURGHfnFYQDd8vqy8ZsLAbpHTfPYP",
+      "sourceBytes": 2188547
+    },
+    {
+      "id": "en-004",
+      "language": "en",
+      "src": "./assets/videos/yunokaori/en/EN-004.mp4",
+      "title": "EN-004",
+      "published": true,
+      "sourceDriveId": "1ttt536Z7oJ7W5jmD0NViyuY-qAkWEkh_",
+      "sourceBytes": 2107966
+    },
+    {
+      "id": "en-005",
+      "language": "en",
+      "src": "./assets/videos/yunokaori/en/EN-005.mp4",
+      "title": "EN-005",
+      "published": true,
+      "sourceDriveId": "1zx_sUKkRSa7TcTWUWEqQYuja8ym_gsEG",
+      "sourceBytes": 1587183
+    },
+    {
+      "id": "en-006",
+      "language": "en",
+      "src": "./assets/videos/yunokaori/en/EN-006.mp4",
+      "title": "EN-006",
+      "published": true,
+      "sourceDriveId": "1uzIunqngUzp3vYQinEIImjP6dyCzU9n5",
+      "sourceBytes": 1702469
+    },
+    {
+      "id": "en-007",
+      "language": "en",
+      "src": "./assets/videos/yunokaori/en/EN-007.mp4",
+      "title": "EN-007",
+      "published": true,
+      "sourceDriveId": "15ckPAZFLlQYWXq2ci9croJCl3pZOXvP9",
+      "sourceBytes": 1811499
+    },
+    {
+      "id": "en-008",
+      "language": "en",
+      "src": "./assets/videos/yunokaori/en/EN-008.mp4",
+      "title": "EN-008",
+      "published": true,
+      "sourceDriveId": "15Bg9nvu-m_T8ZxmW8hoZAHfs47Yfpp4O",
+      "sourceBytes": 1900005
+    },
+    {
+      "id": "en-009",
+      "language": "en",
+      "src": "./assets/videos/yunokaori/en/EN-009.mp4",
+      "title": "EN-009",
+      "published": true,
+      "sourceDriveId": "1lhM6yQZU2QfgmhM9nOWd23crbmp3qDGU",
+      "sourceBytes": 2799679
+    },
+    {
+      "id": "en-010",
+      "language": "en",
+      "src": "./assets/videos/yunokaori/en/EN-010.mp4",
+      "title": "EN-010",
+      "published": true,
+      "sourceDriveId": "1_nMxckptp1GsPHk8-uP6KyU4E5X7dsw_",
+      "sourceBytes": 1851566
+    },
+    {
+      "id": "en-011",
+      "language": "en",
+      "src": "./assets/videos/yunokaori/en/EN-011.mp4",
+      "title": "EN-011",
+      "published": true,
+      "sourceDriveId": "1jyXjDylBYuZX8b-WkWGIWLgmpZzUpRnT",
+      "sourceBytes": 2858921
+    },
+    {
+      "id": "en-012",
+      "language": "en",
+      "src": "./assets/videos/yunokaori/en/EN-012.mp4",
+      "title": "EN-012",
+      "published": true,
+      "sourceDriveId": "1nPJa2quqaA73QXZEnFE9nd6uTogWOI1l",
+      "sourceBytes": 2043559
+    },
+    {
+      "id": "en-013",
+      "language": "en",
+      "src": "./assets/videos/yunokaori/en/EN-013.mp4",
+      "title": "EN-013",
+      "published": true,
+      "sourceDriveId": "1bVaQIDb3UQyk5xFJTK7_JCQS4-rH_m3p",
+      "sourceBytes": 2147470
+    },
+    {
+      "id": "en-014",
+      "language": "en",
+      "src": "./assets/videos/yunokaori/en/EN-014.mp4",
+      "title": "EN-014",
+      "published": true,
+      "sourceDriveId": "1bSpLQOaYfmDXwxxjjCF9BsYLBElWALlF",
+      "sourceBytes": 2307340
+    },
+    {
+      "id": "en-015",
+      "language": "en",
+      "src": "./assets/videos/yunokaori/en/EN-015.mp4",
+      "title": "EN-015",
+      "published": true,
+      "sourceDriveId": "1el5_eMvGVxtomGzOXdJPPQW5tt5P8-Nj",
+      "sourceBytes": 1655478
+    },
+    {
+      "id": "en-016",
+      "language": "en",
+      "src": "./assets/videos/yunokaori/en/EN-016.mp4",
+      "title": "EN-016",
+      "published": true,
+      "sourceDriveId": "1gfv0LePKJ-kTeTw8VOJhv6-GOkTKrz3U",
+      "sourceBytes": 2114236
+    },
+    {
+      "id": "en-017",
+      "language": "en",
+      "src": "./assets/videos/yunokaori/en/EN-017.mp4",
+      "title": "EN-017",
+      "published": true,
+      "sourceDriveId": "1GcJmZoxa7axxme95JfuWnpGF7cHx-rvt",
+      "sourceBytes": 1649742
+    },
+    {
+      "id": "en-018",
+      "language": "en",
+      "src": "./assets/videos/yunokaori/en/EN-018.mp4",
+      "title": "EN-018",
+      "published": true,
+      "sourceDriveId": "1q_VTqKafHFmc4HDjrRZxVuOgnxTvlFwf",
+      "sourceBytes": 2477399
+    },
+    {
+      "id": "en-019",
+      "language": "en",
+      "src": "./assets/videos/yunokaori/en/EN-019.mp4",
+      "title": "EN-019",
+      "published": true,
+      "sourceDriveId": "1bohFi9sdLpscKsHfadsKYLG6aFeRYCrL",
+      "sourceBytes": 2133121
+    },
+    {
+      "id": "en-020",
+      "language": "en",
+      "src": "./assets/videos/yunokaori/en/EN-020.mp4",
+      "title": "EN-020",
+      "published": true,
+      "sourceDriveId": "12owr7_EzDPs9KT7Tm6JqcLLf7txxe4Jh",
+      "sourceBytes": 2171802
+    },
+    {
+      "id": "en-021",
+      "language": "en",
+      "src": "./assets/videos/yunokaori/en/EN-021.mp4",
+      "title": "EN-021",
+      "published": true,
+      "sourceDriveId": "1K60Ln90ym9FUHAB-FOYJBfFgHKkUxdqt",
+      "sourceBytes": 1557242
+    },
+    {
+      "id": "en-022",
+      "language": "en",
+      "src": "./assets/videos/yunokaori/en/EN-022.mp4",
+      "title": "EN-022",
+      "published": true,
+      "sourceDriveId": "1DPLerXu3ro-r8Cbfsvb-kkcmNQsnVUOP",
+      "sourceBytes": 1656802
+    },
+    {
+      "id": "en-023",
+      "language": "en",
+      "src": "./assets/videos/yunokaori/en/EN-023.mp4",
+      "title": "EN-023",
+      "published": true,
+      "sourceDriveId": "1D4gDo1L_zGaHaPg-VyV1fLKx81fHW1_1",
+      "sourceBytes": 1675749
+    },
+    {
+      "id": "en-024",
+      "language": "en",
+      "src": "./assets/videos/yunokaori/en/EN-024.mp4",
+      "title": "EN-024",
+      "published": true,
+      "sourceDriveId": "1PBfcwXXzFOAEr8ZgN3r2ovZn6SawC_g5",
+      "sourceBytes": 1864946
+    },
+    {
+      "id": "en-025",
+      "language": "en",
+      "src": "./assets/videos/yunokaori/en/EN-025.mp4",
+      "title": "EN-025",
+      "published": true,
+      "sourceDriveId": "1TPkuRmXRT4ZLf4rIYeli9q1zPCHYYXy5",
+      "sourceBytes": 2779236
+    },
+    {
+      "id": "en-026",
+      "language": "en",
+      "src": "./assets/videos/yunokaori/en/EN-026.mp4",
+      "title": "EN-026",
+      "published": true,
+      "sourceDriveId": "1axu4Ry3ycytoM1yiZyTnY5_iTn7PsKEj",
+      "sourceBytes": 1739559
+    },
+    {
+      "id": "en-027",
+      "language": "en",
+      "src": "./assets/videos/yunokaori/en/EN-027.mp4",
+      "title": "EN-027",
+      "published": true,
+      "sourceDriveId": "17jnlu9R4SdCjr-5umy5libmdwAqIBPZv",
+      "sourceBytes": 2437365
+    },
+    {
+      "id": "en-028",
+      "language": "en",
+      "src": "./assets/videos/yunokaori/en/EN-028.mp4",
+      "title": "EN-028",
+      "published": true,
+      "sourceDriveId": "1rXxswSSJQreO2vuHwYSLdp4iVwKwT5PY",
+      "sourceBytes": 2669403
+    },
+    {
+      "id": "en-029",
+      "language": "en",
+      "src": "./assets/videos/yunokaori/en/EN-029.mp4",
+      "title": "EN-029",
+      "published": true,
+      "sourceDriveId": "1XvjPaG3qYMHDyGEpCTfzvRQIAb7yMQvK",
+      "sourceBytes": 2237817
+    },
+    {
+      "id": "en-030",
+      "language": "en",
+      "src": "./assets/videos/yunokaori/en/EN-030.mp4",
+      "title": "EN-030",
+      "published": true,
+      "sourceDriveId": "1yqYWIr0Tzc9WS6QbXxuciHDeV_xEldvK",
+      "sourceBytes": 2018762
+    }
+  ]
+}
