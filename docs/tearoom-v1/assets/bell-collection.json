@@ -1,8 +1,8 @@
 {
   "testOnly": true,
   "sourceAuthority": "tbalance",
-  "sourceName": "まろうどティールーム (20).tbalance",
-  "sourceSHA256": "5a95682b369a8943c9ec123bb748edb7d9cb432041e76cca433e7005a7588ebb",
+  "sourceName": "まろうどティールーム (23).tbalance",
+  "sourceSHA256": "c382afeb74a37053a7a3fda805b3f631ce43f9801ba488ba7940a8d432a58fe7",
   "page": {
     "pageId": "pg_0cc6ce8f04644a25",
     "id": "pg_0cc6ce8f04644a25",
@@ -265,8 +265,8 @@
           "strength": 30
         },
         "role": "",
-        "originalSrc": "tray-test-lyr_6ab92ea036f248f3.webp",
         "legacySrc": "tray-test-lyr_6ab92ea036f248f3.webp",
+        "originalSrc": "tray-test-lyr_6ab92ea036f248f3.webp",
         "transparentSrc": ""
       },
       {
@@ -370,8 +370,8 @@
           "direction": "up",
           "strength": 30
         },
-        "originalSrc": "tray-test-lyr_e32891f833b14ff8.webp",
         "legacySrc": "tray-test-lyr_e32891f833b14ff8.webp",
+        "originalSrc": "tray-test-lyr_e32891f833b14ff8.webp",
         "transparentSrc": ""
       },
       {
@@ -580,8 +580,8 @@
           "width": 1,
           "height": 1
         },
-        "originalSrc": "tray-test-lyr_2eb76521e33468a0.webp",
         "legacySrc": "tray-test-lyr_2eb76521e33468a0.webp",
+        "originalSrc": "tray-test-lyr_2eb76521e33468a0.webp",
         "src": "tray-test-lyr_2eb76521e33468a0.webp",
         "transparentSrc": ""
       },
@@ -1242,7 +1242,7 @@
       {
         "id": "lyr_619052b26cfc46f6",
         "visible": true,
-        "locked": false,
+        "locked": true,
         "link": "https://ratemaru88.wixsite.com/teamerry/%E5%8F%8B%E9%81%94%E3%81%AE%E6%A3%AE",
         "hitArea": {
           "enabled": true,
@@ -1357,7 +1357,7 @@
       {
         "id": "lyr_42616dd351d54073",
         "visible": true,
-        "locked": false,
+        "locked": true,
         "link": "",
         "hitArea": {
           "enabled": false,
@@ -1575,115 +1575,9 @@
         }
       },
       {
-        "id": "lyr_530a306bd367436a",
-        "visible": true,
-        "locked": false,
-        "link": "",
-        "hitArea": {
-          "enabled": false,
-          "visible": false,
-          "x": 0,
-          "y": 0,
-          "width": 1,
-          "height": 1
-        },
-        "corners": {
-          "topLeft": {
-            "x": 0,
-            "y": 0
-          },
-          "topRight": {
-            "x": 1,
-            "y": 0
-          },
-          "bottomRight": {
-            "x": 1,
-            "y": 1
-          },
-          "bottomLeft": {
-            "x": 0,
-            "y": 1
-          }
-        },
-        "transformMode": "normal",
-        "type": "image",
-        "name": "stamp_notice_kakaotachi_board.webp",
-        "fileName": "stamp_notice_kakaotachi_board.webp",
-        "src": "tray-test-lyr_530a306bd367436a.webp",
-        "originalSrc": "tray-test-lyr_530a306bd367436a.webp",
-        "transparentSrc": "",
-        "desktop": {
-          "x": 38,
-          "y": 110,
-          "width": 377,
-          "height": 252,
-          "rotation": 0,
-          "visible": true,
-          "opacity": 1
-        },
-        "mobile": {
-          "x": 34,
-          "y": 60,
-          "width": 518,
-          "height": 518,
-          "rotation": 0,
-          "visible": true,
-          "opacity": 1
-        },
-        "appearance": {
-          "opacity": 1,
-          "brightness": 1,
-          "shadow": "none",
-          "shadowType": "soft",
-          "shadowSize": 16,
-          "shadowColor": "rgba(0, 0, 0, 0.38)",
-          "shadowOpacity": 38
-        },
-        "constraints": {
-          "keepAspect": true,
-          "keepSquare": false,
-          "keepCircle": false
-        },
-        "layerId": "lyr_530a306bd367436a",
-        "displayName": "stamp_notice_kakaotachi_board.webp",
-        "visibilityMode": "both",
-        "flipX": false,
-        "flipY": false,
-        "base": {
-          "x": 38,
-          "y": 110,
-          "width": 377,
-          "height": 252,
-          "rotation": 0,
-          "visible": true,
-          "opacity": 1
-        },
-        "viewportOverrides": {
-          "mobile": {
-            "x": 34,
-            "y": 60,
-            "width": 518,
-            "height": 518
-          }
-        },
-        "sceneOverrides": {},
-        "sceneViewportOverrides": {},
-        "animation": {
-          "enabled": false,
-          "type": "none",
-          "trigger": "load",
-          "duration": 1,
-          "delay": 0,
-          "repeat": "once",
-          "direction": "up",
-          "strength": 30
-        },
-        "legacySrc": "tray-test-lyr_530a306bd367436a.webp"
-      },
-      {
         "id": "lyr_01ff17fe158249c6",
         "visible": true,
-        "locked": false,
+        "locked": true,
         "link": "",
         "hitArea": {
           "enabled": false,
@@ -1787,9 +1681,431 @@
         "legacySrc": "tray-test-lyr_01ff17fe158249c6.webp"
       },
       {
+        "id": "lyr_5332fc742ec840b2",
+        "visible": true,
+        "locked": true,
+        "link": "",
+        "hitArea": {
+          "enabled": false,
+          "visible": false,
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1
+        },
+        "corners": {
+          "topLeft": {
+            "x": 0,
+            "y": 0
+          },
+          "topRight": {
+            "x": 1,
+            "y": 0
+          },
+          "bottomRight": {
+            "x": 1,
+            "y": 1
+          },
+          "bottomLeft": {
+            "x": 0,
+            "y": 1
+          }
+        },
+        "transformMode": "normal",
+        "type": "image",
+        "name": "LINE_barnar_jp.webp",
+        "fileName": "LINE_barnar_jp.webp",
+        "src": "native23-lyr_5332fc742ec840b2.webp",
+        "originalSrc": "native23-lyr_5332fc742ec840b2.webp",
+        "transparentSrc": "",
+        "desktop": {
+          "x": 11,
+          "y": 468,
+          "width": 262,
+          "height": 174,
+          "rotation": 0,
+          "visible": true,
+          "opacity": 1
+        },
+        "mobile": {
+          "x": 15,
+          "y": 617,
+          "width": 525,
+          "height": 507,
+          "rotation": 0,
+          "visible": true,
+          "opacity": 1
+        },
+        "appearance": {
+          "opacity": 1,
+          "brightness": 1,
+          "shadow": "soft",
+          "shadowType": "soft",
+          "shadowSize": 16,
+          "shadowColor": "rgba(0, 0, 0, 0.38)",
+          "shadowOpacity": 38
+        },
+        "constraints": {
+          "keepAspect": true,
+          "keepSquare": false,
+          "keepCircle": false
+        },
+        "layerId": "lyr_5332fc742ec840b2",
+        "displayName": "LINE_barnar_jp.webp",
+        "visibilityMode": "both",
+        "flipX": false,
+        "flipY": false,
+        "base": {
+          "x": 11,
+          "y": 468,
+          "width": 262,
+          "height": 174,
+          "rotation": 0,
+          "visible": true,
+          "opacity": 1
+        },
+        "viewportOverrides": {
+          "mobile": {
+            "x": 15,
+            "y": 617,
+            "width": 525,
+            "height": 507
+          }
+        },
+        "sceneOverrides": {},
+        "sceneViewportOverrides": {},
+        "animation": {
+          "enabled": false,
+          "type": "none",
+          "trigger": "load",
+          "duration": 1,
+          "delay": 0,
+          "repeat": "once",
+          "direction": "up",
+          "strength": 30
+        },
+        "legacySrc": "native23-lyr_5332fc742ec840b2.webp"
+      },
+      {
+        "id": "lyr_76551f1366b44f83",
+        "visible": true,
+        "locked": true,
+        "link": "",
+        "hitArea": {
+          "enabled": false,
+          "visible": false,
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1
+        },
+        "corners": {
+          "topLeft": {
+            "x": 0,
+            "y": 0
+          },
+          "topRight": {
+            "x": 1,
+            "y": 0
+          },
+          "bottomRight": {
+            "x": 1,
+            "y": 1
+          },
+          "bottomLeft": {
+            "x": 0,
+            "y": 1
+          }
+        },
+        "transformMode": "normal",
+        "type": "image",
+        "name": "oshirase_m_a05.webp",
+        "fileName": "oshirase_m_a05.webp",
+        "src": "native23-lyr_76551f1366b44f83.webp",
+        "originalSrc": "native23-lyr_76551f1366b44f83.webp",
+        "transparentSrc": "",
+        "desktop": {
+          "x": 900,
+          "y": 840,
+          "width": 360,
+          "height": 240,
+          "rotation": 0,
+          "visible": true,
+          "opacity": 1
+        },
+        "mobile": {
+          "x": 46,
+          "y": 347,
+          "width": 484,
+          "height": 509,
+          "rotation": 0,
+          "visible": true,
+          "opacity": 1
+        },
+        "appearance": {
+          "opacity": 1,
+          "brightness": 1,
+          "shadow": "soft",
+          "shadowType": "soft",
+          "shadowSize": 16,
+          "shadowColor": "rgba(0, 0, 0, 0.38)",
+          "shadowOpacity": 38
+        },
+        "constraints": {
+          "keepAspect": true,
+          "keepSquare": false,
+          "keepCircle": false
+        },
+        "layerId": "lyr_76551f1366b44f83",
+        "displayName": "oshirase_m_a05.webp",
+        "visibilityMode": "mobile",
+        "flipX": false,
+        "flipY": false,
+        "base": {
+          "x": 900,
+          "y": 840,
+          "width": 360,
+          "height": 240,
+          "rotation": 0,
+          "visible": true,
+          "opacity": 1
+        },
+        "viewportOverrides": {
+          "mobile": {
+            "x": 46,
+            "y": 347,
+            "width": 484,
+            "height": 509
+          }
+        },
+        "sceneOverrides": {},
+        "sceneViewportOverrides": {},
+        "animation": {
+          "enabled": false,
+          "type": "none",
+          "trigger": "load",
+          "duration": 1,
+          "delay": 0,
+          "repeat": "once",
+          "direction": "up",
+          "strength": 30
+        },
+        "legacySrc": "native23-lyr_76551f1366b44f83.webp"
+      },
+      {
+        "id": "lyr_31d461a5ca684e7b",
+        "visible": true,
+        "locked": true,
+        "link": "",
+        "hitArea": {
+          "enabled": false,
+          "visible": false,
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1
+        },
+        "corners": {
+          "topLeft": {
+            "x": 0,
+            "y": 0
+          },
+          "topRight": {
+            "x": 1,
+            "y": 0
+          },
+          "bottomRight": {
+            "x": 1,
+            "y": 1
+          },
+          "bottomLeft": {
+            "x": 0,
+            "y": 1
+          }
+        },
+        "transformMode": "normal",
+        "type": "image",
+        "name": "bokutakara.webp",
+        "fileName": "bokutakara.webp",
+        "src": "native23-lyr_31d461a5ca684e7b.webp",
+        "originalSrc": "native23-lyr_31d461a5ca684e7b.webp",
+        "transparentSrc": "",
+        "desktop": {
+          "x": 92,
+          "y": 618,
+          "width": 256,
+          "height": 403,
+          "rotation": 0,
+          "visible": true,
+          "opacity": 1
+        },
+        "mobile": {
+          "x": 481,
+          "y": 1577,
+          "width": 256,
+          "height": 403,
+          "rotation": 0,
+          "visible": true,
+          "opacity": 1
+        },
+        "appearance": {
+          "opacity": 1,
+          "brightness": 1,
+          "shadow": "soft",
+          "shadowType": "soft",
+          "shadowSize": 16,
+          "shadowColor": "rgba(0, 0, 0, 0.38)",
+          "shadowOpacity": 38
+        },
+        "constraints": {
+          "keepAspect": true,
+          "keepSquare": false,
+          "keepCircle": false
+        },
+        "layerId": "lyr_31d461a5ca684e7b",
+        "displayName": "bokutakara.webp",
+        "visibilityMode": "desktop",
+        "flipX": false,
+        "flipY": false,
+        "base": {
+          "x": 92,
+          "y": 618,
+          "width": 256,
+          "height": 403,
+          "rotation": 0,
+          "visible": true,
+          "opacity": 1
+        },
+        "viewportOverrides": {
+          "mobile": {
+            "x": 481,
+            "y": 1577
+          }
+        },
+        "sceneOverrides": {},
+        "sceneViewportOverrides": {},
+        "animation": {
+          "enabled": false,
+          "type": "none",
+          "trigger": "load",
+          "duration": 1,
+          "delay": 0,
+          "repeat": "once",
+          "direction": "up",
+          "strength": 30
+        },
+        "legacySrc": "native23-lyr_31d461a5ca684e7b.webp"
+      },
+      {
+        "id": "lyr_99b3654fe9314d5e",
+        "visible": true,
+        "locked": true,
+        "link": "",
+        "hitArea": {
+          "enabled": false,
+          "visible": false,
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1
+        },
+        "corners": {
+          "topLeft": {
+            "x": 0,
+            "y": 0
+          },
+          "topRight": {
+            "x": 1,
+            "y": 0
+          },
+          "bottomRight": {
+            "x": 1,
+            "y": 1
+          },
+          "bottomLeft": {
+            "x": 0,
+            "y": 1
+          }
+        },
+        "transformMode": "normal",
+        "type": "image",
+        "name": "utuwa.webp",
+        "fileName": "utuwa.webp",
+        "src": "native23-lyr_99b3654fe9314d5e.webp",
+        "originalSrc": "native23-lyr_99b3654fe9314d5e.webp",
+        "transparentSrc": "",
+        "desktop": {
+          "x": 180,
+          "y": 338,
+          "width": 260,
+          "height": 173,
+          "rotation": 0,
+          "visible": true,
+          "opacity": 1
+        },
+        "mobile": {
+          "x": 14,
+          "y": 851,
+          "width": 545,
+          "height": 583,
+          "rotation": 0,
+          "visible": true,
+          "opacity": 1
+        },
+        "appearance": {
+          "opacity": 1,
+          "brightness": 1,
+          "shadow": "soft",
+          "shadowType": "soft",
+          "shadowSize": 16,
+          "shadowColor": "rgba(0, 0, 0, 0.38)",
+          "shadowOpacity": 38
+        },
+        "constraints": {
+          "keepAspect": true,
+          "keepSquare": false,
+          "keepCircle": false
+        },
+        "layerId": "lyr_99b3654fe9314d5e",
+        "displayName": "utuwa.webp",
+        "visibilityMode": "both",
+        "flipX": false,
+        "flipY": false,
+        "base": {
+          "x": 180,
+          "y": 338,
+          "width": 260,
+          "height": 173,
+          "rotation": 0,
+          "visible": true,
+          "opacity": 1
+        },
+        "viewportOverrides": {
+          "mobile": {
+            "x": 14,
+            "y": 851,
+            "width": 545,
+            "height": 583
+          }
+        },
+        "sceneOverrides": {},
+        "sceneViewportOverrides": {},
+        "animation": {
+          "enabled": false,
+          "type": "none",
+          "trigger": "load",
+          "duration": 1,
+          "delay": 0,
+          "repeat": "once",
+          "direction": "up",
+          "strength": 30
+        },
+        "legacySrc": "native23-lyr_99b3654fe9314d5e.webp"
+      },
+      {
         "id": "lyr_9a2f95a6dacc416a",
         "visible": true,
-        "locked": false,
+        "locked": true,
         "link": "",
         "hitArea": {
           "enabled": false,
@@ -1891,11 +2207,571 @@
           "strength": 30
         },
         "legacySrc": "bell-phase2.webp"
+      },
+      {
+        "id": "lyr_80f7bacd27254443",
+        "visible": true,
+        "locked": true,
+        "link": "",
+        "hitArea": {
+          "enabled": false,
+          "visible": false,
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1
+        },
+        "corners": {
+          "topLeft": {
+            "x": 0,
+            "y": 0
+          },
+          "topRight": {
+            "x": 1,
+            "y": 0
+          },
+          "bottomRight": {
+            "x": 1,
+            "y": 1
+          },
+          "bottomLeft": {
+            "x": 0,
+            "y": 1
+          }
+        },
+        "transformMode": "normal",
+        "type": "image",
+        "name": "星風テラス_お知らせ.webp",
+        "fileName": "星風テラス_お知らせ.webp",
+        "src": "native23-lyr_80f7bacd27254443.webp",
+        "originalSrc": "native23-lyr_80f7bacd27254443.webp",
+        "transparentSrc": "",
+        "desktop": {
+          "x": 14,
+          "y": 80,
+          "width": 428,
+          "height": 273,
+          "rotation": 0,
+          "visible": true,
+          "opacity": 1
+        },
+        "mobile": {
+          "x": 44,
+          "y": 59,
+          "width": 487,
+          "height": 487,
+          "rotation": 0,
+          "visible": true,
+          "opacity": 1
+        },
+        "appearance": {
+          "opacity": 1,
+          "brightness": 1,
+          "shadow": "soft",
+          "shadowType": "soft",
+          "shadowSize": 16,
+          "shadowColor": "rgba(0, 0, 0, 0.38)",
+          "shadowOpacity": 38
+        },
+        "constraints": {
+          "keepAspect": true,
+          "keepSquare": false,
+          "keepCircle": false
+        },
+        "layerId": "lyr_80f7bacd27254443",
+        "displayName": "星風テラス_お知らせ.webp",
+        "visibilityMode": "both",
+        "flipX": false,
+        "flipY": false,
+        "base": {
+          "x": 14,
+          "y": 80,
+          "width": 428,
+          "height": 273,
+          "rotation": 0,
+          "visible": true,
+          "opacity": 1
+        },
+        "viewportOverrides": {
+          "mobile": {
+            "x": 44,
+            "y": 59,
+            "width": 487,
+            "height": 487
+          }
+        },
+        "sceneOverrides": {},
+        "sceneViewportOverrides": {},
+        "animation": {
+          "enabled": false,
+          "type": "none",
+          "trigger": "load",
+          "duration": 1,
+          "delay": 0,
+          "repeat": "once",
+          "direction": "up",
+          "strength": 30
+        },
+        "legacySrc": "native23-lyr_80f7bacd27254443.webp"
+      },
+      {
+        "id": "lyr_ac0243446ab94353",
+        "visible": true,
+        "locked": true,
+        "link": "https://ratemaru88-blip.github.io/teamerry-forest/musical/boku-no-takaramono/pair-preview.html",
+        "hitArea": {
+          "enabled": true,
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "width": 493,
+          "height": 250
+        },
+        "corners": {
+          "topLeft": {
+            "x": 0,
+            "y": 0
+          },
+          "topRight": {
+            "x": 1,
+            "y": 0
+          },
+          "bottomRight": {
+            "x": 1,
+            "y": 1
+          },
+          "bottomLeft": {
+            "x": 0,
+            "y": 1
+          }
+        },
+        "transformMode": "normal",
+        "type": "shape",
+        "name": "ぼく宝＿PC",
+        "role": "hit-area",
+        "shape": {
+          "type": "rect",
+          "fill": "rgba(48, 211, 106, 0.12)",
+          "fillEnabled": true,
+          "stroke": "#30d36a",
+          "strokeEnabled": true,
+          "strokeWidth": 3
+        },
+        "clickAction": {
+          "type": "external",
+          "target": "https://ratemaru88-blip.github.io/teamerry-forest/musical/boku-no-takaramono/pair-preview.html"
+        },
+        "desktop": {
+          "x": 96,
+          "y": 645,
+          "width": 247,
+          "height": 345,
+          "rotation": 0,
+          "visible": true,
+          "opacity": 0.45
+        },
+        "mobile": {
+          "x": 684,
+          "y": 980,
+          "width": 493,
+          "height": 250,
+          "rotation": 0,
+          "visible": true,
+          "opacity": 0.45
+        },
+        "visibilityMode": "desktop",
+        "appearance": {
+          "opacity": 0.45,
+          "brightness": 1,
+          "shadow": "none",
+          "shadowType": "soft",
+          "shadowSize": 16,
+          "shadowColor": "rgba(0, 0, 0, 0.38)",
+          "shadowOpacity": 38
+        },
+        "constraints": {
+          "keepAspect": false,
+          "keepSquare": false,
+          "keepCircle": false
+        },
+        "layerId": "lyr_ac0243446ab94353",
+        "displayName": "四角当たり判定",
+        "flipX": false,
+        "flipY": false,
+        "base": {
+          "x": 96,
+          "y": 645,
+          "width": 247,
+          "height": 345,
+          "rotation": 0,
+          "visible": true,
+          "opacity": 0.45
+        },
+        "viewportOverrides": {
+          "mobile": {
+            "x": 684,
+            "y": 980,
+            "width": 493,
+            "height": 250
+          }
+        },
+        "sceneOverrides": {},
+        "sceneViewportOverrides": {},
+        "animation": {
+          "enabled": false,
+          "type": "none",
+          "trigger": "load",
+          "duration": 1,
+          "delay": 0,
+          "repeat": "once",
+          "direction": "up",
+          "strength": 30
+        }
+      },
+      {
+        "id": "lyr_26455d3b6c994e68",
+        "visible": true,
+        "locked": false,
+        "link": "https://ratemaru88-blip.github.io/teamerry-forest/malt-cup-collection.html",
+        "hitArea": {
+          "enabled": true,
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "width": 235,
+          "height": 60
+        },
+        "corners": {
+          "topLeft": {
+            "x": 0,
+            "y": 0
+          },
+          "topRight": {
+            "x": 1,
+            "y": 0
+          },
+          "bottomRight": {
+            "x": 1,
+            "y": 1
+          },
+          "bottomLeft": {
+            "x": 0,
+            "y": 1
+          }
+        },
+        "transformMode": "normal",
+        "type": "shape",
+        "name": "器コレ＿PC",
+        "role": "hit-area",
+        "shape": {
+          "type": "rect",
+          "fill": "rgba(48, 211, 106, 0.12)",
+          "fillEnabled": true,
+          "stroke": "#30d36a",
+          "strokeEnabled": true,
+          "strokeWidth": 3
+        },
+        "clickAction": {
+          "type": "external",
+          "target": "https://ratemaru88-blip.github.io/teamerry-forest/malt-cup-collection.html"
+        },
+        "desktop": {
+          "x": 185,
+          "y": 396,
+          "width": 235,
+          "height": 60,
+          "rotation": 0,
+          "visible": true,
+          "opacity": 0.45
+        },
+        "mobile": {
+          "x": 930,
+          "y": 885,
+          "width": 235,
+          "height": 60,
+          "rotation": 0,
+          "visible": true,
+          "opacity": 0.45
+        },
+        "visibilityMode": "desktop",
+        "appearance": {
+          "opacity": 0.45,
+          "brightness": 1,
+          "shadow": "none",
+          "shadowType": "soft",
+          "shadowSize": 16,
+          "shadowColor": "rgba(0, 0, 0, 0.38)",
+          "shadowOpacity": 38
+        },
+        "constraints": {
+          "keepAspect": false,
+          "keepSquare": false,
+          "keepCircle": false
+        },
+        "layerId": "lyr_26455d3b6c994e68",
+        "displayName": "四角当たり判定",
+        "flipX": false,
+        "flipY": false,
+        "base": {
+          "x": 185,
+          "y": 396,
+          "width": 235,
+          "height": 60,
+          "rotation": 0,
+          "visible": true,
+          "opacity": 0.45
+        },
+        "viewportOverrides": {
+          "mobile": {
+            "x": 930,
+            "y": 885
+          }
+        },
+        "sceneOverrides": {},
+        "sceneViewportOverrides": {},
+        "animation": {
+          "enabled": false,
+          "type": "none",
+          "trigger": "load",
+          "duration": 1,
+          "delay": 0,
+          "repeat": "once",
+          "direction": "up",
+          "strength": 30
+        }
+      },
+      {
+        "id": "lyr_c99bf58be57e4ba2",
+        "visible": true,
+        "locked": false,
+        "link": "https://ratemaru88-blip.github.io/teamerry-forest/musical/boku-no-takaramono/pair-preview.html",
+        "hitArea": {
+          "enabled": true,
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "width": 455,
+          "height": 133
+        },
+        "corners": {
+          "topLeft": {
+            "x": 0,
+            "y": 0
+          },
+          "topRight": {
+            "x": 1,
+            "y": 0
+          },
+          "bottomRight": {
+            "x": 1,
+            "y": 1
+          },
+          "bottomLeft": {
+            "x": 0,
+            "y": 1
+          }
+        },
+        "transformMode": "normal",
+        "type": "shape",
+        "name": "ぼく宝＿モバ",
+        "role": "hit-area",
+        "shape": {
+          "type": "rect",
+          "fill": "rgba(48, 211, 106, 0.12)",
+          "fillEnabled": true,
+          "stroke": "#30d36a",
+          "strokeEnabled": true,
+          "strokeWidth": 3
+        },
+        "clickAction": {
+          "type": "external",
+          "target": "https://ratemaru88-blip.github.io/teamerry-forest/musical/boku-no-takaramono/pair-preview.html"
+        },
+        "desktop": {
+          "x": 810,
+          "y": 465,
+          "width": 300,
+          "height": 150,
+          "rotation": 0,
+          "visible": true,
+          "opacity": 0.45
+        },
+        "mobile": {
+          "x": 56,
+          "y": 544,
+          "width": 455,
+          "height": 133,
+          "rotation": 0,
+          "visible": true,
+          "opacity": 0.45
+        },
+        "visibilityMode": "mobile",
+        "appearance": {
+          "opacity": 0.45,
+          "brightness": 1,
+          "shadow": "none",
+          "shadowType": "soft",
+          "shadowSize": 16,
+          "shadowColor": "rgba(0, 0, 0, 0.38)",
+          "shadowOpacity": 38
+        },
+        "constraints": {
+          "keepAspect": false,
+          "keepSquare": false,
+          "keepCircle": false
+        },
+        "layerId": "lyr_c99bf58be57e4ba2",
+        "displayName": "四角当たり判定",
+        "flipX": false,
+        "flipY": false,
+        "base": {
+          "x": 810,
+          "y": 465,
+          "width": 300,
+          "height": 150,
+          "rotation": 0,
+          "visible": true,
+          "opacity": 0.45
+        },
+        "viewportOverrides": {
+          "mobile": {
+            "x": 56,
+            "y": 544,
+            "width": 455,
+            "height": 133
+          }
+        },
+        "sceneOverrides": {},
+        "sceneViewportOverrides": {},
+        "animation": {
+          "enabled": false,
+          "type": "none",
+          "trigger": "load",
+          "duration": 1,
+          "delay": 0,
+          "repeat": "once",
+          "direction": "up",
+          "strength": 30
+        }
+      },
+      {
+        "id": "lyr_2c2e6aa8b6834bf5",
+        "visible": true,
+        "locked": false,
+        "link": "https://ratemaru88-blip.github.io/teamerry-forest/malt-cup-collection.html",
+        "hitArea": {
+          "enabled": true,
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "width": 492,
+          "height": 106
+        },
+        "corners": {
+          "topLeft": {
+            "x": 0,
+            "y": 0
+          },
+          "topRight": {
+            "x": 1,
+            "y": 0
+          },
+          "bottomRight": {
+            "x": 1,
+            "y": 1
+          },
+          "bottomLeft": {
+            "x": 0,
+            "y": 1
+          }
+        },
+        "transformMode": "normal",
+        "type": "shape",
+        "name": "器コレ＿モバ",
+        "role": "hit-area",
+        "shape": {
+          "type": "rect",
+          "fill": "rgba(48, 211, 106, 0.12)",
+          "fillEnabled": true,
+          "stroke": "#30d36a",
+          "strokeEnabled": true,
+          "strokeWidth": 3
+        },
+        "clickAction": {
+          "type": "page",
+          "target": "https://ratemaru88-blip.github.io/teamerry-forest/malt-cup-collection.html"
+        },
+        "desktop": {
+          "x": 810,
+          "y": 465,
+          "width": 300,
+          "height": 150,
+          "rotation": 0,
+          "visible": true,
+          "opacity": 0.45
+        },
+        "mobile": {
+          "x": 32,
+          "y": 1091,
+          "width": 492,
+          "height": 106,
+          "rotation": 0,
+          "visible": true,
+          "opacity": 0.45
+        },
+        "visibilityMode": "mobile",
+        "appearance": {
+          "opacity": 0.45,
+          "brightness": 1,
+          "shadow": "none",
+          "shadowType": "soft",
+          "shadowSize": 16,
+          "shadowColor": "rgba(0, 0, 0, 0.38)",
+          "shadowOpacity": 38
+        },
+        "constraints": {
+          "keepAspect": false,
+          "keepSquare": false,
+          "keepCircle": false
+        },
+        "layerId": "lyr_2c2e6aa8b6834bf5",
+        "displayName": "四角当たり判定",
+        "flipX": false,
+        "flipY": false,
+        "base": {
+          "x": 810,
+          "y": 465,
+          "width": 300,
+          "height": 150,
+          "rotation": 0,
+          "visible": true,
+          "opacity": 0.45
+        },
+        "viewportOverrides": {
+          "mobile": {
+            "x": 32,
+            "y": 1091,
+            "width": 492,
+            "height": 106
+          }
+        },
+        "sceneOverrides": {},
+        "sceneViewportOverrides": {},
+        "animation": {
+          "enabled": false,
+          "type": "none",
+          "trigger": "load",
+          "duration": 1,
+          "delay": 0,
+          "repeat": "once",
+          "direction": "up",
+          "strength": 30
+        }
       }
     ],
     "metadata": {
       "createdAt": "2026-12-07T04:06:29.715Z",
-      "updatedAt": "2026-12-10T14:49:23.138Z"
+      "updatedAt": "2026-12-11T13:54:17.312Z"
     }
   },
   "trayId": "tray_A",
@@ -2431,445 +3307,9 @@
   },
   "manualPreviewOnly": true,
   "layoutImport": {
-    "sourceName": "まろうどティールーム (20).tbalance",
-    "sourceSHA256": "5a95682b369a8943c9ec123bb748edb7d9cb432041e76cca433e7005a7588ebb",
-    "changes": [
-      {
-        "id": "lyr_6ab92ea036f248f3",
-        "name": "maroudo_bg_pc",
-        "viewport": "base",
-        "key": "x",
-        "before": 135,
-        "after": -68
-      },
-      {
-        "id": "lyr_6ab92ea036f248f3",
-        "name": "maroudo_bg_pc",
-        "viewport": "base",
-        "key": "y",
-        "before": 8,
-        "after": -123
-      },
-      {
-        "id": "lyr_6ab92ea036f248f3",
-        "name": "maroudo_bg_pc",
-        "viewport": "base",
-        "key": "width",
-        "before": 1600,
-        "after": 1972
-      },
-      {
-        "id": "lyr_6ab92ea036f248f3",
-        "name": "maroudo_bg_pc",
-        "viewport": "base",
-        "key": "height",
-        "before": 892,
-        "after": 1354
-      },
-      {
-        "id": "lyr_6ab92ea036f248f3",
-        "name": "maroudo_bg_pc",
-        "viewport": "desktop",
-        "key": "x",
-        "before": 135,
-        "after": -68
-      },
-      {
-        "id": "lyr_6ab92ea036f248f3",
-        "name": "maroudo_bg_pc",
-        "viewport": "desktop",
-        "key": "y",
-        "before": 8,
-        "after": -123
-      },
-      {
-        "id": "lyr_6ab92ea036f248f3",
-        "name": "maroudo_bg_pc",
-        "viewport": "desktop",
-        "key": "width",
-        "before": 1600,
-        "after": 1972
-      },
-      {
-        "id": "lyr_6ab92ea036f248f3",
-        "name": "maroudo_bg_pc",
-        "viewport": "desktop",
-        "key": "height",
-        "before": 892,
-        "after": 1354
-      },
-      {
-        "id": "lyr_6ab92ea036f248f3",
-        "name": "maroudo_bg_pc",
-        "viewport": "mobile",
-        "key": "x",
-        "before": 135,
-        "after": -212
-      },
-      {
-        "id": "lyr_6ab92ea036f248f3",
-        "name": "maroudo_bg_pc",
-        "viewport": "mobile",
-        "key": "y",
-        "before": 8,
-        "after": -477
-      },
-      {
-        "id": "lyr_6ab92ea036f248f3",
-        "name": "maroudo_bg_pc",
-        "viewport": "mobile",
-        "key": "width",
-        "before": 2160,
-        "after": 2633
-      },
-      {
-        "id": "lyr_6ab92ea036f248f3",
-        "name": "maroudo_bg_pc",
-        "viewport": "mobile",
-        "key": "height",
-        "before": 1920,
-        "after": 2883
-      },
-      {
-        "id": "lyr_e32891f833b14ff8",
-        "name": "maroudo_kabe_pc",
-        "viewport": "base",
-        "key": "x",
-        "before": -45,
-        "after": -98
-      },
-      {
-        "id": "lyr_e32891f833b14ff8",
-        "name": "maroudo_kabe_pc",
-        "viewport": "base",
-        "key": "y",
-        "before": -182,
-        "after": -214
-      },
-      {
-        "id": "lyr_e32891f833b14ff8",
-        "name": "maroudo_kabe_pc",
-        "viewport": "base",
-        "key": "width",
-        "before": 2064,
-        "after": 2142
-      },
-      {
-        "id": "lyr_e32891f833b14ff8",
-        "name": "maroudo_kabe_pc",
-        "viewport": "base",
-        "key": "height",
-        "before": 1492,
-        "after": 1549
-      },
-      {
-        "id": "lyr_e32891f833b14ff8",
-        "name": "maroudo_kabe_pc",
-        "viewport": "desktop",
-        "key": "x",
-        "before": -45,
-        "after": -98
-      },
-      {
-        "id": "lyr_e32891f833b14ff8",
-        "name": "maroudo_kabe_pc",
-        "viewport": "desktop",
-        "key": "y",
-        "before": -182,
-        "after": -214
-      },
-      {
-        "id": "lyr_e32891f833b14ff8",
-        "name": "maroudo_kabe_pc",
-        "viewport": "desktop",
-        "key": "width",
-        "before": 2064,
-        "after": 2142
-      },
-      {
-        "id": "lyr_e32891f833b14ff8",
-        "name": "maroudo_kabe_pc",
-        "viewport": "desktop",
-        "key": "height",
-        "before": 1492,
-        "after": 1549
-      },
-      {
-        "id": "lyr_e32891f833b14ff8",
-        "name": "maroudo_kabe_pc",
-        "viewport": "mobile",
-        "key": "height",
-        "before": 1492,
-        "after": 1549
-      },
-      {
-        "id": "lyr_8caaa3db2dc44484",
-        "name": "maroudo_mobile_window_alpha2.webp",
-        "viewport": "base",
-        "key": "x",
-        "after": 900
-      },
-      {
-        "id": "lyr_8caaa3db2dc44484",
-        "name": "maroudo_mobile_window_alpha2.webp",
-        "viewport": "base",
-        "key": "y",
-        "after": 840
-      },
-      {
-        "id": "lyr_8caaa3db2dc44484",
-        "name": "maroudo_mobile_window_alpha2.webp",
-        "viewport": "base",
-        "key": "width",
-        "after": 360
-      },
-      {
-        "id": "lyr_8caaa3db2dc44484",
-        "name": "maroudo_mobile_window_alpha2.webp",
-        "viewport": "base",
-        "key": "height",
-        "after": 240
-      },
-      {
-        "id": "lyr_8caaa3db2dc44484",
-        "name": "maroudo_mobile_window_alpha2.webp",
-        "viewport": "base",
-        "key": "rotation",
-        "after": 0
-      },
-      {
-        "id": "lyr_8caaa3db2dc44484",
-        "name": "maroudo_mobile_window_alpha2.webp",
-        "viewport": "base",
-        "key": "visible",
-        "after": true
-      },
-      {
-        "id": "lyr_8caaa3db2dc44484",
-        "name": "maroudo_mobile_window_alpha2.webp",
-        "viewport": "base",
-        "key": "opacity",
-        "after": 1
-      },
-      {
-        "id": "lyr_8caaa3db2dc44484",
-        "name": "maroudo_mobile_window_alpha2.webp",
-        "viewport": "desktop",
-        "key": "x",
-        "after": 900
-      },
-      {
-        "id": "lyr_8caaa3db2dc44484",
-        "name": "maroudo_mobile_window_alpha2.webp",
-        "viewport": "desktop",
-        "key": "y",
-        "after": 840
-      },
-      {
-        "id": "lyr_8caaa3db2dc44484",
-        "name": "maroudo_mobile_window_alpha2.webp",
-        "viewport": "desktop",
-        "key": "width",
-        "after": 360
-      },
-      {
-        "id": "lyr_8caaa3db2dc44484",
-        "name": "maroudo_mobile_window_alpha2.webp",
-        "viewport": "desktop",
-        "key": "height",
-        "after": 240
-      },
-      {
-        "id": "lyr_8caaa3db2dc44484",
-        "name": "maroudo_mobile_window_alpha2.webp",
-        "viewport": "desktop",
-        "key": "rotation",
-        "after": 0
-      },
-      {
-        "id": "lyr_8caaa3db2dc44484",
-        "name": "maroudo_mobile_window_alpha2.webp",
-        "viewport": "desktop",
-        "key": "visible",
-        "after": true
-      },
-      {
-        "id": "lyr_8caaa3db2dc44484",
-        "name": "maroudo_mobile_window_alpha2.webp",
-        "viewport": "desktop",
-        "key": "opacity",
-        "after": 1
-      },
-      {
-        "id": "lyr_8caaa3db2dc44484",
-        "name": "maroudo_mobile_window_alpha2.webp",
-        "viewport": "mobile",
-        "key": "x",
-        "after": 366
-      },
-      {
-        "id": "lyr_8caaa3db2dc44484",
-        "name": "maroudo_mobile_window_alpha2.webp",
-        "viewport": "mobile",
-        "key": "y",
-        "after": 0
-      },
-      {
-        "id": "lyr_8caaa3db2dc44484",
-        "name": "maroudo_mobile_window_alpha2.webp",
-        "viewport": "mobile",
-        "key": "width",
-        "after": 1236
-      },
-      {
-        "id": "lyr_8caaa3db2dc44484",
-        "name": "maroudo_mobile_window_alpha2.webp",
-        "viewport": "mobile",
-        "key": "height",
-        "after": 1813
-      },
-      {
-        "id": "lyr_8caaa3db2dc44484",
-        "name": "maroudo_mobile_window_alpha2.webp",
-        "viewport": "mobile",
-        "key": "rotation",
-        "after": 0
-      },
-      {
-        "id": "lyr_8caaa3db2dc44484",
-        "name": "maroudo_mobile_window_alpha2.webp",
-        "viewport": "mobile",
-        "key": "visible",
-        "after": true
-      },
-      {
-        "id": "lyr_8caaa3db2dc44484",
-        "name": "maroudo_mobile_window_alpha2.webp",
-        "viewport": "mobile",
-        "key": "opacity",
-        "after": 1
-      },
-      {
-        "id": "lyr_9fa4f0505b164d8b",
-        "name": "maroudo_table_pc.webp",
-        "viewport": "base",
-        "key": "x",
-        "before": 313,
-        "after": 292
-      },
-      {
-        "id": "lyr_9fa4f0505b164d8b",
-        "name": "maroudo_table_pc.webp",
-        "viewport": "base",
-        "key": "y",
-        "before": 446,
-        "after": 450
-      },
-      {
-        "id": "lyr_9fa4f0505b164d8b",
-        "name": "maroudo_table_pc.webp",
-        "viewport": "base",
-        "key": "width",
-        "before": 1208,
-        "after": 1234
-      },
-      {
-        "id": "lyr_9fa4f0505b164d8b",
-        "name": "maroudo_table_pc.webp",
-        "viewport": "base",
-        "key": "height",
-        "before": 869,
-        "after": 888
-      },
-      {
-        "id": "lyr_9fa4f0505b164d8b",
-        "name": "maroudo_table_pc.webp",
-        "viewport": "desktop",
-        "key": "x",
-        "before": 313,
-        "after": 292
-      },
-      {
-        "id": "lyr_9fa4f0505b164d8b",
-        "name": "maroudo_table_pc.webp",
-        "viewport": "desktop",
-        "key": "y",
-        "before": 446,
-        "after": 450
-      },
-      {
-        "id": "lyr_9fa4f0505b164d8b",
-        "name": "maroudo_table_pc.webp",
-        "viewport": "desktop",
-        "key": "width",
-        "before": 1208,
-        "after": 1234
-      },
-      {
-        "id": "lyr_9fa4f0505b164d8b",
-        "name": "maroudo_table_pc.webp",
-        "viewport": "desktop",
-        "key": "height",
-        "before": 869,
-        "after": 888
-      },
-      {
-        "id": "lyr_530a306bd367436a",
-        "name": "stamp_notice_kakaotachi_board.webp",
-        "viewport": "base",
-        "key": "x",
-        "before": 80,
-        "after": 38
-      },
-      {
-        "id": "lyr_530a306bd367436a",
-        "name": "stamp_notice_kakaotachi_board.webp",
-        "viewport": "base",
-        "key": "y",
-        "before": 123,
-        "after": 110
-      },
-      {
-        "id": "lyr_530a306bd367436a",
-        "name": "stamp_notice_kakaotachi_board.webp",
-        "viewport": "desktop",
-        "key": "x",
-        "before": 80,
-        "after": 38
-      },
-      {
-        "id": "lyr_530a306bd367436a",
-        "name": "stamp_notice_kakaotachi_board.webp",
-        "viewport": "desktop",
-        "key": "y",
-        "before": 123,
-        "after": 110
-      },
-      {
-        "id": "lyr_530a306bd367436a",
-        "name": "stamp_notice_kakaotachi_board.webp",
-        "viewport": "mobile",
-        "key": "y",
-        "before": 55,
-        "after": 60
-      },
-      {
-        "id": "lyr_530a306bd367436a",
-        "name": "stamp_notice_kakaotachi_board.webp",
-        "viewport": "mobile",
-        "key": "width",
-        "before": 520,
-        "after": 518
-      },
-      {
-        "id": "lyr_530a306bd367436a",
-        "name": "stamp_notice_kakaotachi_board.webp",
-        "viewport": "mobile",
-        "key": "height",
-        "before": 520,
-        "after": 518
-      }
-    ],
+    "sourceName": "まろうどティールーム (23).tbalance",
+    "sourceSHA256": "c382afeb74a37053a7a3fda805b3f631ce43f9801ba488ba7940a8d432a58fe7",
+    "sourceUnchanged": true,
     "assets": [
       {
         "layerId": "lyr_fa95febeaea84013",
@@ -2929,13 +3369,7 @@
         "layerId": "lyr_42616dd351d54073",
         "name": "forest_go_buttan_1.png",
         "file": "tray-test-lyr_42616dd351d54073-lossless.webp",
-        "sha256": "bac29024487d71440ad59dc520894d9668d90a35360b4671eea32f3be52e1e9b"
-      },
-      {
-        "layerId": "lyr_530a306bd367436a",
-        "name": "stamp_notice_kakaotachi_board.webp",
-        "file": "tray-test-lyr_530a306bd367436a.webp",
-        "sha256": "4f7a043218c38fb1124eb2009c7e212b89f89b2328b7e40cab097ed862f15500"
+        "sha256": "02f43d549feb58faed29f81a51debe3785dc76d42c8f8bce92f8ae0c3607e901"
       },
       {
         "layerId": "lyr_01ff17fe158249c6",
@@ -2944,25 +3378,86 @@
         "sha256": "325f263a0673dffb49954a4b02f3e4bd11653dd83b6767432d646761a74b5e19"
       },
       {
+        "layerId": "lyr_5332fc742ec840b2",
+        "name": "LINE_barnar_jp.webp",
+        "file": "native23-lyr_5332fc742ec840b2.webp",
+        "sha256": "234541f8a441fba8e103ccd539af300301b8ec79564793f77211eeb569bdbc6a"
+      },
+      {
+        "layerId": "lyr_76551f1366b44f83",
+        "name": "oshirase_m_a05.webp",
+        "file": "native23-lyr_76551f1366b44f83.webp",
+        "sha256": "f7101b5db0b7cc43681033ec5c53f7b4c3dfabe99b196fc0ef331ab832f8f341"
+      },
+      {
+        "layerId": "lyr_31d461a5ca684e7b",
+        "name": "bokutakara.webp",
+        "file": "native23-lyr_31d461a5ca684e7b.webp",
+        "sha256": "bf2595cd6c5972baf2cda0307a509002e1640079ca488e631e55111957f4219f"
+      },
+      {
+        "layerId": "lyr_99b3654fe9314d5e",
+        "name": "utuwa.webp",
+        "file": "native23-lyr_99b3654fe9314d5e.webp",
+        "sha256": "15b38d3f4df41b7b7adbcadb9ab573c0a6b8930581349d1ef68105a2120d7ec9"
+      },
+      {
         "layerId": "lyr_9a2f95a6dacc416a",
         "name": "ball_B.webp",
         "file": "bell-phase2.webp",
         "sha256": "4b9cc6d769d8ee77092bb5a81fef147616730798f0ea5ab594a76abc5494175a"
-      }
-    ],
-    "removedLayers": [
+      },
       {
-        "id": "lyr_9f131cc68bda4548",
-        "name": "maroudo_mobile.bg"
+        "layerId": "lyr_80f7bacd27254443",
+        "name": "星風テラス_お知らせ.webp",
+        "file": "native23-lyr_80f7bacd27254443.webp",
+        "sha256": "f1a96c15c9d92ffe6171790f42f27014fc81a6f7810237a041fe49ca9306adfb"
       }
     ],
     "addedLayers": [
       {
-        "id": "lyr_8caaa3db2dc44484",
-        "name": "maroudo_mobile_window_alpha2.webp"
+        "id": "lyr_5332fc742ec840b2",
+        "name": "LINE_barnar_jp.webp"
+      },
+      {
+        "id": "lyr_76551f1366b44f83",
+        "name": "oshirase_m_a05.webp"
+      },
+      {
+        "id": "lyr_31d461a5ca684e7b",
+        "name": "bokutakara.webp"
+      },
+      {
+        "id": "lyr_99b3654fe9314d5e",
+        "name": "utuwa.webp"
+      },
+      {
+        "id": "lyr_80f7bacd27254443",
+        "name": "星風テラス_お知らせ.webp"
+      },
+      {
+        "id": "lyr_ac0243446ab94353",
+        "name": "ぼく宝＿PC"
+      },
+      {
+        "id": "lyr_26455d3b6c994e68",
+        "name": "器コレ＿PC"
+      },
+      {
+        "id": "lyr_c99bf58be57e4ba2",
+        "name": "ぼく宝＿モバ"
+      },
+      {
+        "id": "lyr_2c2e6aa8b6834bf5",
+        "name": "器コレ＿モバ"
       }
     ],
-    "sourceUnchanged": true
+    "removedLayers": [
+      {
+        "id": "lyr_530a306bd367436a",
+        "name": "stamp_notice_kakaotachi_board.webp"
+      }
+    ]
   },
   "testCounterOffset": {
     "desktop": 0,
