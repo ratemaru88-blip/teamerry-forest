@@ -90,7 +90,8 @@ document.addEventListener("DOMContentLoaded", () => {
   const driftBottleArrivalAudio = typeof Audio === "function" ? new Audio(driftBottleArrivalSePath) : null;
   const observatoryBgmAudio = document.getElementById("observatoryBgmAudio");
   const driftBottleModalCloseDuration = 520;
-  let observatoryVideoFallbackTimer = null;
+  let cancelObservatoryVideoFallback = null;
+  let observatoryBgmController = null;
   let observatoryVideoReturnFocus = null;
   let driftBottleModalCloseTimer = null;
   let wishHokkoriMessagesPromise = null;
@@ -167,7 +168,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   if (driftBottleArrivalAudio) {
     driftBottleArrivalAudio.volume = 0.45;
-    driftBottleArrivalAudio.preload = "auto";
+    driftBottleArrivalAudio.preload = "none";
   }
 
   updateWriterNames();
@@ -194,25 +195,165 @@ document.addEventListener("DOMContentLoaded", () => {
     if (!observatoryBgmAudio) {
       return;
     }
-    observatoryBgmAudio.src = isNight ? observatoryNightBgmPath : observatoryDayBgmPath;
+
+    const targetVolume = 0.16;
+    const introReadingMs = 5000;
+    const quietMs = 3000;
+    const fadeMs = 4000;
+    const bgmPath = isNight ? observatoryNightBgmPath : observatoryDayBgmPath;
+    let state = "waiting-intro";
+    let introTimer = null;
+    let quietTimer = null;
+    let fadeFrame = null;
+    let loadStarted = false;
+    let startDue = false;
+    let gestureRetryArmed = false;
+    let playPending = false;
+
     observatoryBgmAudio.loop = true;
-    observatoryBgmAudio.volume = 0.16;
-    observatoryBgmAudio.preload = "auto";
-    window.TeaMerryObservatoryBgm = {
-      audio: observatoryBgmAudio,
-      mode: isNight ? "night" : "day",
-      path: observatoryBgmAudio.src,
+    observatoryBgmAudio.volume = 0;
+    observatoryBgmAudio.preload = "none";
+
+    const publishState = () => {
+      window.TeaMerryObservatoryBgm = {
+        audio: observatoryBgmAudio,
+        mode: isNight ? "night" : "day",
+        path: bgmPath,
+        play: () => tryPlay(),
+        state,
+        targetVolume,
+        introReadingMs,
+        quietMs,
+        fadeMs,
+      };
     };
 
-    const play = () => {
-      observatoryBgmAudio.play().catch(() => {
-        document.addEventListener("pointerdown", play, { once: true });
-        document.addEventListener("click", play, { once: true });
-        document.addEventListener("keydown", play, { once: true });
-      });
+    const ensureLoaded = () => {
+      if (loadStarted) return;
+      loadStarted = true;
+      observatoryBgmAudio.src = bgmPath;
+      observatoryBgmAudio.preload = "auto";
+      observatoryBgmAudio.load();
     };
 
-    play();
+    const fadeIn = () => {
+      if (state === "fading" || state === "playing") return;
+      state = "fading";
+      publishState();
+      const startedAt = performance.now();
+      const step = (now) => {
+        const progress = Math.min(1, (now - startedAt) / fadeMs);
+        // ゆっくり立ち上がる ease-in-out。最終音量は既存の0.16を維持する。
+        const eased = progress < 0.5
+          ? 2 * progress * progress
+          : 1 - Math.pow(-2 * progress + 2, 2) / 2;
+        observatoryBgmAudio.volume = targetVolume * eased;
+        if (progress < 1) {
+          fadeFrame = window.requestAnimationFrame(step);
+        } else {
+          fadeFrame = null;
+          observatoryBgmAudio.volume = targetVolume;
+          state = "playing";
+          publishState();
+        }
+      };
+      fadeFrame = window.requestAnimationFrame(step);
+    };
+
+    const armGestureRetry = () => {
+      if (gestureRetryArmed) return;
+      gestureRetryArmed = true;
+      const retry = () => {
+        document.removeEventListener("pointerdown", retry, true);
+        document.removeEventListener("click", retry, true);
+        document.removeEventListener("keydown", retry, true);
+        gestureRetryArmed = false;
+        if (startDue) void tryPlay();
+      };
+      document.addEventListener("pointerdown", retry, { once: true, capture: true });
+      document.addEventListener("click", retry, { once: true, capture: true });
+      document.addEventListener("keydown", retry, { once: true, capture: true });
+    };
+
+    const tryPlay = async () => {
+      if (!startDue || playPending || state === "fading" || state === "playing") return;
+      playPending = true;
+      ensureLoaded();
+      observatoryBgmAudio.volume = 0;
+      try {
+        await observatoryBgmAudio.play();
+        fadeIn();
+      } catch (error) {
+        // 自動再生が許可されていない場合は、静寂条件を満たした後の
+        // 次のユーザー操作でフェードインする。導入前に鳴らすことはしない。
+        state = "waiting-gesture";
+        publishState();
+        armGestureRetry();
+      } finally {
+        playPending = false;
+      }
+    };
+
+    const beginQuietPeriod = (reason) => {
+      if (state !== "waiting-intro" && state !== "intro-reading") return;
+      window.clearTimeout(introTimer);
+      introTimer = null;
+      state = "quiet";
+      publishState();
+      // 静かな時間の間に読み込みだけ進め、音はまだ出さない。
+      ensureLoaded();
+      quietTimer = window.setTimeout(() => {
+        quietTimer = null;
+        startDue = true;
+        state = "starting";
+        publishState();
+        void tryPlay();
+      }, quietMs);
+      if (reason) {
+        window.TeaMerryObservatoryBgm.introEndReason = reason;
+      }
+    };
+
+    observatoryBgmController = {
+      introShown() {
+        if (state !== "waiting-intro") return;
+        state = "intro-reading";
+        publishState();
+        // 現行の導入は1行表示で明示的な終了イベントがないため、
+        // 表示後の読了時間を会話終了として扱う。
+        introTimer = window.setTimeout(() => beginQuietPeriod("reading-time"), introReadingMs);
+      },
+      introFinished(reason = "skipped") {
+        beginQuietPeriod(reason);
+      },
+      get state() {
+        return state;
+      },
+    };
+
+    window.addEventListener("message", (event) => {
+      if (event.origin === window.location.origin && event.data?.type === "tbalance-native-unlock-audio") {
+        void tryPlay();
+      }
+    });
+    publishState();
+
+    // 導入会話を表示しない入口（感想フォーム等）では、表示を優先した後、
+    // 静かな時間を置いてから開始する。再訪時も導入が再表示される現行仕様では
+    // introShown() 側が先に働き、このフォールバックは二重開始しない。
+    if (musicalFeedback) {
+      const schedule = () => beginQuietPeriod("no-intro");
+      if (document.readyState === "complete") window.setTimeout(schedule, 1500);
+      else window.addEventListener("load", () => window.setTimeout(schedule, 1500), { once: true });
+    }
+  }
+
+  function notifyObservatoryIntroShown() {
+    observatoryBgmController?.introShown();
+  }
+
+  function notifyObservatoryIntroFinished(reason) {
+    observatoryBgmController?.introFinished(reason);
   }
 
   const fairies = [
@@ -280,17 +421,23 @@ document.addEventListener("DOMContentLoaded", () => {
   fairyImage.alt = selectedFairy.alt;
 
   async function setInitialFairyMessage() {
-    if (feedbackFinished) return;
+    if (feedbackFinished) {
+      notifyObservatoryIntroFinished("feedback-finished");
+      return;
+    }
     if (!fairyBalloon) {
+      notifyObservatoryIntroFinished("no-balloon");
       return;
     }
 
     if (lillReactionState) {
+      notifyObservatoryIntroFinished("reaction-active");
       return;
     }
 
     if (typeof window.pickCharacterDialogue !== "function") {
       showLillSpeech(selectedMessage, `code:selectedMessage:${isNight ? "night" : "day"}`);
+      notifyObservatoryIntroShown();
       return;
     }
 
@@ -305,11 +452,13 @@ document.addEventListener("DOMContentLoaded", () => {
       });
       if (!lillReactionState && !feedbackFinished) {
         showLillSpeech(dialogue?.text || selectedMessage, dialogue?.id || `code:selectedMessage:${isNight ? "night" : "day"}`);
+        notifyObservatoryIntroShown();
       }
     } catch (error) {
       console.warn("[TeaMerry Observatory] Dialogue Engine character dialogue failed:", error);
       if (!lillReactionState && !feedbackFinished) {
         showLillSpeech(selectedMessage, `code:selectedMessage:${isNight ? "night" : "day"}`);
+        notifyObservatoryIntroShown();
       }
     }
   }
@@ -1102,6 +1251,7 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   function openHokkoriBottleMessage(message, triggerElement) {
+    window.StarwindLite?.ensurePaper();
     if (!message || !driftBottleModal) {
       console.error("[TeaMerry Observatory] Drift bottle letter UI is not available for hokkori.");
       return;
@@ -1149,7 +1299,6 @@ document.addEventListener("DOMContentLoaded", () => {
     playDriftBottleReceiveAnimation.isPlaying = true;
 
     let isFinished = false;
-    let fallbackTimer = null;
 
     const finish = () => {
       if (isFinished) {
@@ -1157,9 +1306,6 @@ document.addEventListener("DOMContentLoaded", () => {
       }
 
       isFinished = true;
-      window.clearTimeout(fallbackTimer);
-      driftBottleReceiveVideo.removeEventListener("ended", finish);
-      driftBottleReceiveVideo.removeEventListener("error", finish);
       playDriftBottleReceiveAnimation.isPlaying = false;
       driftBottleReceive.classList.add("is-ending");
       window.setTimeout(() => {
@@ -1173,25 +1319,16 @@ document.addEventListener("DOMContentLoaded", () => {
     driftBottleReceive.classList.add("is-active");
     driftBottleReceive.setAttribute("aria-hidden", "false");
 
-    driftBottleReceiveVideo.removeEventListener("ended", finish);
-    driftBottleReceiveVideo.removeEventListener("error", finish);
-    driftBottleReceiveVideo.addEventListener("ended", finish, { once: true });
-    driftBottleReceiveVideo.addEventListener("error", finish, { once: true });
-
-    try {
-      driftBottleReceiveVideo.currentTime = 0;
-      const playPromise = driftBottleReceiveVideo.play();
-      if (playPromise && typeof playPromise.catch === "function") {
-        playPromise.catch(finish);
-      }
-    } catch (error) {
-      finish();
-    }
-
-    fallbackTimer = window.setTimeout(finish, 12000);
+    window.StarwindLite?.ensurePaper();
+    playVideoWithFallback(driftBottleReceiveVideo, {
+      fallbackDuration: 12000,
+      onFinish: finish,
+      registerGlobal: false,
+    });
   }
 
   function openDriftBottleMessage() {
+    window.StarwindLite?.ensurePaper();
     if (!openDriftBottleMessage.current || !driftBottleModal) {
       return;
     }
@@ -1504,12 +1641,140 @@ document.addEventListener("DOMContentLoaded", () => {
     observatoryVideoReturnFocus = null;
   }
 
-  function scheduleVideoFallback(duration = 16000) {
-    window.clearTimeout(observatoryVideoFallbackTimer);
-    observatoryVideoFallbackTimer = window.setTimeout(() => {
-      closeViews();
-      consumePendingLillActionReaction();
-    }, duration);
+  function clearObservatoryVideoFallback() {
+    if (!cancelObservatoryVideoFallback) return;
+    const cancel = cancelObservatoryVideoFallback;
+    cancelObservatoryVideoFallback = null;
+    cancel();
+  }
+
+  /*
+   * 動画演出の共通再生処理。
+   * - フォールバックは操作時ではなく、実際の playing イベントから開始する。
+   * - 再生途中の waiting / stalled では残り時間を止め、読み込み待ちで
+   *   演出が途中終了しないようにする。
+   * - ended / error / 再生開始できない場合のウォッチドッグでは、
+   *   既存の終了処理（onFinish）へ必ず戻す。
+   */
+  function playVideoWithFallback(video, {
+    fallbackDuration = 16000,
+    loadTimeout = 45000,
+    onFinish,
+    registerGlobal = true,
+  } = {}) {
+    if (registerGlobal) clearObservatoryVideoFallback();
+    if (!video) {
+      onFinish?.();
+      return () => {};
+    }
+
+    let finished = false;
+    let started = false;
+    let fallbackTimer = null;
+    let loadTimer = null;
+    let remainingMs = fallbackDuration;
+    let segmentStartedAt = null;
+
+    const cleanup = () => {
+      window.clearTimeout(fallbackTimer);
+      window.clearTimeout(loadTimer);
+      fallbackTimer = null;
+      loadTimer = null;
+      video.removeEventListener("playing", onPlaying);
+      video.removeEventListener("waiting", onWaiting);
+      video.removeEventListener("stalled", onWaiting);
+      video.removeEventListener("ended", finish);
+      video.removeEventListener("error", finish);
+      if (cancelObservatoryVideoFallback === cancel) {
+        cancelObservatoryVideoFallback = null;
+      }
+    };
+
+    const cancel = () => {
+      if (finished) return;
+      finished = true;
+      cleanup();
+    };
+
+    const finish = () => {
+      if (finished) return;
+      finished = true;
+      cleanup();
+      onFinish?.();
+    };
+
+    const scheduleFallback = () => {
+      window.clearTimeout(fallbackTimer);
+      segmentStartedAt = performance.now();
+      fallbackTimer = window.setTimeout(finish, Math.max(0, remainingMs));
+    };
+
+    const pauseFallback = () => {
+      if (!started || fallbackTimer === null) return;
+      remainingMs = Math.max(0, remainingMs - (performance.now() - segmentStartedAt));
+      window.clearTimeout(fallbackTimer);
+      fallbackTimer = null;
+      segmentStartedAt = null;
+    };
+
+    const onPlaying = () => {
+      if (finished) return;
+      window.clearTimeout(loadTimer);
+      loadTimer = null;
+      if (!started) {
+        started = true;
+        const remainingVideoMs = Number.isFinite(video.duration)
+          ? Math.max(0, (video.duration - video.currentTime) * 1000 + 2000)
+          : 0;
+        // 受信動画のように既存フォールバックが尺より短い場合も、
+        // 実際の再生が終わる前に強制終了しない。
+        remainingMs = Math.max(fallbackDuration, remainingVideoMs);
+      }
+      if (fallbackTimer === null) scheduleFallback();
+    };
+
+    const onWaiting = () => {
+      pauseFallback();
+      // A stalled connection must eventually return to the existing completion flow.
+      window.clearTimeout(loadTimer);
+      loadTimer = window.setTimeout(finish, loadTimeout);
+    };
+
+    video.addEventListener("playing", onPlaying);
+    video.addEventListener("waiting", onWaiting);
+    video.addEventListener("stalled", onWaiting);
+    video.addEventListener("ended", finish);
+    video.addEventListener("error", finish);
+
+    if (registerGlobal) cancelObservatoryVideoFallback = cancel;
+    loadTimer = window.setTimeout(finish, loadTimeout);
+
+    window.StarwindLite?.ensureVideo(video);
+    try {
+      video.currentTime = 0;
+    } catch (error) {
+      // メタデータ取得前でも play() 側で先頭から再生される。
+    }
+    playObservatoryVideo(video, finish, () => finished);
+    return cancel;
+  }
+
+  function playObservatoryVideo(video, onFailure, isFinished = () => false) {
+    const attempt = () => {
+      try { return Promise.resolve(video.play()); }
+      catch (error) { return Promise.reject(error); }
+    };
+    void attempt().catch((error) => {
+      if (isFinished() || (error?.name === "AbortError" && !video.error)) return;
+      if (error?.name !== "NotAllowedError" || video.muted) {
+        onFailure?.();
+        return;
+      }
+      video.muted = true;
+      void attempt().catch((retryError) => {
+        if (!isFinished() && !(retryError?.name === "AbortError" && !video.error)) onFailure?.();
+      });
+    });
   }
 
   function getJstDateKey() {
@@ -1667,7 +1932,7 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   function closeViews() {
-    window.clearTimeout(observatoryVideoFallbackTimer);
+    clearObservatoryVideoFallback();
     closeBottlePrivacyModal();
     closeWishPrivacyModal();
     closeDriftBottleMessage();
@@ -1885,15 +2150,13 @@ document.addEventListener("DOMContentLoaded", () => {
       return;
     }
 
-    bottleFlushVideo.currentTime = 0;
-    const playPromise = bottleFlushVideo.play();
-    if (playPromise) {
-      playPromise.catch(() => {
+    playVideoWithFallback(bottleFlushVideo, {
+      fallbackDuration: 16000,
+      onFinish: () => {
         closeViews();
         consumePendingLillActionReaction();
-      });
-    }
-    scheduleVideoFallback();
+      },
+    });
   }
 
   function stopWishLanternSequence() {
@@ -1983,19 +2246,13 @@ document.addEventListener("DOMContentLoaded", () => {
           scene.classList.add("is-playing");
         }
 
-        if (!wishLanternVideo) {
-          return;
-        }
-
-        wishLanternVideo.currentTime = 0;
-        const playPromise = wishLanternVideo.play();
-        if (playPromise) {
-          playPromise.catch(() => {
+        playVideoWithFallback(wishLanternVideo, {
+          fallbackDuration: 16000,
+          onFinish: () => {
             closeViews();
             consumePendingLillActionReaction();
-          });
-        }
-        scheduleVideoFallback();
+          },
+        });
       }, wishLanternPauseDuration);
     }, wishLanternTalkDuration);
   }
@@ -2066,6 +2323,24 @@ document.addEventListener("DOMContentLoaded", () => {
     if (element) {
       element.addEventListener("click", advanceLillActionReaction);
     }
+  });
+
+  // 導入会話を読まずに次の行動へ進んだ場合は、その時点を導入終了として扱う。
+  // BGMはすぐには鳴らさず、静かな時間を置いてからフェードインする。
+  [
+    fairyImage,
+    fairyBalloon,
+    bottleMailButton,
+    bottleMailSignButton,
+    bottleMailDeskButton,
+    wishStarButton,
+    bottleHokkoriButton,
+    wishHokkoriButton,
+    hokkoriButton,
+    hokkoriNightButton,
+    driftBottleButton,
+  ].forEach((element) => {
+    element?.addEventListener("click", () => notifyObservatoryIntroFinished("skipped"), { once: true });
   });
 
   if (driftBottleClose) {
@@ -2174,28 +2449,6 @@ document.addEventListener("DOMContentLoaded", () => {
     button.addEventListener("click", closeWishPrivacyModal);
   });
 
-  if (bottleFlushVideo) {
-    bottleFlushVideo.addEventListener("ended", () => {
-      closeViews();
-      consumePendingLillActionReaction();
-    });
-    bottleFlushVideo.addEventListener("error", () => {
-      closeViews();
-      consumePendingLillActionReaction();
-    });
-  }
-
-  if (wishLanternVideo) {
-    wishLanternVideo.addEventListener("ended", () => {
-      closeViews();
-      consumePendingLillActionReaction();
-    });
-    wishLanternVideo.addEventListener("error", () => {
-      closeViews();
-      consumePendingLillActionReaction();
-    });
-  }
-
   window.TeaMerryWishEnglish.connect({pickDaily: pickDailyWishHokkoriMessages, loadJapanese: () => loadWishHokkoriMessages(true), renderStars: renderWishHokkoriStars, open: openHokkoriBottleMessage, showWish: () => showView(wishHokkoriView)});
   window.TeaMerryBottleEnglish.connect({render: renderTodayHokkoriBoard, loadJapanese: loadDriftBottleRawMessages, open: openHokkoriBottleMessage});
   renderRandomHokkoriFairies(wishHokkoriCharacters, "wish");
@@ -2212,10 +2465,13 @@ document.addEventListener("DOMContentLoaded", () => {
     bottleMessageInput.setAttribute("aria-label", "感想を書く");
     showView(bottleWriteView);
   } else if (initialViewParams.get("wish") === "1") {
+    notifyObservatoryIntroFinished("initial-view");
     showView(wishWriteView);
   } else if (initialViewParams.get("bottle") === "1") {
+    notifyObservatoryIntroFinished("initial-view");
     showView(bottleWriteView);
   } else if (initialViewParams.get("hokkori") === "1") {
+    notifyObservatoryIntroFinished("initial-view");
     showView(isNight ? wishHokkoriView : bottleHokkoriView);
   }
 

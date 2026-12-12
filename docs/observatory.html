@@ -11,7 +11,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Kiwi+Maru:wght@400;500&family=Yomogi&family=Zen+Kurenaido&display=swap" rel="stylesheet">
     <link rel="icon" href="./assets/icons/favicon.ico">
-    <link rel="stylesheet" href="./css/observatory.css?v=2026.10.07-day-actions">
+    <link rel="stylesheet" href="./css/observatory.css?v=20261212-lite">
     <link rel="stylesheet" href="./css/observatory-localization.css?v=20261129">
     <link rel="stylesheet" href="./css/hokkori-english.css?v=20261130">
     <link rel="stylesheet" href="./css/integration-artwork.css?v=20261203-portrait-board">
@@ -26,27 +26,57 @@
 
             <img
                 class="observatory-scene__image observatory-scene__image--day-pc"
-                src="./assets/images/observatory/backgrounds/observatory_day_pc_v02.webp"
+                data-src="./assets/images/observatory/backgrounds/observatory_day_pc_v02.webp"
                 alt=""
                 aria-hidden="true">
 
             <img
                 class="observatory-scene__image observatory-scene__image--night-pc"
-                src="./assets/images/observatory/backgrounds/observatory_night_pc_v02.webp"
+                data-src="./assets/images/observatory/backgrounds/observatory_night_pc_v02.webp"
                 alt=""
                 aria-hidden="true">
 
             <img
                 class="observatory-scene__image observatory-scene__image--day-mobile"
-                src="./assets/images/observatory/backgrounds/observatory_day_mobile_v03.webp"
+                data-src="./assets/images/observatory/backgrounds/observatory_day_mobile_v03.webp"
                 alt=""
                 aria-hidden="true">
 
             <img
                 class="observatory-scene__image observatory-scene__image--night-mobile"
-                src="./assets/images/observatory/backgrounds/observatory_night_mobile_v02.webp"
+                data-src="./assets/images/observatory/backgrounds/observatory_night_mobile_v02.webp"
                 alt=""
                 aria-hidden="true">
+        <script>
+        /* 軽量化: 昼夜・PC/Mobileで現在必要な背景1枚だけを即時読み込む */
+        (function () {
+          var params = new URLSearchParams(location.search);
+          var t = params.get("time");
+          var hour = new Date().getHours();
+          var night = t === "night" || (t !== "day" && (hour < 6 || hour >= 18));
+          var mobile = window.matchMedia("(max-width: 768px), (hover: none) and (pointer: coarse)").matches;
+          var lang = params.get("lang");
+          if (lang !== "en" && lang !== "ja") {
+            try { lang = localStorage.getItem("teaMerryOmikujiLocale") === "en" ? "en" : "ja"; } catch (e) { lang = "ja"; }
+          }
+          var enBase = "./assets/images/observatory/backgrounds/英語バージョンDATA/";
+          var enFiles = {
+            "day-pc": enBase + "星風英語バージョンWebp/observatory_day_pc_eng.webp",
+            "night-pc": enBase + "星風英語バージョン＿PNG画像/observatory_night_pc_eng_v01.webp",
+            "day-mobile": enBase + "星風英語バージョンWebp/observatory_day_mobile_eng.webp",
+            "night-mobile": enBase + "星風英語バージョンWebp/observatory_night_mobile_eng.webp"
+          };
+          var key = (night ? "night" : "day") + "-" + (mobile ? "mobile" : "pc");
+          document.querySelectorAll(".observatory-scene__image").forEach(function (img) {
+            var k = img.className.match(/--(day|night)-(pc|mobile)/);
+            if (!k) return;
+            var kk = k[1] + "-" + k[2];
+            img.dataset.originalSrc = img.dataset.src;
+            if (lang === "en") img.dataset.src = enFiles[kk];
+            if (kk === key) img.src = img.dataset.src;
+          });
+        })();
+        </script>
         <!-- 妖精エリア -->
         <div class="fairy-area">
 
@@ -161,9 +191,10 @@
                 <video
                     id="driftBottleReceiveVideo"
                     class="observatory-video-player drift-bottle-receive-video"
-                    src="./assets/images/observatory/animations/bottle_receive_v02.webm"
+                    data-src="./assets/images/observatory/animations/bottle_receive_v02.webm"
+                    poster="./assets/images/observatory/animations/posters/bottle_receive_poster.webp"
                     playsinline
-                    preload="auto"></video>
+                    preload="none"></video>
 
             </div>
 
@@ -193,7 +224,7 @@
                 <div class="drift-bottle-letter-paper">
 
                     <img
-                        src="./assets/images/observatory/bottle_mail/paper_letter_v01.png"
+                        data-src="./assets/images/observatory/bottle_mail/paper_letter_v01.webp"
                         alt=""
                         class="drift-bottle-letter-paper-image">
 
@@ -471,9 +502,10 @@
                     <video
                         id="wishLanternVideo"
                         class="observatory-video-player wish-lantern-video"
-                        src="./assets/images/observatory/animations/wishing_Star_v01.webm"
+                        data-src="./assets/images/observatory/animations/wishing_Star_v01.webm"
+                        poster="./assets/images/observatory/animations/posters/wishing_star_poster.webp"
                         playsinline
-                        preload="auto"></video>
+                        preload="none"></video>
 
                 </div>
 
@@ -551,9 +583,10 @@
                 <video
                     id="bottleFlushVideo"
                     class="observatory-video-player bottle-flush-video"
-                    src="./assets/images/observatory/animations/bottle_flush_v02.mp4"
+                    data-src="./assets/images/observatory/animations/bottle_flush_v02.mp4?v=20261212-lite"
+                    poster="./assets/images/observatory/animations/posters/bottle_flush_poster.webp"
                     playsinline
-                    preload="auto"></video>
+                    preload="none"></video>
 
             </div>
 
@@ -563,7 +596,7 @@
 
     </main>
 
-    <audio id="observatoryBgmAudio" preload="auto" loop aria-hidden="true"></audio>
+    <audio id="observatoryBgmAudio" preload="none" loop aria-hidden="true"></audio>
 
     <script src="./js/forest-ui-images.js?v=20261129"></script>
     <script src="./js/lill-localization-data.js?v=20261129"></script>
@@ -575,8 +608,9 @@
     <script src="./js/submissions.js?v=20261129-lill-locale"></script>
     <script src="./js/wish-english.js?v=20261130"></script>
     <script src="./js/bottle-english.js?v=20261130"></script>
-    <script src="./js/integration-artwork.js?v=20261130"></script>
-    <script src="./observatory.js?v=20261129-lill-locale"></script>
+    <script src="./js/starwind-lite.js?v=20261212-lite"></script>
+    <script src="./js/integration-artwork.js?v=20261212-lite"></script>
+    <script src="./observatory.js?v=20261212-lite"></script>
     <script src="./js/build-info-badge.js?v=2026.07.18-hotspot-map"></script>
 
     <script src="./js/forest-language.js?v=20261130"></script>

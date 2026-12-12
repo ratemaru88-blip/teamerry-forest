@@ -836,7 +836,7 @@ body {
   color: #4d3b2f;
   background:
     linear-gradient(180deg, rgba(255, 252, 238, 0.9), rgba(244, 225, 187, 0.88)),
-    url("../assets/images/observatory/bottle_mail/paper_letter_v01.png");
+    url("../assets/images/observatory/bottle_mail/paper_letter_v01.webp");
   background-position: center;
   background-size: 100% 100%;
   background-repeat: no-repeat;
