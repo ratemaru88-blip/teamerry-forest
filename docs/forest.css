@@ -1071,59 +1071,6 @@ body.is-yunokaori-opening #fixedObservatoryPortal {
   display: none;
 }
 
-.hidden-drop {
-  position: absolute;
-  z-index: 3;
-  width: 20px;
-  height: 20px;
-  margin-left: -10px;
-  margin-top: -10px;
-  border: 0;
-  border-radius: 50%;
-  background: url("./assets/images/effects　/events/hidden-drop.webp") center / contain no-repeat;
-  box-shadow: 0 0 13px rgba(178, 248, 255, 0.58), 0 0 24px rgba(223, 255, 214, 0.32);
-  cursor: pointer;
-  opacity: 0;
-  animation: none;
-  pointer-events: none;
-}
-
-body.intro-finished .hidden-drop {
-  opacity: 0.46;
-  animation: memoryGlow 2.8s ease-in-out infinite;
-  pointer-events: auto;
-}
-
-.hidden-drop::after {
-  content: "";
-  position: absolute;
-  left: 50%;
-  top: 50%;
-  width: 34px;
-  height: 34px;
-  border-radius: 50%;
-  background: radial-gradient(circle, rgba(207, 255, 245, 0.3), transparent 66%);
-  margin-left: -17px;
-  margin-top: -17px;
-}
-
-.hidden-drop--one {
-  left: 1052px;
-  top: 676px;
-}
-
-.hidden-drop--two {
-  left: 369px;
-  top: 625px;
-  animation-delay: 1.4s;
-}
-
-.hidden-drop--three {
-  left: 1275px;
-  top: 389px;
-  animation-delay: 2.7s;
-}
-
 .tap-effects {
   position: absolute;
   inset: 0;
@@ -1132,8 +1079,7 @@ body.intro-finished .hidden-drop {
   pointer-events: none;
 }
 
-.tap-ripple,
-.memory-event-effect {
+.tap-ripple {
   position: absolute;
   left: var(--effect-x);
   top: var(--effect-y);
@@ -1142,9 +1088,6 @@ body.intro-finished .hidden-drop {
   background-repeat: no-repeat;
   background-size: contain;
   mix-blend-mode: screen;
-}
-
-.tap-ripple {
   width: 58px;
   height: 58px;
   margin-left: -29px;
@@ -1152,49 +1095,6 @@ body.intro-finished .hidden-drop {
   background-image: url("./assets/images/effects　/events/ripple-expand.webp");
   opacity: 0;
   animation: tapRipple 820ms ease-out forwards;
-}
-
-.memory-event-effect {
-  opacity: 0;
-  mix-blend-mode: screen;
-  animation-fill-mode: forwards;
-}
-
-.memory-event-effect--glow {
-  width: 86px;
-  height: 86px;
-  margin-left: -43px;
-  margin-top: -43px;
-  background-image: url("./assets/images/effects　/events/glow-expand.webp");
-  animation: memoryGlowExpand 980ms ease-out forwards;
-}
-
-.memory-event-effect--sparkle {
-  width: 82px;
-  height: 82px;
-  margin-left: -41px;
-  margin-top: -41px;
-  background-image: url("./assets/images/effects　/events/sparkle-burst.webp");
-  animation: memorySparkleBurst 980ms ease-out forwards;
-}
-
-.memory-event-effect--ripple {
-  width: 102px;
-  height: 102px;
-  margin-left: -51px;
-  margin-top: -51px;
-  background-image: url("./assets/images/effects　/events/ripple-expand.webp");
-  animation: memoryRippleExpand 1200ms ease-out forwards;
-}
-
-.memory-event-effect--fog {
-  width: 128px;
-  height: 90px;
-  margin-left: -64px;
-  margin-top: -45px;
-  background-image: url("./assets/images/effects　/events/memory-fog.webp");
-  animation: memoryFog 1500ms ease-out forwards;
-  mix-blend-mode: normal;
 }
 
 .mint-guide {
@@ -1625,19 +1525,6 @@ body.debug-panel-hidden .debug-panel {
   accent-color: #f0d36f;
 }
 
-@keyframes memoryGlow {
-  0%,
-  100% {
-    opacity: 0.46;
-    filter: brightness(0.92);
-  }
-
-  50% {
-    opacity: 1;
-    filter: brightness(1.2);
-  }
-}
-
 @keyframes mintFloat {
   0%,
   100% {
@@ -1830,62 +1717,6 @@ body.debug-panel-hidden .debug-panel {
   100% {
     opacity: 0;
     scale: 1.4;
-  }
-}
-
-@keyframes memoryGlowExpand {
-  0% {
-    opacity: 0.68;
-    scale: 0.28;
-  }
-
-  100% {
-    opacity: 0;
-    scale: 1.35;
-  }
-}
-
-@keyframes memorySparkleBurst {
-  0% {
-    opacity: 0;
-    scale: 0.6;
-  }
-
-  20% {
-    opacity: 0.58;
-  }
-
-  100% {
-    opacity: 0;
-    scale: 1.16;
-  }
-}
-
-@keyframes memoryRippleExpand {
-  0% {
-    opacity: 0.34;
-    scale: 0.42;
-  }
-
-  100% {
-    opacity: 0;
-    scale: 1.55;
-  }
-}
-
-@keyframes memoryFog {
-  0% {
-    opacity: 0;
-    translate: 0 6px;
-  }
-
-  18% {
-    opacity: 0.42;
-  }
-
-  100% {
-    opacity: 0;
-    translate: 0 -10px;
   }
 }
 
@@ -2376,7 +2207,6 @@ body.debug-panel-hidden .debug-panel {
     animation-duration: 1ms;
   }
 
-  .hidden-drop,
   .mint-guide__image,
   .mobile-walker,
   .mobile-walker__image,

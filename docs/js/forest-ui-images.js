@@ -3,10 +3,10 @@
   const entries = {
     game: [null, "Forest Dew Game", "620 / 600"],
     fortune: ["fortune-cookie", "Kids’ Fortune Cookie", "300 / 371"],
-    shrine: ["forest-fortune", "Forest Fortune", "600 / 599"],
-    onsen: ["yukemuri-onsen", "Yukemuri Onsen", "150 / 500"],
-    blog: ["unforgotten-cave", "The Unforgotten Cave", "500 / 227"],
-    contact: ["marrows-tea-room", "Marrow’s Tea Room", "700 / 568"],
+    shrine: ["forest-fortune", "Forest Omikuji", "600 / 599"],
+    onsen: ["yukemuri-onsen", "Yunokaori Onsen", "150 / 500"],
+    blog: ["unforgotten-cave", "The Memory Grotto", "500 / 227"],
+    contact: ["marrows-tea-room", "Maroudo Tea Room", "700 / 568"],
     observatory: [null, "Starwind Terrace", "638 / 1318"]
   };
   const key = portal => [...portal.classList].find(name => name.startsWith("forest-portal--"))?.replace("forest-portal--", "");

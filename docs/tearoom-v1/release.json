@@ -1,8 +1,8 @@
 {
   "id": "tearoom-phase1-20261211",
   "authority": "Native .tbalance",
-  "nativeName": "まろうどティールーム (23).tbalance",
-  "nativeSHA256": "c382afeb74a37053a7a3fda805b3f631ce43f9801ba488ba7940a8d432a58fe7",
+  "nativeName": "TeaRoom_LINE_Link_20261213.tbalance",
+  "nativeSHA256": "3e7863d151a7c0ea546ed240a1f51d88a14b952aba34df59294e8dceb52cd8af",
   "basedOnTEST": "TEST_20261210",
   "preserved": "accepted motion, timing, serving, audio volumes and placement; TEST controls hidden",
   "audio": {
@@ -145,5 +145,8 @@
     ],
     "englishArtwork": 9,
     "layoutAuthority": "Native23 unchanged; supplied English artwork overlay"
-  }
+  },
+  "previousNativeName": "まろうどティールーム (23).tbalance",
+  "previousNativeSHA256": "c382afeb74a37053a7a3fda805b3f631ce43f9801ba488ba7940a8d432a58fe7",
+  "nativeSource": "document/Native/TeaRoom_LINE_Link_20261213.tbalance"
 }

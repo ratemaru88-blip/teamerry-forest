@@ -8,9 +8,9 @@
   let opening = false;
   document.documentElement.lang = english ? "en" : "ja";
   if (english) {
-    document.title = "Yunokaori Hot Spring Village | TeaMerry Forest";
-    document.querySelector("main")?.setAttribute("aria-label", "Yunokaori Hot Spring Village");
-    document.querySelector('meta[name="description"]')?.setAttribute("content", "TeaMerry Forest Yunokaori Hot Spring Village");
+    document.title = "Yunokaori Onsen | TeaMerry Forest";
+    document.querySelector("main")?.setAttribute("aria-label", "Yunokaori Onsen");
+    document.querySelector('meta[name="description"]')?.setAttribute("content", "TeaMerry Forest Yunokaori Onsen");
   }
   window.TeaMerryYunokaoriLocale = { english,
     begin(viewport) { buttons = []; opening = english && viewport === "desktop" && !openingDone; },

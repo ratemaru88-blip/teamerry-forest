@@ -3,7 +3,6 @@
   const viewport = document.querySelector(".forest-stage");
   const stage = document.getElementById("stage");
   const map = document.querySelector(".map-content");
-  const drops = document.querySelectorAll(".hidden-drop");
   const toast = document.querySelector(".forest-toast");
   const narration = document.querySelector(".forest-narration");
   const tapEffects = document.querySelector(".tap-effects");
@@ -531,15 +530,6 @@
       opacity: 0.78,
     },
   };
-
-  const narrationLines = [
-    "今日は霧が深いようです。",
-    "湖が静かな日です。",
-    "森が少し眠たそうです。",
-    "どこかで羽音がしました。",
-    "川の音が、少し近く聞こえます。",
-    "木々の影がゆっくり伸びています。",
-  ];
 
   const bottleMessages = [
     "イベントのお知らせが届いています。\n本文DATAはこれから入ります。",
@@ -1468,9 +1458,16 @@
     osc.stop(now + duration + 0.04);
   };
 
-  const showNarration = (message = pick(narrationLines)) => {
+  const showNarration = (message) => {
     showMintSpeech(message, 5200);
   };
+
+  // 光る雫廃止（2026-11-13決定）に伴い、案内セリフを差し替え。
+  // 言語判定は localizeNameModal と同じ条件。
+  const mintGuideEnglish = (() => {
+    const requested = new URLSearchParams(location.search).get("lang");
+    return requested === "en" || (requested !== "ja" && getStoredItem("teaMerryOmikujiLocale") === "en");
+  })();
 
   const mintGuideLines = {
     general: [
@@ -1481,7 +1478,9 @@
       "忘れじの洞窟にはエルダーがいるよ。",
       "星風のテラスでは風の便りが届くんだ。",
       "金のどんぐりを見つけたら触ってみてね。",
-      "光る雫は森の小さな出来事だよ。",
+      mintGuideEnglish
+        ? "The forest shows you a slightly different face each time you visit."
+        : "森はね、来るたびにちょっと違う表情を見せてくれるんだよ。",
       "ゆっくりしていってね。",
       "森のみんなも待ってるよ。",
     ],
@@ -2010,7 +2009,6 @@
     });
 
     scheduleAmbient(debugState.fastMode ? 800 : 2600);
-    scheduleNarration(debugState.fastMode ? 3000 : 9000);
     scheduleBird(debugState.fastMode ? 5000 : 14000);
     scheduleBottle(debugState.fastMode ? 5200 : 18000);
     setDebugTimer("onsenNotice", () => showCameraNotice("onsen"), debugState.fastMode ? 7000 : 18000);
@@ -2248,10 +2246,6 @@
     }, delay);
   };
 
-  const scheduleNarration = (delay = getDebugDelay(26000, 74000, 3000, 5000)) => {
-    // The shared guide now owns periodic conversation; event messages stay separate.
-  };
-
   const addScreenEffect = (className, x, y) => {
     if (!tapEffects) {
       return;
@@ -2266,21 +2260,6 @@
     effect.addEventListener("animationend", () => {
       effect.remove();
     }, { once: true });
-  };
-
-  const showMemoryEvent = (x, y) => {
-    const sequence = [
-      ["memory-event-effect memory-event-effect--glow", 0],
-      ["memory-event-effect memory-event-effect--sparkle", 120],
-      ["memory-event-effect memory-event-effect--ripple", 240],
-      ["memory-event-effect memory-event-effect--fog", 420],
-    ];
-
-    sequence.forEach(([className, delay]) => {
-      window.setTimeout(() => {
-        addScreenEffect(className, x, y);
-      }, delay);
-    });
   };
 
   const updateDebugButtons = () => {
@@ -2420,14 +2399,6 @@
       });
     }
 
-    const memoryEffectButton = debugPanel.querySelector('[data-debug-action="memory-effect"]');
-    if (memoryEffectButton) {
-      memoryEffectButton.addEventListener("click", () => {
-        showMemoryEvent(window.innerWidth / 2, window.innerHeight / 2);
-        showToast("雫エフェクトを表示しました。");
-      });
-    }
-
     const soundButton = debugPanel.querySelector('[data-debug-action="se"]');
     if (soundButton) {
       soundButton.addEventListener("click", () => {
@@ -2519,7 +2490,7 @@
       mobileCameraRevision += 1;
     }
 
-    if (!state.enabled || event.target.closest(".tm-name-modal") || event.target.closest(".debug-panel") || event.target.closest(".forest-portal") || event.target.closest("#fixedObservatoryPortal") || event.target.closest(".hidden-drop") || event.target.closest(".bottle-mail") || event.target.closest(".forest-bird")) {
+    if (!state.enabled || event.target.closest(".tm-name-modal") || event.target.closest(".debug-panel") || event.target.closest(".forest-portal") || event.target.closest("#fixedObservatoryPortal") || event.target.closest(".bottle-mail") || event.target.closest(".forest-bird")) {
       return;
     }
 
@@ -2703,7 +2674,7 @@
     Object.assign(video.style, {
       width: "100%",
       height: "100%",
-      objectFit: "cover",
+      objectFit: "contain",
       background: "#030807",
     });
 
@@ -2735,16 +2706,6 @@
     }
     window.setTimeout(goToYunokaori, 16000);
   }
-
-  drops.forEach((drop) => {
-    drop.addEventListener("click", (event) => {
-      showMemoryEvent(event.clientX, event.clientY);
-      const english = window.TeaMerryForestUI?.readLocale() === "en";
-      showToast(english
-        ? "A little memory of the forest glimmers inside this dewdrop."
-        : "雫の中に、小さな森の記憶が映っています。");
-    });
-  });
 
   setupDebugPanel();
   applyTimePreset();

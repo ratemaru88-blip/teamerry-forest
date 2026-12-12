@@ -1684,7 +1684,7 @@
         "id": "lyr_5332fc742ec840b2",
         "visible": true,
         "locked": true,
-        "link": "",
+        "link": "https://store.line.me/stickershop/product/38236373/ja",
         "hitArea": {
           "enabled": false,
           "visible": false,
@@ -1784,7 +1784,11 @@
           "direction": "up",
           "strength": 30
         },
-        "legacySrc": "native23-lyr_5332fc742ec840b2.webp"
+        "legacySrc": "native23-lyr_5332fc742ec840b2.webp",
+        "clickAction": {
+          "type": "external",
+          "target": "https://store.line.me/stickershop/product/38236373/ja"
+        }
       },
       {
         "id": "lyr_76551f1366b44f83",

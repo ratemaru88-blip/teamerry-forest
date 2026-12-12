@@ -19,7 +19,7 @@
   }
 
   stage.dataset.loading = "true";
-  stage.dataset.status = TeaMerryYunokaoriLocale.english ? "Loading Yunokaori Hot Spring Village" : "湯の香り温泉郷を読み込んでいます";
+  stage.dataset.status = TeaMerryYunokaoriLocale.english ? "Loading Yunokaori Onsen" : "湯の香り温泉郷を読み込んでいます";
 
   loadTBalance()
     .then((documentData) => {
@@ -31,7 +31,7 @@
     .catch((error) => {
       stage.dataset.loading = "false";
       stage.dataset.error = "true";
-      stage.dataset.status = TeaMerryYunokaoriLocale.english ? "Unable to load Yunokaori Hot Spring Village" : "湯の香り温泉郷を読み込めませんでした";
+      stage.dataset.status = TeaMerryYunokaoriLocale.english ? "Unable to load Yunokaori Onsen" : "湯の香り温泉郷を読み込めませんでした";
       console.error("Failed to load Yunokaori TBalance data.", error);
     });
 

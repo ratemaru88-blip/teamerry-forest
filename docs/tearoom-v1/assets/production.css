@@ -14,3 +14,13 @@
 #roomToolbar[data-open="true"]{display:flex}
 #roomSettingsToggle{position:fixed;right:12px;bottom:12px;z-index:10002;width:34px;height:34px;padding:0;border-radius:50%;font-size:19px;opacity:.7;background:#20332dcc;color:#efe5cc}
 #roomSettingsToggle:hover,#roomSettingsToggle:focus-visible{opacity:1}
+
+/* 20261212 fixes: PC scene fills the viewport (contain) instead of capping at 1200px */
+@media(min-width:769px){
+  .production-room main{width:100%;height:100dvh;display:grid;place-items:center}
+  .production-room .scene-panel{width:100%;display:grid;place-items:center}
+  .production-room .camera{width:min(100vw,calc(100dvh*16/9));max-width:none}
+}
+@media(max-width:768px){
+  .production-room main{min-height:100dvh;display:grid;align-content:center}
+}
