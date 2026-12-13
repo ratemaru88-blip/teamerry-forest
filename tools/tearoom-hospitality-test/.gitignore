@@ -1,0 +1,4 @@
+node_modules/
+DOCUMENT/*.log
+DOCUMENT/*.pid
+DOCUMENT/packaged-server-*.log

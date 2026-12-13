@@ -1,0 +1,14 @@
+[
+  {
+    "test": "creator UI, visitor settings isolation, language, context, save/restore",
+    "pass": true
+  },
+  {
+    "test": "ja mobile right edge / public controls",
+    "pass": true
+  },
+  {
+    "test": "en mobile right edge / public controls",
+    "pass": true
+  }
+]

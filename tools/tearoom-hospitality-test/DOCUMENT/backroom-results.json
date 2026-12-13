@@ -1,0 +1,20 @@
+[
+  {
+    "lang": "ja",
+    "mobile": true,
+    "backroomAbsence": true,
+    "servedCupRemains": true,
+    "returnsToDishes": true,
+    "coffeePours": 2,
+    "errors": []
+  },
+  {
+    "lang": "en",
+    "mobile": false,
+    "backroomAbsence": true,
+    "servedCupRemains": true,
+    "returnsToDishes": true,
+    "coffeePours": 2,
+    "errors": []
+  }
+]

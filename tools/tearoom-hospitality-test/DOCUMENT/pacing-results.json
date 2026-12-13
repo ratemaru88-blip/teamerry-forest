@@ -1,0 +1,24 @@
+[
+  {
+    "lang": "ja",
+    "greetingMs": 858,
+    "offerMs": 24105,
+    "cupProvidedMs": 30924,
+    "greetingImmediatelyFollowedByWork": true,
+    "gazeVaries": true,
+    "speechDuringWindowReturn": "walkReturn",
+    "bubbleFollowsActor": true,
+    "errors": []
+  },
+  {
+    "lang": "en",
+    "greetingMs": 1028,
+    "offerMs": 24408,
+    "cupProvidedMs": 31362,
+    "greetingImmediatelyFollowedByWork": true,
+    "gazeVaries": true,
+    "speechDuringWindowReturn": "walkReturn",
+    "bubbleFollowsActor": true,
+    "errors": []
+  }
+]

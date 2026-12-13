@@ -1,0 +1,1120 @@
+{
+  "schema": "malt.cup-editorial.v1",
+  "status": "user-supplied-draft-for-local-test",
+  "items": [
+    {
+      "id": "MALT_CUP_001",
+      "cupId": "MALT_CUP_001",
+      "drinkId": "MALT_DRINK_001",
+      "displayName": {
+        "ja": "キャベツリーフ",
+        "en": "Cabbage leaf cup"
+      },
+      "drinkName": {
+        "ja": "カモミールティー",
+        "en": "Chamomile tea"
+      },
+      "country": {
+        "ja": "ポルトガル",
+        "en": "Portugal"
+      },
+      "service": {
+        "ja": [
+          "今日は葉っぱの器で、カモミールティーをどうぞ。"
+        ],
+        "en": [
+          "Today, I've brought you chamomile tea in a leaf-shaped cup."
+        ]
+      },
+      "story": {
+        "ja": [
+          "この器、何の葉っぱに見えますか？",
+          "実はキャベツなんですよ。",
+          "ポルトガルには野菜や果物をかたどった面白い陶器があるんです。",
+          "森のティールームには、ぴったりの器でしょう？"
+        ],
+        "en": [
+          "Can you guess what kind of leaf this is?",
+          "It's actually a cabbage leaf.",
+          "Portugal has some delightful ceramics shaped like vegetables and fruit.",
+          "Quite fitting for a little tearoom in the forest, don't you think?"
+        ]
+      },
+      "serviceSequenceId": "MALT_CUP_001_SERVE",
+      "storySequenceId": "MALT_CUP_001_STORY",
+      "sequences": [
+        {
+          "cupId": "MALT_CUP_001",
+          "sequenceId": "MALT_CUP_001_SERVE",
+          "type": "serve",
+          "rows": [
+            {
+              "order": 1,
+              "ja": "今日は葉っぱの器で、カモミールティーをどうぞ。",
+              "en": "Today, I've brought you chamomile tea in a leaf-shaped cup.",
+              "status": "原稿案"
+            }
+          ]
+        },
+        {
+          "cupId": "MALT_CUP_001",
+          "sequenceId": "MALT_CUP_001_STORY",
+          "type": "story",
+          "rows": [
+            {
+              "order": 1,
+              "ja": "この器、何の葉っぱに見えますか？",
+              "en": "Can you guess what kind of leaf this is?",
+              "status": "原稿案"
+            },
+            {
+              "order": 2,
+              "ja": "実はキャベツなんですよ。",
+              "en": "It's actually a cabbage leaf.",
+              "status": "原稿案"
+            },
+            {
+              "order": 3,
+              "ja": "ポルトガルには野菜や果物をかたどった面白い陶器があるんです。",
+              "en": "Portugal has some delightful ceramics shaped like vegetables and fruit.",
+              "status": "原稿案"
+            },
+            {
+              "order": 4,
+              "ja": "森のティールームには、ぴったりの器でしょう？",
+              "en": "Quite fitting for a little tearoom in the forest, don't you think?",
+              "status": "原稿案"
+            }
+          ]
+        }
+      ],
+      "description": {
+        "ja": [
+          "キャベツの葉をかたどったポルトガル風の陶器。葉脈の立体感が特徴です。"
+        ],
+        "en": [
+          "Portuguese-inspired ceramics shaped like cabbage leaves, with raised veins."
+        ]
+      },
+      "closing": {
+        "ja": [
+          "森の葉っぱに囲まれて飲むお茶。モルトさんらしい器ですね。"
+        ],
+        "en": [
+          "Tea among the leaves. A very Malt-like choice."
+        ]
+      },
+      "references": [],
+      "sourceStatus": {
+        "catalog": "個別出典・権利未確認",
+        "gallery": "出典・公開利用条件未確認",
+        "dialogue": [
+          "原稿案"
+        ]
+      },
+      "notes": "キャベツ型陶器を参考。実物の製品特定・画像権利未確認。",
+      "illustrationType": "TeaMerry用生成イラスト。実在製品の特定・出典は管理表の確認状況を参照。"
+    },
+    {
+      "id": "MALT_CUP_002",
+      "cupId": "MALT_CUP_002",
+      "drinkId": "MALT_DRINK_002",
+      "displayName": {
+        "ja": "銀細工のコーヒー器",
+        "en": "Ornate metal coffee cup"
+      },
+      "drinkName": {
+        "ja": "トルココーヒー",
+        "en": "Turkish coffee"
+      },
+      "country": {
+        "ja": "トルコ",
+        "en": "Türkiye"
+      },
+      "service": {
+        "ja": [
+          "今日はトルコのコーヒーを淹れてみました。"
+        ],
+        "en": [
+          "I've made some Turkish coffee today."
+        ]
+      },
+      "story": {
+        "ja": [
+          "トルコのコーヒーは、細かく挽いた豆を煮出して作るんです。",
+          "飲み終わると、底にコーヒーの粉が残りましてね。",
+          "その模様で占いを楽しむ風習もあるそうですよ。",
+          "私は占うより、もう一杯淹れる方が得意ですけどね。"
+        ],
+        "en": [
+          "Turkish coffee is brewed using very finely ground beans.",
+          "When you finish, some grounds remain at the bottom.",
+          "There's even a tradition of reading fortunes in the patterns.",
+          "I'm rather better at brewing another cup than telling fortunes, though."
+        ]
+      },
+      "serviceSequenceId": "MALT_CUP_002_SERVE",
+      "storySequenceId": "MALT_CUP_002_STORY",
+      "sequences": [
+        {
+          "cupId": "MALT_CUP_002",
+          "sequenceId": "MALT_CUP_002_SERVE",
+          "type": "serve",
+          "rows": [
+            {
+              "order": 1,
+              "ja": "今日はトルコのコーヒーを淹れてみました。",
+              "en": "I've made some Turkish coffee today.",
+              "status": "原稿案"
+            }
+          ]
+        },
+        {
+          "cupId": "MALT_CUP_002",
+          "sequenceId": "MALT_CUP_002_STORY",
+          "type": "story",
+          "rows": [
+            {
+              "order": 1,
+              "ja": "トルコのコーヒーは、細かく挽いた豆を煮出して作るんです。",
+              "en": "Turkish coffee is brewed using very finely ground beans.",
+              "status": "原稿案"
+            },
+            {
+              "order": 2,
+              "ja": "飲み終わると、底にコーヒーの粉が残りましてね。",
+              "en": "When you finish, some grounds remain at the bottom.",
+              "status": "原稿案"
+            },
+            {
+              "order": 3,
+              "ja": "その模様で占いを楽しむ風習もあるそうですよ。",
+              "en": "There's even a tradition of reading fortunes in the patterns.",
+              "status": "原稿案"
+            },
+            {
+              "order": 4,
+              "ja": "私は占うより、もう一杯淹れる方が得意ですけどね。",
+              "en": "I'm rather better at brewing another cup than telling fortunes, though.",
+              "status": "原稿案"
+            }
+          ]
+        }
+      ],
+      "description": {
+        "ja": [
+          "小さな磁器を装飾的な金属ホルダーに収めたコーヒー器。"
+        ],
+        "en": [
+          "A small porcelain cup held in an ornamental metal holder."
+        ]
+      },
+      "closing": {
+        "ja": [
+          "小さな一杯にも、遠い国の風景が詰まっていますね。"
+        ],
+        "en": [
+          "Even a little cup can hold a glimpse of a distant place."
+        ]
+      },
+      "references": [],
+      "sourceStatus": {
+        "catalog": "個別出典・権利未確認",
+        "gallery": "出典・公開利用条件未確認",
+        "dialogue": [
+          "原稿案"
+        ]
+      },
+      "notes": "金属の材質・製造元未確認。",
+      "illustrationType": "TeaMerry用生成イラスト。実在製品の特定・出典は管理表の確認状況を参照。"
+    },
+    {
+      "id": "MALT_CUP_003",
+      "cupId": "MALT_CUP_003",
+      "drinkId": "MALT_DRINK_003",
+      "displayName": {
+        "ja": "花柄の蓋付き磁器",
+        "en": "Lidded floral porcelain cup"
+      },
+      "drinkName": {
+        "ja": "ホットチョコレート",
+        "en": "Hot chocolate"
+      },
+      "country": {
+        "ja": "ドイツ風",
+        "en": "German-inspired"
+      },
+      "service": {
+        "ja": [
+          "今日は少し華やかな器で、ホットチョコレートをどうぞ。"
+        ],
+        "en": [
+          "Today, some hot chocolate in a rather elegant cup."
+        ]
+      },
+      "story": {
+        "ja": [
+          "この器には、取っ手が二つ付いているでしょう？",
+          "蓋には小さな花のつぼみも付いています。",
+          "昔のお茶の時間には、器を眺める楽しみもあったのでしょうね。",
+          "こういう器を見つけると、つい欲しくなってしまうんです。"
+        ],
+        "en": [
+          "Notice the two handles on this cup?",
+          "There's a little flower bud on the lid, too.",
+          "Perhaps admiring the china was part of the pleasure of teatime long ago.",
+          "When I find a cup like this, I can hardly resist it."
+        ]
+      },
+      "serviceSequenceId": "MALT_CUP_003_SERVE",
+      "storySequenceId": "MALT_CUP_003_STORY",
+      "sequences": [
+        {
+          "cupId": "MALT_CUP_003",
+          "sequenceId": "MALT_CUP_003_SERVE",
+          "type": "serve",
+          "rows": [
+            {
+              "order": 1,
+              "ja": "今日は少し華やかな器で、ホットチョコレートをどうぞ。",
+              "en": "Today, some hot chocolate in a rather elegant cup.",
+              "status": "原稿案"
+            }
+          ]
+        },
+        {
+          "cupId": "MALT_CUP_003",
+          "sequenceId": "MALT_CUP_003_STORY",
+          "type": "story",
+          "rows": [
+            {
+              "order": 1,
+              "ja": "この器には、取っ手が二つ付いているでしょう？",
+              "en": "Notice the two handles on this cup?",
+              "status": "原稿案"
+            },
+            {
+              "order": 2,
+              "ja": "蓋には小さな花のつぼみも付いています。",
+              "en": "There's a little flower bud on the lid, too.",
+              "status": "原稿案"
+            },
+            {
+              "order": 3,
+              "ja": "昔のお茶の時間には、器を眺める楽しみもあったのでしょうね。",
+              "en": "Perhaps admiring the china was part of the pleasure of teatime long ago.",
+              "status": "原稿案"
+            },
+            {
+              "order": 4,
+              "ja": "こういう器を見つけると、つい欲しくなってしまうんです。",
+              "en": "When I find a cup like this, I can hardly resist it.",
+              "status": "原稿案"
+            }
+          ]
+        }
+      ],
+      "description": {
+        "ja": [
+          "花絵と金彩、両側の取っ手、花のつまみが特徴の蓋付き磁器。"
+        ],
+        "en": [
+          "Lidded porcelain with floral decoration, gilding, two handles and a flower-shaped finial."
+        ]
+      },
+      "closing": {
+        "ja": [
+          "今日は少し華やかなひと休みですね。"
+        ],
+        "en": [
+          "A particularly elegant little break today."
+        ]
+      },
+      "references": [],
+      "sourceStatus": {
+        "catalog": "個別出典・権利未確認",
+        "gallery": "出典・公開利用条件未確認",
+        "dialogue": [
+          "原稿案"
+        ]
+      },
+      "notes": "産地・窯元未確認。蓋付き画像のため湯気OFF推奨。",
+      "illustrationType": "TeaMerry用生成イラスト。実在製品の特定・出典は管理表の確認状況を参照。"
+    },
+    {
+      "id": "MALT_CUP_004",
+      "cupId": "MALT_CUP_004",
+      "drinkId": "MALT_DRINK_004",
+      "displayName": {
+        "ja": "木彫りのククサ",
+        "en": "Wooden kuksa"
+      },
+      "drinkName": {
+        "ja": "ブラックコーヒー",
+        "en": "Black coffee"
+      },
+      "country": {
+        "ja": "フィンランド",
+        "en": "Finland"
+      },
+      "service": {
+        "ja": [
+          "今日は木の器でコーヒーをどうぞ。"
+        ],
+        "en": [
+          "Today, enjoy your coffee in a wooden cup."
+        ]
+      },
+      "story": {
+        "ja": [
+          "この器はククサと呼ばれていましてね。",
+          "フィンランドでは、白樺のこぶを彫って作る伝統的な木の器があるんです。",
+          "森へ出かけるときにも持っていくそうですよ。",
+          "うちの森にもよく似合うと思いませんか？"
+        ],
+        "en": [
+          "This kind of cup is called a kuksa.",
+          "In Finland, traditional wooden cups can be carved from birch burls.",
+          "People take them along on trips into the forest, too.",
+          "It suits our forest rather well, don't you think?"
+        ]
+      },
+      "serviceSequenceId": "MALT_CUP_004_SERVE",
+      "storySequenceId": "MALT_CUP_004_STORY",
+      "sequences": [
+        {
+          "cupId": "MALT_CUP_004",
+          "sequenceId": "MALT_CUP_004_SERVE",
+          "type": "serve",
+          "rows": [
+            {
+              "order": 1,
+              "ja": "今日は木の器でコーヒーをどうぞ。",
+              "en": "Today, enjoy your coffee in a wooden cup.",
+              "status": "原稿案"
+            }
+          ]
+        },
+        {
+          "cupId": "MALT_CUP_004",
+          "sequenceId": "MALT_CUP_004_STORY",
+          "type": "story",
+          "rows": [
+            {
+              "order": 1,
+              "ja": "この器はククサと呼ばれていましてね。",
+              "en": "This kind of cup is called a kuksa.",
+              "status": "原稿案"
+            },
+            {
+              "order": 2,
+              "ja": "フィンランドでは、白樺のこぶを彫って作る伝統的な木の器があるんです。",
+              "en": "In Finland, traditional wooden cups can be carved from birch burls.",
+              "status": "原稿案"
+            },
+            {
+              "order": 3,
+              "ja": "森へ出かけるときにも持っていくそうですよ。",
+              "en": "People take them along on trips into the forest, too.",
+              "status": "原稿案"
+            },
+            {
+              "order": 4,
+              "ja": "うちの森にもよく似合うと思いませんか？",
+              "en": "It suits our forest rather well, don't you think?",
+              "status": "原稿案"
+            }
+          ]
+        }
+      ],
+      "description": {
+        "ja": [
+          "北欧の木彫りの器を参考にした、木目と革ひもが特徴のカップ。"
+        ],
+        "en": [
+          "A Nordic-inspired wooden cup with distinctive grain and a leather cord."
+        ]
+      },
+      "closing": {
+        "ja": [
+          "森歩きのお供にも似合いそうですね。"
+        ],
+        "en": [
+          "It looks like a lovely companion for a woodland walk."
+        ]
+      },
+      "references": [],
+      "sourceStatus": {
+        "catalog": "個別出典・権利未確認",
+        "gallery": "出典・公開利用条件未確認",
+        "dialogue": [
+          "原稿案"
+        ]
+      },
+      "notes": "参考品の木材・製造元未確認。",
+      "illustrationType": "TeaMerry用生成イラスト。実在製品の特定・出典は管理表の確認状況を参照。"
+    },
+    {
+      "id": "MALT_CUP_005",
+      "cupId": "MALT_CUP_005",
+      "drinkId": "MALT_DRINK_005",
+      "displayName": {
+        "ja": "花模様の赤土陶器",
+        "en": "Floral earthenware mug"
+      },
+      "drinkName": {
+        "ja": "カフェ・デ・オジャ",
+        "en": "Café de olla"
+      },
+      "country": {
+        "ja": "メキシコ",
+        "en": "Mexico"
+      },
+      "service": {
+        "ja": [
+          "今日はシナモンの香りがするコーヒーです。"
+        ],
+        "en": [
+          "Today's coffee has a lovely cinnamon aroma."
+        ]
+      },
+      "story": {
+        "ja": [
+          "メキシコにはカフェ・デ・オジャというコーヒーがありましてね。",
+          "シナモンやサトウキビから作る砂糖を使うんです。",
+          "いつものコーヒーとは、また違った香りでしょう？",
+          "寒い日には、こういう一杯もいいものです。"
+        ],
+        "en": [
+          "In Mexico, there's a coffee called café de olla.",
+          "It's made with cinnamon and sugar from sugarcane.",
+          "Quite a different aroma from your usual coffee, isn't it?",
+          "A cup like this is especially lovely on a cold day."
+        ]
+      },
+      "serviceSequenceId": "MALT_CUP_005_SERVE",
+      "storySequenceId": "MALT_CUP_005_STORY",
+      "sequences": [
+        {
+          "cupId": "MALT_CUP_005",
+          "sequenceId": "MALT_CUP_005_SERVE",
+          "type": "serve",
+          "rows": [
+            {
+              "order": 1,
+              "ja": "今日はシナモンの香りがするコーヒーです。",
+              "en": "Today's coffee has a lovely cinnamon aroma.",
+              "status": "原稿案"
+            }
+          ]
+        },
+        {
+          "cupId": "MALT_CUP_005",
+          "sequenceId": "MALT_CUP_005_STORY",
+          "type": "story",
+          "rows": [
+            {
+              "order": 1,
+              "ja": "メキシコにはカフェ・デ・オジャというコーヒーがありましてね。",
+              "en": "In Mexico, there's a coffee called café de olla.",
+              "status": "原稿案"
+            },
+            {
+              "order": 2,
+              "ja": "シナモンやサトウキビから作る砂糖を使うんです。",
+              "en": "It's made with cinnamon and sugar from sugarcane.",
+              "status": "原稿案"
+            },
+            {
+              "order": 3,
+              "ja": "いつものコーヒーとは、また違った香りでしょう？",
+              "en": "Quite a different aroma from your usual coffee, isn't it?",
+              "status": "原稿案"
+            },
+            {
+              "order": 4,
+              "ja": "寒い日には、こういう一杯もいいものです。",
+              "en": "A cup like this is especially lovely on a cold day.",
+              "status": "原稿案"
+            }
+          ]
+        }
+      ],
+      "description": {
+        "ja": [
+          "丸い赤土色の器に素朴な花模様。シナモンを添えたコーヒー。"
+        ],
+        "en": [
+          "A rounded terracotta-colored mug with simple flowers and cinnamon coffee."
+        ]
+      },
+      "closing": {
+        "ja": [
+          "香りまで届いてきそうな一杯ですね。"
+        ],
+        "en": [
+          "You can almost smell its lovely aroma."
+        ]
+      },
+      "references": [],
+      "sourceStatus": {
+        "catalog": "個別出典・権利未確認",
+        "gallery": "出典・公開利用条件未確認",
+        "dialogue": [
+          "原稿案"
+        ]
+      },
+      "notes": "参考品の製造元未確認。",
+      "illustrationType": "TeaMerry用生成イラスト。実在製品の特定・出典は管理表の確認状況を参照。"
+    },
+    {
+      "id": "MALT_CUP_006",
+      "cupId": "MALT_CUP_006",
+      "drinkId": "MALT_DRINK_006",
+      "displayName": {
+        "ja": "フィン付きグラス",
+        "en": "Phin coffee glass"
+      },
+      "drinkName": {
+        "ja": "練乳入りコーヒー",
+        "en": "Condensed milk coffee"
+      },
+      "country": {
+        "ja": "ベトナム",
+        "en": "Vietnam"
+      },
+      "service": {
+        "ja": [
+          "ベトナムのコーヒーをどうぞ。"
+        ],
+        "en": [
+          "Here's some Vietnamese coffee."
+        ]
+      },
+      "story": {
+        "ja": [
+          "上に載っている金属の道具は、フィンというんです。",
+          "コーヒーを一滴ずつ、ゆっくり落としていきます。",
+          "グラスの底には甘い練乳が入っていますよ。",
+          "おいしいものを待つ時間も、悪くないでしょう？"
+        ],
+        "en": [
+          "The metal filter on top is called a phin.",
+          "It lets the coffee drip through slowly, drop by drop.",
+          "There's sweetened condensed milk at the bottom of the glass.",
+          "Waiting for something delicious isn't so bad, is it?"
+        ]
+      },
+      "serviceSequenceId": "MALT_CUP_006_SERVE",
+      "storySequenceId": "MALT_CUP_006_STORY",
+      "sequences": [
+        {
+          "cupId": "MALT_CUP_006",
+          "sequenceId": "MALT_CUP_006_SERVE",
+          "type": "serve",
+          "rows": [
+            {
+              "order": 1,
+              "ja": "ベトナムのコーヒーをどうぞ。",
+              "en": "Here's some Vietnamese coffee.",
+              "status": "原稿案"
+            }
+          ]
+        },
+        {
+          "cupId": "MALT_CUP_006",
+          "sequenceId": "MALT_CUP_006_STORY",
+          "type": "story",
+          "rows": [
+            {
+              "order": 1,
+              "ja": "上に載っている金属の道具は、フィンというんです。",
+              "en": "The metal filter on top is called a phin.",
+              "status": "原稿案"
+            },
+            {
+              "order": 2,
+              "ja": "コーヒーを一滴ずつ、ゆっくり落としていきます。",
+              "en": "It lets the coffee drip through slowly, drop by drop.",
+              "status": "原稿案"
+            },
+            {
+              "order": 3,
+              "ja": "グラスの底には甘い練乳が入っていますよ。",
+              "en": "There's sweetened condensed milk at the bottom of the glass.",
+              "status": "原稿案"
+            },
+            {
+              "order": 4,
+              "ja": "おいしいものを待つ時間も、悪くないでしょう？",
+              "en": "Waiting for something delicious isn't so bad, is it?",
+              "status": "原稿案"
+            }
+          ]
+        }
+      ],
+      "description": {
+        "ja": [
+          "金属フィルターと、練乳とコーヒーの層が見えるグラス。"
+        ],
+        "en": [
+          "A metal filter above a glass showing layers of condensed milk and coffee."
+        ]
+      },
+      "closing": {
+        "ja": [
+          "待つ時間も、お茶の時間の一部なのですね。"
+        ],
+        "en": [
+          "Waiting is part of the pleasure, too."
+        ]
+      },
+      "references": [],
+      "sourceStatus": {
+        "catalog": "個別出典・権利未確認",
+        "gallery": "出典・公開利用条件未確認",
+        "dialogue": [
+          "原稿案"
+        ]
+      },
+      "notes": "フィンが蓋付きのため湯気OFFを初期案とする。",
+      "illustrationType": "TeaMerry用生成イラスト。実在製品の特定・出典は管理表の確認状況を参照。"
+    },
+    {
+      "id": "MALT_CUP_007",
+      "cupId": "MALT_CUP_007",
+      "drinkId": "MALT_DRINK_007",
+      "displayName": {
+        "ja": "ひょうたんのマテ茶器",
+        "en": "Mate gourd"
+      },
+      "drinkName": {
+        "ja": "マテ茶",
+        "en": "Yerba mate"
+      },
+      "country": {
+        "ja": "アルゼンチン",
+        "en": "Argentina"
+      },
+      "service": {
+        "ja": [
+          "今日は少し珍しいお茶をどうぞ。"
+        ],
+        "en": [
+          "Here's something a little different today."
+        ]
+      },
+      "story": {
+        "ja": [
+          "これはマテ茶という南米で親しまれている飲み物です。",
+          "伝統的には、ひょうたんを使った器で飲むこともあるんですよ。",
+          "この金属のストローには、茶葉をこす仕組みがあるんです。",
+          "器も飲み方も、国によって違うものですね。"
+        ],
+        "en": [
+          "This is yerba mate, a drink enjoyed in South America.",
+          "It's traditionally served in vessels made from gourds, among others.",
+          "This metal straw has a filter to keep the leaves out.",
+          "Cups and drinking customs vary so much from place to place."
+        ]
+      },
+      "serviceSequenceId": "MALT_CUP_007_SERVE",
+      "storySequenceId": "MALT_CUP_007_STORY",
+      "sequences": [
+        {
+          "cupId": "MALT_CUP_007",
+          "sequenceId": "MALT_CUP_007_SERVE",
+          "type": "serve",
+          "rows": [
+            {
+              "order": 1,
+              "ja": "今日は少し珍しいお茶をどうぞ。",
+              "en": "Here's something a little different today.",
+              "status": "原稿案"
+            }
+          ]
+        },
+        {
+          "cupId": "MALT_CUP_007",
+          "sequenceId": "MALT_CUP_007_STORY",
+          "type": "story",
+          "rows": [
+            {
+              "order": 1,
+              "ja": "これはマテ茶という南米で親しまれている飲み物です。",
+              "en": "This is yerba mate, a drink enjoyed in South America.",
+              "status": "原稿案"
+            },
+            {
+              "order": 2,
+              "ja": "伝統的には、ひょうたんを使った器で飲むこともあるんですよ。",
+              "en": "It's traditionally served in vessels made from gourds, among others.",
+              "status": "原稿案"
+            },
+            {
+              "order": 3,
+              "ja": "この金属のストローには、茶葉をこす仕組みがあるんです。",
+              "en": "This metal straw has a filter to keep the leaves out.",
+              "status": "原稿案"
+            },
+            {
+              "order": 4,
+              "ja": "器も飲み方も、国によって違うものですね。",
+              "en": "Cups and drinking customs vary so much from place to place.",
+              "status": "原稿案"
+            }
+          ]
+        }
+      ],
+      "description": {
+        "ja": [
+          "ひょうたん型の器と、茶葉をこす金属ストロー（ボンビージャ）。"
+        ],
+        "en": [
+          "A gourd-shaped vessel and a filtering metal straw called a bombilla."
+        ]
+      },
+      "closing": {
+        "ja": [
+          "いつもとは違う飲み方も、ちょっと楽しいですね。"
+        ],
+        "en": [
+          "A different way to enjoy a drink can be a little adventure."
+        ]
+      },
+      "references": [],
+      "sourceStatus": {
+        "catalog": "個別出典・権利未確認",
+        "gallery": "出典・公開利用条件未確認",
+        "dialogue": [
+          "原稿案"
+        ]
+      },
+      "notes": "参考品の材質・製造元未確認。",
+      "illustrationType": "TeaMerry用生成イラスト。実在製品の特定・出典は管理表の確認状況を参照。"
+    },
+    {
+      "id": "MALT_CUP_008",
+      "cupId": "MALT_CUP_008",
+      "drinkId": "MALT_DRINK_008",
+      "displayName": {
+        "ja": "森の記憶の器",
+        "en": "Memory of the Forest"
+      },
+      "drinkName": {
+        "ja": "森の特製ブレンド茶",
+        "en": "Forest blend tea"
+      },
+      "country": {
+        "ja": "TeaMerry",
+        "en": "TeaMerry"
+      },
+      "service": {
+        "ja": [
+          "今日は、私のお気に入りの器をお出ししますね。"
+        ],
+        "en": [
+          "Today I'd like to bring out one of my favorite cups."
+        ]
+      },
+      "story": {
+        "ja": [
+          "この器には、森の木々を思わせる模様が入っています。",
+          "森を歩いていると、同じ木でも毎日少し違って見えるんですよ。",
+          "ここで過ごす時間も、そんなものかもしれませんね。",
+          "どうぞ、ごゆっくり。"
+        ],
+        "en": [
+          "The patterns on this cup remind me of the forest trees.",
+          "When I walk in the woods, even the same tree looks a little different each day.",
+          "Perhaps the time we spend here is much the same.",
+          "Please, make yourself comfortable."
+        ]
+      },
+      "serviceSequenceId": "MALT_CUP_008_SERVE",
+      "storySequenceId": "MALT_CUP_008_STORY",
+      "sequences": [
+        {
+          "cupId": "MALT_CUP_008",
+          "sequenceId": "MALT_CUP_008_SERVE",
+          "type": "serve",
+          "rows": [
+            {
+              "order": 1,
+              "ja": "今日は、私のお気に入りの器をお出ししますね。",
+              "en": "Today I'd like to bring out one of my favorite cups.",
+              "status": "原稿案"
+            }
+          ]
+        },
+        {
+          "cupId": "MALT_CUP_008",
+          "sequenceId": "MALT_CUP_008_STORY",
+          "type": "story",
+          "rows": [
+            {
+              "order": 1,
+              "ja": "この器には、森の木々を思わせる模様が入っています。",
+              "en": "The patterns on this cup remind me of the forest trees.",
+              "status": "原稿案"
+            },
+            {
+              "order": 2,
+              "ja": "森を歩いていると、同じ木でも毎日少し違って見えるんですよ。",
+              "en": "When I walk in the woods, even the same tree looks a little different each day.",
+              "status": "原稿案"
+            },
+            {
+              "order": 3,
+              "ja": "ここで過ごす時間も、そんなものかもしれませんね。",
+              "en": "Perhaps the time we spend here is much the same.",
+              "status": "原稿案"
+            },
+            {
+              "order": 4,
+              "ja": "どうぞ、ごゆっくり。",
+              "en": "Please, make yourself comfortable.",
+              "status": "原稿案"
+            }
+          ]
+        }
+      ],
+      "description": {
+        "ja": [
+          "木の幹のような造形と苔色の釉薬を持つ、森をテーマにした器。"
+        ],
+        "en": [
+          "A forest-themed mug with bark-like sculpting and moss-green glaze."
+        ]
+      },
+      "closing": {
+        "ja": [
+          "モルトさんのお気に入り。今日はゆっくり過ごせそうですね。"
+        ],
+        "en": [
+          "One of Malt's favorites. A lovely day to linger."
+        ]
+      },
+      "references": [],
+      "sourceStatus": {
+        "catalog": "個別出典・権利未確認",
+        "gallery": "出典・公開利用条件未確認",
+        "dialogue": [
+          "原稿案"
+        ]
+      },
+      "notes": "創作設定案。実在参考品の権利未確認。",
+      "illustrationType": "TeaMerry用生成イラスト。実在製品の特定・出典は管理表の確認状況を参照。"
+    },
+    {
+      "id": "MALT_CUP_009",
+      "cupId": "MALT_CUP_009",
+      "drinkId": "MALT_DRINK_009",
+      "displayName": {
+        "ja": "星風の器",
+        "en": "Starlight Cup"
+      },
+      "drinkName": {
+        "ja": "星風ブレンドコーヒー",
+        "en": "Starlight blend coffee"
+      },
+      "country": {
+        "ja": "TeaMerry",
+        "en": "TeaMerry"
+      },
+      "service": {
+        "ja": [
+          "星空を思わせる器でしょう？"
+        ],
+        "en": [
+          "Doesn't this cup remind you of the night sky?"
+        ]
+      },
+      "story": {
+        "ja": [
+          "この器を眺めていると、星風テラスを思い出すんです。",
+          "静かな夜には、星を眺めながらコーヒーを飲みたくなりましてね。",
+          "今日は、そんな時間をおすそ分けです。"
+        ],
+        "en": [
+          "Looking at this cup reminds me of the Starlight Terrace.",
+          "On quiet nights, I like to sip coffee while watching the stars.",
+          "Today, I thought I'd share a little of that feeling with you."
+        ]
+      },
+      "serviceSequenceId": "MALT_CUP_009_SERVE",
+      "storySequenceId": "MALT_CUP_009_STORY",
+      "sequences": [
+        {
+          "cupId": "MALT_CUP_009",
+          "sequenceId": "MALT_CUP_009_SERVE",
+          "type": "serve",
+          "rows": [
+            {
+              "order": 1,
+              "ja": "星空を思わせる器でしょう？",
+              "en": "Doesn't this cup remind you of the night sky?",
+              "status": "原稿案"
+            }
+          ]
+        },
+        {
+          "cupId": "MALT_CUP_009",
+          "sequenceId": "MALT_CUP_009_STORY",
+          "type": "story",
+          "rows": [
+            {
+              "order": 1,
+              "ja": "この器を眺めていると、星風テラスを思い出すんです。",
+              "en": "Looking at this cup reminds me of the Starlight Terrace.",
+              "status": "原稿案"
+            },
+            {
+              "order": 2,
+              "ja": "静かな夜には、星を眺めながらコーヒーを飲みたくなりましてね。",
+              "en": "On quiet nights, I like to sip coffee while watching the stars.",
+              "status": "原稿案"
+            },
+            {
+              "order": 3,
+              "ja": "今日は、そんな時間をおすそ分けです。",
+              "en": "Today, I thought I'd share a little of that feeling with you.",
+              "status": "原稿案"
+            }
+          ]
+        }
+      ],
+      "description": {
+        "ja": [
+          "深い紺色の地に金色の月と星をあしらった器。"
+        ],
+        "en": [
+          "A deep blue mug decorated with a golden moon and stars."
+        ]
+      },
+      "closing": {
+        "ja": [
+          "星風テラスの静けさを、一杯のお茶の時間にも。"
+        ],
+        "en": [
+          "A little of the terrace's quiet magic in your cup."
+        ]
+      },
+      "references": [],
+      "sourceStatus": {
+        "catalog": "個別出典・権利未確認",
+        "gallery": "出典・公開利用条件未確認",
+        "dialogue": [
+          "原稿案"
+        ]
+      },
+      "notes": "創作設定案。飲み物の名称未確定。",
+      "illustrationType": "TeaMerry用生成イラスト。実在製品の特定・出典は管理表の確認状況を参照。"
+    },
+    {
+      "id": "MALT_CUP_010",
+      "cupId": "MALT_CUP_010",
+      "drinkId": "MALT_DRINK_010",
+      "displayName": {
+        "ja": "侘び寂びの陶器",
+        "en": "Rustic ceramic cup"
+      },
+      "drinkName": {
+        "ja": "深煎りコーヒー",
+        "en": "Dark roast coffee"
+      },
+      "country": {
+        "ja": "和風",
+        "en": "Japanese-inspired"
+      },
+      "service": {
+        "ja": [
+          "今日は落ち着いた器で、深煎りのコーヒーをどうぞ。"
+        ],
+        "en": [
+          "Today, a dark roast in a quietly understated cup."
+        ]
+      },
+      "story": {
+        "ja": [
+          "派手な模様はありませんが、いい色でしょう？",
+          "土の質感や、焼き上がったときの色合いも器の魅力なんです。",
+          "飾らないものほど、長く付き合えることもありますね。"
+        ],
+        "en": [
+          "It has no flashy patterns, but isn't the color lovely?",
+          "The texture of the clay and the colors from firing are part of its charm.",
+          "Sometimes the simplest things stay with us the longest."
+        ]
+      },
+      "serviceSequenceId": "MALT_CUP_010_SERVE",
+      "storySequenceId": "MALT_CUP_010_STORY",
+      "sequences": [
+        {
+          "cupId": "MALT_CUP_010",
+          "sequenceId": "MALT_CUP_010_SERVE",
+          "type": "serve",
+          "rows": [
+            {
+              "order": 1,
+              "ja": "今日は落ち着いた器で、深煎りのコーヒーをどうぞ。",
+              "en": "Today, a dark roast in a quietly understated cup.",
+              "status": "原稿案"
+            }
+          ]
+        },
+        {
+          "cupId": "MALT_CUP_010",
+          "sequenceId": "MALT_CUP_010_STORY",
+          "type": "story",
+          "rows": [
+            {
+              "order": 1,
+              "ja": "派手な模様はありませんが、いい色でしょう？",
+              "en": "It has no flashy patterns, but isn't the color lovely?",
+              "status": "原稿案"
+            },
+            {
+              "order": 2,
+              "ja": "土の質感や、焼き上がったときの色合いも器の魅力なんです。",
+              "en": "The texture of the clay and the colors from firing are part of its charm.",
+              "status": "原稿案"
+            },
+            {
+              "order": 3,
+              "ja": "飾らないものほど、長く付き合えることもありますね。",
+              "en": "Sometimes the simplest things stay with us the longest.",
+              "status": "原稿案"
+            }
+          ]
+        }
+      ],
+      "description": {
+        "ja": [
+          "渋い茶色の釉薬、縦筋模様と曲線の取っ手を持つ陶器。"
+        ],
+        "en": [
+          "Rustic ceramics with brown glaze, fluting and a curved handle."
+        ]
+      },
+      "closing": {
+        "ja": [
+          "飾らない器には、飽きのこない魅力がありますね。"
+        ],
+        "en": [
+          "An understated cup has a charm that lasts."
+        ]
+      },
+      "references": [],
+      "sourceStatus": {
+        "catalog": "個別出典・権利未確認",
+        "gallery": "出典・公開利用条件未確認",
+        "dialogue": [
+          "原稿案"
+        ]
+      },
+      "notes": "産地・窯元未確認。特定の焼き物とは断定しない。",
+      "illustrationType": "TeaMerry用生成イラスト。実在製品の特定・出典は管理表の確認状況を参照。"
+    }
+  ]
+}

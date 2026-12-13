@@ -1,0 +1,16 @@
+[
+  {
+    "lang": "ja",
+    "manualBellNoUnservedTea": true,
+    "externalContentCancelsChain": true,
+    "returningGreeting": true,
+    "errors": []
+  },
+  {
+    "lang": "en",
+    "manualBellNoUnservedTea": true,
+    "externalContentCancelsChain": true,
+    "returningGreeting": true,
+    "errors": []
+  }
+]

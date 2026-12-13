@@ -1,0 +1,24 @@
+[
+  {
+    "lang": "ja",
+    "automaticServing": true,
+    "cupId": "MALT_CUP_001",
+    "drinkId": "MALT_DRINK_001",
+    "skipCancelsNextStages": true,
+    "cupStoryLinked": true,
+    "windowSilentBeforeRainStory": true,
+    "wrongDrinkRejected": true,
+    "errors": []
+  },
+  {
+    "lang": "en",
+    "automaticServing": true,
+    "cupId": "MALT_CUP_001",
+    "drinkId": "MALT_DRINK_001",
+    "skipCancelsNextStages": true,
+    "cupStoryLinked": true,
+    "windowSilentBeforeRainStory": true,
+    "wrongDrinkRejected": true,
+    "errors": []
+  }
+]

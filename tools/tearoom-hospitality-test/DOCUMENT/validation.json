@@ -1,0 +1,119 @@
+{
+  "checkedAtJST": "2026-12-14T00:31:31.882972+09:00",
+  "sourceFilesVerifiedUnchanged": 168,
+  "sourceChanged": [],
+  "engineTestsPassed": 18,
+  "browserResults": {
+    "browser-results.json": [
+      {
+        "test": "creator UI, visitor settings isolation, language, context, save/restore",
+        "pass": true
+      },
+      {
+        "test": "ja mobile right edge / public controls",
+        "pass": true
+      },
+      {
+        "test": "en mobile right edge / public controls",
+        "pass": true
+      }
+    ],
+    "flow-results.json": [
+      {
+        "lang": "ja",
+        "automaticServing": true,
+        "cupId": "MALT_CUP_001",
+        "drinkId": "MALT_DRINK_001",
+        "skipCancelsNextStages": true,
+        "cupStoryLinked": true,
+        "windowSilentBeforeRainStory": true,
+        "wrongDrinkRejected": true,
+        "errors": []
+      },
+      {
+        "lang": "en",
+        "automaticServing": true,
+        "cupId": "MALT_CUP_001",
+        "drinkId": "MALT_DRINK_001",
+        "skipCancelsNextStages": true,
+        "cupStoryLinked": true,
+        "windowSilentBeforeRainStory": true,
+        "wrongDrinkRejected": true,
+        "errors": []
+      }
+    ],
+    "safety-results.json": [
+      {
+        "lang": "ja",
+        "manualBellNoUnservedTea": true,
+        "externalContentCancelsChain": true,
+        "returningGreeting": true,
+        "errors": []
+      },
+      {
+        "lang": "en",
+        "manualBellNoUnservedTea": true,
+        "externalContentCancelsChain": true,
+        "returningGreeting": true,
+        "errors": []
+      }
+    ],
+    "pacing-results.json": [
+      {
+        "lang": "ja",
+        "greetingMs": 858,
+        "offerMs": 24105,
+        "cupProvidedMs": 30924,
+        "greetingImmediatelyFollowedByWork": true,
+        "gazeVaries": true,
+        "speechDuringWindowReturn": "walkReturn",
+        "bubbleFollowsActor": true,
+        "errors": []
+      },
+      {
+        "lang": "en",
+        "greetingMs": 1028,
+        "offerMs": 24408,
+        "cupProvidedMs": 31362,
+        "greetingImmediatelyFollowedByWork": true,
+        "gazeVaries": true,
+        "speechDuringWindowReturn": "walkReturn",
+        "bubbleFollowsActor": true,
+        "errors": []
+      }
+    ],
+    "returning-quiet-results.json": {
+      "firstVisit": false,
+      "provided": true,
+      "anyDialogue": false,
+      "speechEvents": 0,
+      "errors": []
+    },
+    "backroom-results.json": [
+      {
+        "lang": "ja",
+        "mobile": true,
+        "backroomAbsence": true,
+        "servedCupRemains": true,
+        "returnsToDishes": true,
+        "coffeePours": 2,
+        "errors": []
+      },
+      {
+        "lang": "en",
+        "mobile": false,
+        "backroomAbsence": true,
+        "servedCupRemains": true,
+        "returnsToDishes": true,
+        "coffeePours": 2,
+        "errors": []
+      }
+    ]
+  },
+  "cupDrinkPairs": 10,
+  "conditionalStoryUnits": 17,
+  "unmappedTeaTopicsExcluded": 19,
+  "physicalAndroidTest": "pending user review",
+  "liveForestWeatherConnection": "not connected; isolated TEST context controls",
+  "publicDeployment": "not performed"
+}

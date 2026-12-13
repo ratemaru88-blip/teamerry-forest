@@ -1,0 +1,27 @@
+.production-room>header,.production-room main>section.controls,.production-room main>section.panel,.production-room main>details,#placement{display:none!important}
+.production-room main{width:min(1440px,100%)}
+#roomToolbar{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;padding:10px;background:#20332d}
+#roomToolbar label{display:flex;align-items:center;gap:5px}#roomToolbar a{color:#f0dfad}#roomToolbar input[type=range]{width:85px}
+.production-room .scene-panel{margin-top:0}#scene [data-production-link]{pointer-events:auto!important;cursor:pointer}
+.production-room .tb-layer[data-layer-type="shape"]{background:transparent}
+#roomToolbar .room-title{font-size:17px;margin-right:12px}
+@media(max-width:768px){.production-room main{padding:0}.production-room .scene-panel{padding:0;border:0;border-radius:0}#roomToolbar{font-size:12px;gap:8px}#roomToolbar .room-title{width:100%;text-align:center}}
+
+/* Scene-first public presentation; controls open only on request. */
+.production-room main{padding:0}
+.production-room .scene-panel{padding:0;border:0;border-radius:0;background:transparent;margin:0}
+#roomToolbar{display:none;position:fixed;right:12px;bottom:58px;max-width:min(850px,calc(100vw - 24px));box-sizing:border-box;z-index:10001;border-radius:8px;box-shadow:0 4px 20px #0008}
+#roomToolbar[data-open="true"]{display:flex}
+#roomSettingsToggle{position:fixed;right:12px;bottom:12px;z-index:10002;width:34px;height:34px;padding:0;border-radius:50%;font-size:19px;opacity:.7;background:#20332dcc;color:#efe5cc}
+#roomSettingsToggle:hover,#roomSettingsToggle:focus-visible{opacity:1}
+
+/* 20261212 fixes: PC scene fills the viewport (contain) instead of capping at 1200px */
+@media(min-width:769px){
+  .production-room main{width:100%;height:100dvh;display:grid;place-items:center}
+  .production-room .scene-panel{width:100%;display:grid;place-items:center}
+  .production-room .camera{width:min(100vw,calc(100dvh*16/9));max-width:none}
+}
+@media(max-width:768px){
+  .production-room main{min-height:100dvh;display:grid;align-content:center}
+  .production-room .scene-panel{min-width:0}
+}
