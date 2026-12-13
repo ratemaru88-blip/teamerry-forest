@@ -148,5 +148,14 @@
   },
   "previousNativeName": "まろうどティールーム (23).tbalance",
   "previousNativeSHA256": "c382afeb74a37053a7a3fda805b3f631ce43f9801ba488ba7940a8d432a58fe7",
-  "nativeSource": "document/Native/TeaRoom_LINE_Link_20261213.tbalance"
+  "nativeSource": "document/Native/TeaRoom_LINE_Link_20261213.tbalance",
+  "hospitality": {
+    "release": "20261214-hospitality-01",
+    "basedOnTestCommit": "0f11536ce66ba6511d31b35bf133f297746077b0",
+    "previousPublicCommit": "6f71f6e0ad988ac1c68414f97fbde3a6814de225",
+    "publicEntry": "docs/tea_room.html",
+    "creatorControls": "tools/tearoom-hospitality-test",
+    "weatherSource": "clock plus optional forest-context event; no live weather feed",
+    "coffeeWorkMaxPerVisit": 2
+  }
 }

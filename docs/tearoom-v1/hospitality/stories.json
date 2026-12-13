@@ -1,0 +1,1779 @@
+{
+  "schema": "teamerry.hospitality.stories.v2",
+  "cups": {
+    "MALT_CUP_001": {
+      "cupId": "MALT_CUP_001",
+      "drinkId": "MALT_DRINK_001",
+      "displayName": {
+        "ja": "キャベツリーフ",
+        "en": "Cabbage leaf cup"
+      },
+      "drinkName": {
+        "ja": "カモミールティー",
+        "en": "Chamomile tea"
+      },
+      "service": {
+        "ja": [
+          "今日は葉っぱの器で、カモミールティーをどうぞ。"
+        ],
+        "en": [
+          "Today, I've brought you chamomile tea in a leaf-shaped cup."
+        ]
+      },
+      "description": {
+        "ja": [
+          "キャベツの葉をかたどったポルトガル風の陶器。葉脈の立体感が特徴です。"
+        ],
+        "en": [
+          "Portuguese-inspired ceramics shaped like cabbage leaves, with raised veins."
+        ]
+      },
+      "story": {
+        "ja": [
+          "この器、何の葉っぱに見えますか？",
+          "実はキャベツなんですよ。",
+          "ポルトガルには野菜や果物をかたどった面白い陶器があるんです。",
+          "森のティールームには、ぴったりの器でしょう？"
+        ],
+        "en": [
+          "Can you guess what kind of leaf this is?",
+          "It's actually a cabbage leaf.",
+          "Portugal has some delightful ceramics shaped like vegetables and fruit.",
+          "Quite fitting for a little tearoom in the forest, don't you think?"
+        ]
+      },
+      "closing": {
+        "ja": [
+          "森の葉っぱに囲まれて飲むお茶。モルトさんらしい器ですね。"
+        ],
+        "en": [
+          "Tea among the leaves. A very Malt-like choice."
+        ]
+      },
+      "serviceSequenceId": "MALT_CUP_001_SERVE",
+      "storySequenceId": "MALT_CUP_001_STORY",
+      "asset": "malt_cup_001.webp",
+      "offering": "normal",
+      "draft": true
+    },
+    "MALT_CUP_002": {
+      "cupId": "MALT_CUP_002",
+      "drinkId": "MALT_DRINK_002",
+      "displayName": {
+        "ja": "銀細工のコーヒー器",
+        "en": "Ornate metal coffee cup"
+      },
+      "drinkName": {
+        "ja": "トルココーヒー",
+        "en": "Turkish coffee"
+      },
+      "service": {
+        "ja": [
+          "今日はトルコのコーヒーを淹れてみました。"
+        ],
+        "en": [
+          "I've made some Turkish coffee today."
+        ]
+      },
+      "description": {
+        "ja": [
+          "小さな磁器を装飾的な金属ホルダーに収めたコーヒー器。"
+        ],
+        "en": [
+          "A small porcelain cup held in an ornamental metal holder."
+        ]
+      },
+      "story": {
+        "ja": [
+          "トルコのコーヒーは、細かく挽いた豆を煮出して作るんです。",
+          "飲み終わると、底にコーヒーの粉が残りましてね。",
+          "その模様で占いを楽しむ風習もあるそうですよ。",
+          "私は占うより、もう一杯淹れる方が得意ですけどね。"
+        ],
+        "en": [
+          "Turkish coffee is brewed using very finely ground beans.",
+          "When you finish, some grounds remain at the bottom.",
+          "There's even a tradition of reading fortunes in the patterns.",
+          "I'm rather better at brewing another cup than telling fortunes, though."
+        ]
+      },
+      "closing": {
+        "ja": [
+          "小さな一杯にも、遠い国の風景が詰まっていますね。"
+        ],
+        "en": [
+          "Even a little cup can hold a glimpse of a distant place."
+        ]
+      },
+      "serviceSequenceId": "MALT_CUP_002_SERVE",
+      "storySequenceId": "MALT_CUP_002_STORY",
+      "asset": "malt_cup_002.webp",
+      "offering": "normal",
+      "draft": true
+    },
+    "MALT_CUP_003": {
+      "cupId": "MALT_CUP_003",
+      "drinkId": "MALT_DRINK_003",
+      "displayName": {
+        "ja": "花柄の蓋付き磁器",
+        "en": "Lidded floral porcelain cup"
+      },
+      "drinkName": {
+        "ja": "ホットチョコレート",
+        "en": "Hot chocolate"
+      },
+      "service": {
+        "ja": [
+          "今日は少し華やかな器で、ホットチョコレートをどうぞ。"
+        ],
+        "en": [
+          "Today, some hot chocolate in a rather elegant cup."
+        ]
+      },
+      "description": {
+        "ja": [
+          "花絵と金彩、両側の取っ手、花のつまみが特徴の蓋付き磁器。"
+        ],
+        "en": [
+          "Lidded porcelain with floral decoration, gilding, two handles and a flower-shaped finial."
+        ]
+      },
+      "story": {
+        "ja": [
+          "この器には、取っ手が二つ付いているでしょう？",
+          "蓋には小さな花のつぼみも付いています。",
+          "昔のお茶の時間には、器を眺める楽しみもあったのでしょうね。",
+          "こういう器を見つけると、つい欲しくなってしまうんです。"
+        ],
+        "en": [
+          "Notice the two handles on this cup?",
+          "There's a little flower bud on the lid, too.",
+          "Perhaps admiring the china was part of the pleasure of teatime long ago.",
+          "When I find a cup like this, I can hardly resist it."
+        ]
+      },
+      "closing": {
+        "ja": [
+          "今日は少し華やかなひと休みですね。"
+        ],
+        "en": [
+          "A particularly elegant little break today."
+        ]
+      },
+      "serviceSequenceId": "MALT_CUP_003_SERVE",
+      "storySequenceId": "MALT_CUP_003_STORY",
+      "asset": "malt_cup_003.webp",
+      "offering": "normal",
+      "draft": true
+    },
+    "MALT_CUP_004": {
+      "cupId": "MALT_CUP_004",
+      "drinkId": "MALT_DRINK_004",
+      "displayName": {
+        "ja": "木彫りのククサ",
+        "en": "Wooden kuksa"
+      },
+      "drinkName": {
+        "ja": "ブラックコーヒー",
+        "en": "Black coffee"
+      },
+      "service": {
+        "ja": [
+          "今日は木の器でコーヒーをどうぞ。"
+        ],
+        "en": [
+          "Today, enjoy your coffee in a wooden cup."
+        ]
+      },
+      "description": {
+        "ja": [
+          "北欧の木彫りの器を参考にした、木目と革ひもが特徴のカップ。"
+        ],
+        "en": [
+          "A Nordic-inspired wooden cup with distinctive grain and a leather cord."
+        ]
+      },
+      "story": {
+        "ja": [
+          "この器はククサと呼ばれていましてね。",
+          "フィンランドでは、白樺のこぶを彫って作る伝統的な木の器があるんです。",
+          "森へ出かけるときにも持っていくそうですよ。",
+          "うちの森にもよく似合うと思いませんか？"
+        ],
+        "en": [
+          "This kind of cup is called a kuksa.",
+          "In Finland, traditional wooden cups can be carved from birch burls.",
+          "People take them along on trips into the forest, too.",
+          "It suits our forest rather well, don't you think?"
+        ]
+      },
+      "closing": {
+        "ja": [
+          "森歩きのお供にも似合いそうですね。"
+        ],
+        "en": [
+          "It looks like a lovely companion for a woodland walk."
+        ]
+      },
+      "serviceSequenceId": "MALT_CUP_004_SERVE",
+      "storySequenceId": "MALT_CUP_004_STORY",
+      "asset": "malt_cup_004.webp",
+      "offering": "normal",
+      "draft": true
+    },
+    "MALT_CUP_005": {
+      "cupId": "MALT_CUP_005",
+      "drinkId": "MALT_DRINK_005",
+      "displayName": {
+        "ja": "花模様の赤土陶器",
+        "en": "Floral earthenware mug"
+      },
+      "drinkName": {
+        "ja": "カフェ・デ・オジャ",
+        "en": "Café de olla"
+      },
+      "service": {
+        "ja": [
+          "今日はシナモンの香りがするコーヒーです。"
+        ],
+        "en": [
+          "Today's coffee has a lovely cinnamon aroma."
+        ]
+      },
+      "description": {
+        "ja": [
+          "丸い赤土色の器に素朴な花模様。シナモンを添えたコーヒー。"
+        ],
+        "en": [
+          "A rounded terracotta-colored mug with simple flowers and cinnamon coffee."
+        ]
+      },
+      "story": {
+        "ja": [
+          "メキシコにはカフェ・デ・オジャというコーヒーがありましてね。",
+          "シナモンやサトウキビから作る砂糖を使うんです。",
+          "いつものコーヒーとは、また違った香りでしょう？",
+          "寒い日には、こういう一杯もいいものです。"
+        ],
+        "en": [
+          "In Mexico, there's a coffee called café de olla.",
+          "It's made with cinnamon and sugar from sugarcane.",
+          "Quite a different aroma from your usual coffee, isn't it?",
+          "A cup like this is especially lovely on a cold day."
+        ]
+      },
+      "closing": {
+        "ja": [
+          "香りまで届いてきそうな一杯ですね。"
+        ],
+        "en": [
+          "You can almost smell its lovely aroma."
+        ]
+      },
+      "serviceSequenceId": "MALT_CUP_005_SERVE",
+      "storySequenceId": "MALT_CUP_005_STORY",
+      "asset": "malt_cup_005.webp",
+      "offering": "normal",
+      "draft": true
+    },
+    "MALT_CUP_006": {
+      "cupId": "MALT_CUP_006",
+      "drinkId": "MALT_DRINK_006",
+      "displayName": {
+        "ja": "フィン付きグラス",
+        "en": "Phin coffee glass"
+      },
+      "drinkName": {
+        "ja": "練乳入りコーヒー",
+        "en": "Condensed milk coffee"
+      },
+      "service": {
+        "ja": [
+          "ベトナムのコーヒーをどうぞ。"
+        ],
+        "en": [
+          "Here's some Vietnamese coffee."
+        ]
+      },
+      "description": {
+        "ja": [
+          "金属フィルターと、練乳とコーヒーの層が見えるグラス。"
+        ],
+        "en": [
+          "A metal filter above a glass showing layers of condensed milk and coffee."
+        ]
+      },
+      "story": {
+        "ja": [
+          "上に載っている金属の道具は、フィンというんです。",
+          "コーヒーを一滴ずつ、ゆっくり落としていきます。",
+          "グラスの底には甘い練乳が入っていますよ。",
+          "おいしいものを待つ時間も、悪くないでしょう？"
+        ],
+        "en": [
+          "The metal filter on top is called a phin.",
+          "It lets the coffee drip through slowly, drop by drop.",
+          "There's sweetened condensed milk at the bottom of the glass.",
+          "Waiting for something delicious isn't so bad, is it?"
+        ]
+      },
+      "closing": {
+        "ja": [
+          "待つ時間も、お茶の時間の一部なのですね。"
+        ],
+        "en": [
+          "Waiting is part of the pleasure, too."
+        ]
+      },
+      "serviceSequenceId": "MALT_CUP_006_SERVE",
+      "storySequenceId": "MALT_CUP_006_STORY",
+      "asset": "malt_cup_006.webp",
+      "offering": "normal",
+      "draft": true
+    },
+    "MALT_CUP_007": {
+      "cupId": "MALT_CUP_007",
+      "drinkId": "MALT_DRINK_007",
+      "displayName": {
+        "ja": "ひょうたんのマテ茶器",
+        "en": "Mate gourd"
+      },
+      "drinkName": {
+        "ja": "マテ茶",
+        "en": "Yerba mate"
+      },
+      "service": {
+        "ja": [
+          "今日は少し珍しいお茶をどうぞ。"
+        ],
+        "en": [
+          "Here's something a little different today."
+        ]
+      },
+      "description": {
+        "ja": [
+          "ひょうたん型の器と、茶葉をこす金属ストロー（ボンビージャ）。"
+        ],
+        "en": [
+          "A gourd-shaped vessel and a filtering metal straw called a bombilla."
+        ]
+      },
+      "story": {
+        "ja": [
+          "これはマテ茶という南米で親しまれている飲み物です。",
+          "伝統的には、ひょうたんを使った器で飲むこともあるんですよ。",
+          "この金属のストローには、茶葉をこす仕組みがあるんです。",
+          "器も飲み方も、国によって違うものですね。"
+        ],
+        "en": [
+          "This is yerba mate, a drink enjoyed in South America.",
+          "It's traditionally served in vessels made from gourds, among others.",
+          "This metal straw has a filter to keep the leaves out.",
+          "Cups and drinking customs vary so much from place to place."
+        ]
+      },
+      "closing": {
+        "ja": [
+          "いつもとは違う飲み方も、ちょっと楽しいですね。"
+        ],
+        "en": [
+          "A different way to enjoy a drink can be a little adventure."
+        ]
+      },
+      "serviceSequenceId": "MALT_CUP_007_SERVE",
+      "storySequenceId": "MALT_CUP_007_STORY",
+      "asset": "malt_cup_007.webp",
+      "offering": "normal",
+      "draft": true
+    },
+    "MALT_CUP_008": {
+      "cupId": "MALT_CUP_008",
+      "drinkId": "MALT_DRINK_008",
+      "displayName": {
+        "ja": "森の記憶の器",
+        "en": "Memory of the Forest"
+      },
+      "drinkName": {
+        "ja": "森の特製ブレンド茶",
+        "en": "Forest blend tea"
+      },
+      "service": {
+        "ja": [
+          "今日は、私のお気に入りの器をお出ししますね。"
+        ],
+        "en": [
+          "Today I'd like to bring out one of my favorite cups."
+        ]
+      },
+      "description": {
+        "ja": [
+          "木の幹のような造形と苔色の釉薬を持つ、森をテーマにした器。"
+        ],
+        "en": [
+          "A forest-themed mug with bark-like sculpting and moss-green glaze."
+        ]
+      },
+      "story": {
+        "ja": [
+          "この器には、森の木々を思わせる模様が入っています。",
+          "森を歩いていると、同じ木でも毎日少し違って見えるんですよ。",
+          "ここで過ごす時間も、そんなものかもしれませんね。",
+          "どうぞ、ごゆっくり。"
+        ],
+        "en": [
+          "The patterns on this cup remind me of the forest trees.",
+          "When I walk in the woods, even the same tree looks a little different each day.",
+          "Perhaps the time we spend here is much the same.",
+          "Please, make yourself comfortable."
+        ]
+      },
+      "closing": {
+        "ja": [
+          "モルトさんのお気に入り。今日はゆっくり過ごせそうですね。"
+        ],
+        "en": [
+          "One of Malt's favorites. A lovely day to linger."
+        ]
+      },
+      "serviceSequenceId": "MALT_CUP_008_SERVE",
+      "storySequenceId": "MALT_CUP_008_STORY",
+      "asset": "malt_cup_008.webp",
+      "offering": "special",
+      "draft": true
+    },
+    "MALT_CUP_009": {
+      "cupId": "MALT_CUP_009",
+      "drinkId": "MALT_DRINK_009",
+      "displayName": {
+        "ja": "星風の器",
+        "en": "Starlight Cup"
+      },
+      "drinkName": {
+        "ja": "星風ブレンドコーヒー",
+        "en": "Starlight blend coffee"
+      },
+      "service": {
+        "ja": [
+          "星空を思わせる器でしょう？"
+        ],
+        "en": [
+          "Doesn't this cup remind you of the night sky?"
+        ]
+      },
+      "description": {
+        "ja": [
+          "深い紺色の地に金色の月と星をあしらった器。"
+        ],
+        "en": [
+          "A deep blue mug decorated with a golden moon and stars."
+        ]
+      },
+      "story": {
+        "ja": [
+          "この器を眺めていると、星風テラスを思い出すんです。",
+          "静かな夜には、星を眺めながらコーヒーを飲みたくなりましてね。",
+          "今日は、そんな時間をおすそ分けです。"
+        ],
+        "en": [
+          "Looking at this cup reminds me of the Starlight Terrace.",
+          "On quiet nights, I like to sip coffee while watching the stars.",
+          "Today, I thought I'd share a little of that feeling with you."
+        ]
+      },
+      "closing": {
+        "ja": [
+          "星風テラスの静けさを、一杯のお茶の時間にも。"
+        ],
+        "en": [
+          "A little of the terrace's quiet magic in your cup."
+        ]
+      },
+      "serviceSequenceId": "MALT_CUP_009_SERVE",
+      "storySequenceId": "MALT_CUP_009_STORY",
+      "asset": "malt_cup_009.webp",
+      "offering": "special",
+      "draft": true
+    },
+    "MALT_CUP_010": {
+      "cupId": "MALT_CUP_010",
+      "drinkId": "MALT_DRINK_010",
+      "displayName": {
+        "ja": "侘び寂びの陶器",
+        "en": "Rustic ceramic cup"
+      },
+      "drinkName": {
+        "ja": "深煎りコーヒー",
+        "en": "Dark roast coffee"
+      },
+      "service": {
+        "ja": [
+          "今日は落ち着いた器で、深煎りのコーヒーをどうぞ。"
+        ],
+        "en": [
+          "Today, a dark roast in a quietly understated cup."
+        ]
+      },
+      "description": {
+        "ja": [
+          "渋い茶色の釉薬、縦筋模様と曲線の取っ手を持つ陶器。"
+        ],
+        "en": [
+          "Rustic ceramics with brown glaze, fluting and a curved handle."
+        ]
+      },
+      "story": {
+        "ja": [
+          "派手な模様はありませんが、いい色でしょう？",
+          "土の質感や、焼き上がったときの色合いも器の魅力なんです。",
+          "飾らないものほど、長く付き合えることもありますね。"
+        ],
+        "en": [
+          "It has no flashy patterns, but isn't the color lovely?",
+          "The texture of the clay and the colors from firing are part of its charm.",
+          "Sometimes the simplest things stay with us the longest."
+        ]
+      },
+      "closing": {
+        "ja": [
+          "飾らない器には、飽きのこない魅力がありますね。"
+        ],
+        "en": [
+          "An understated cup has a charm that lasts."
+        ]
+      },
+      "serviceSequenceId": "MALT_CUP_010_SERVE",
+      "storySequenceId": "MALT_CUP_010_STORY",
+      "asset": "malt_cup_010.webp",
+      "offering": "normal",
+      "draft": true
+    }
+  },
+  "greetings": {
+    "first": {
+      "ja": [
+        "いらっしゃいませ。"
+      ],
+      "en": [
+        "Welcome!"
+      ]
+    },
+    "returning": {
+      "ja": [
+        "またお会いできてうれしいです。どうぞ、ごゆっくり。"
+      ],
+      "en": [
+        "It's lovely to see you again. Please make yourself at home."
+      ]
+    }
+  },
+  "drinks": {
+    "MALT_DRINK_001": {
+      "id": "MALT_DRINK_001",
+      "name": {
+        "ja": "カモミールティー",
+        "en": "Chamomile tea"
+      },
+      "kind": "herbal"
+    },
+    "MALT_DRINK_002": {
+      "id": "MALT_DRINK_002",
+      "name": {
+        "ja": "トルココーヒー",
+        "en": "Turkish coffee"
+      },
+      "kind": "coffee"
+    },
+    "MALT_DRINK_003": {
+      "id": "MALT_DRINK_003",
+      "name": {
+        "ja": "ホットチョコレート",
+        "en": "Hot chocolate"
+      },
+      "kind": "cocoa"
+    },
+    "MALT_DRINK_004": {
+      "id": "MALT_DRINK_004",
+      "name": {
+        "ja": "ブラックコーヒー",
+        "en": "Black coffee"
+      },
+      "kind": "coffee"
+    },
+    "MALT_DRINK_005": {
+      "id": "MALT_DRINK_005",
+      "name": {
+        "ja": "カフェ・デ・オジャ",
+        "en": "Café de olla"
+      },
+      "kind": "coffee"
+    },
+    "MALT_DRINK_006": {
+      "id": "MALT_DRINK_006",
+      "name": {
+        "ja": "練乳入りコーヒー",
+        "en": "Condensed milk coffee"
+      },
+      "kind": "coffee"
+    },
+    "MALT_DRINK_007": {
+      "id": "MALT_DRINK_007",
+      "name": {
+        "ja": "マテ茶",
+        "en": "Yerba mate"
+      },
+      "kind": "mate"
+    },
+    "MALT_DRINK_008": {
+      "id": "MALT_DRINK_008",
+      "name": {
+        "ja": "森の特製ブレンド茶",
+        "en": "Forest blend tea"
+      },
+      "kind": "tea"
+    },
+    "MALT_DRINK_009": {
+      "id": "MALT_DRINK_009",
+      "name": {
+        "ja": "星風ブレンドコーヒー",
+        "en": "Starlight blend coffee"
+      },
+      "kind": "coffee"
+    },
+    "MALT_DRINK_010": {
+      "id": "MALT_DRINK_010",
+      "name": {
+        "ja": "深煎りコーヒー",
+        "en": "Dark roast coffee"
+      },
+      "kind": "coffee"
+    }
+  },
+  "menu": [
+    {
+      "cupId": "MALT_CUP_001",
+      "drinkId": "MALT_DRINK_001",
+      "serviceSequenceId": "MALT_CUP_001_SERVE"
+    },
+    {
+      "cupId": "MALT_CUP_002",
+      "drinkId": "MALT_DRINK_002",
+      "serviceSequenceId": "MALT_CUP_002_SERVE"
+    },
+    {
+      "cupId": "MALT_CUP_003",
+      "drinkId": "MALT_DRINK_003",
+      "serviceSequenceId": "MALT_CUP_003_SERVE"
+    },
+    {
+      "cupId": "MALT_CUP_004",
+      "drinkId": "MALT_DRINK_004",
+      "serviceSequenceId": "MALT_CUP_004_SERVE"
+    },
+    {
+      "cupId": "MALT_CUP_005",
+      "drinkId": "MALT_DRINK_005",
+      "serviceSequenceId": "MALT_CUP_005_SERVE"
+    },
+    {
+      "cupId": "MALT_CUP_006",
+      "drinkId": "MALT_DRINK_006",
+      "serviceSequenceId": "MALT_CUP_006_SERVE"
+    },
+    {
+      "cupId": "MALT_CUP_007",
+      "drinkId": "MALT_DRINK_007",
+      "serviceSequenceId": "MALT_CUP_007_SERVE"
+    },
+    {
+      "cupId": "MALT_CUP_008",
+      "drinkId": "MALT_DRINK_008",
+      "serviceSequenceId": "MALT_CUP_008_SERVE"
+    },
+    {
+      "cupId": "MALT_CUP_009",
+      "drinkId": "MALT_DRINK_009",
+      "serviceSequenceId": "MALT_CUP_009_SERVE"
+    },
+    {
+      "cupId": "MALT_CUP_010",
+      "drinkId": "MALT_DRINK_010",
+      "serviceSequenceId": "MALT_CUP_010_SERVE"
+    }
+  ],
+  "endings": [
+    {
+      "id": "RETURN_WORK_01",
+      "lines": {
+        "ja": [
+          "ついつい話し込んでしまいました。さて、少し仕事に戻りますね。"
+        ],
+        "en": [
+          "I've quite lost myself in conversation. Time to get back to my work."
+        ]
+      }
+    },
+    {
+      "id": "RETURN_WORK_02",
+      "lines": {
+        "ja": [
+          "お付き合いくださって、ありがとうございます。どうぞ、そのままごゆっくり。"
+        ],
+        "en": [
+          "Thank you for listening. Please take your time and enjoy the quiet."
+        ]
+      }
+    }
+  ],
+  "units": [
+    {
+      "id": "MALT_SUN_004",
+      "label": "木漏れ日",
+      "kind": "context",
+      "enabled": true,
+      "draft": true,
+      "cooldownMs": 1800000,
+      "when": {
+        "environment": {
+          "weather": [
+            "sunny"
+          ],
+          "timeOfDay": [
+            "morning",
+            "day",
+            "evening"
+          ]
+        },
+        "minStayMs": 30000
+      },
+      "steps": [
+        {
+          "type": "lookWindow"
+        },
+        {
+          "type": "wait",
+          "duration": [
+            1200,
+            2200
+          ]
+        },
+        {
+          "type": "speech",
+          "lines": {
+            "ja": [
+              "今日は木漏れ日がきれいですね。"
+            ],
+            "en": [
+              "The sunlight through the leaves is lovely today."
+            ]
+          }
+        },
+        {
+          "type": "returnToWork"
+        }
+      ]
+    },
+    {
+      "id": "MALT_RAIN_003",
+      "label": "雨音",
+      "kind": "context",
+      "enabled": true,
+      "draft": true,
+      "cooldownMs": 1800000,
+      "when": {
+        "environment": {
+          "weather": [
+            "rain"
+          ]
+        },
+        "minStayMs": 30000
+      },
+      "steps": [
+        {
+          "type": "lookWindow"
+        },
+        {
+          "type": "wait",
+          "duration": [
+            1200,
+            2200
+          ]
+        },
+        {
+          "type": "speech",
+          "lines": {
+            "ja": [
+              "雨音というのも、なかなかいい音楽ですね。"
+            ],
+            "en": [
+              "The sound of rain makes rather lovely music."
+            ]
+          }
+        },
+        {
+          "type": "returnToWork"
+        }
+      ]
+    },
+    {
+      "id": "MALT_SNOW_004",
+      "label": "降雪",
+      "kind": "context",
+      "enabled": true,
+      "draft": true,
+      "cooldownMs": 1800000,
+      "when": {
+        "environment": {
+          "weather": [
+            "snow"
+          ]
+        },
+        "minStayMs": 30000
+      },
+      "steps": [
+        {
+          "type": "lookWindow"
+        },
+        {
+          "type": "wait",
+          "duration": [
+            1200,
+            2200
+          ]
+        },
+        {
+          "type": "speech",
+          "lines": {
+            "ja": [
+              "雪の日は不思議と森が静かになるんですよ。"
+            ],
+            "en": [
+              "The forest grows strangely quiet when it snows."
+            ]
+          }
+        },
+        {
+          "type": "returnToWork"
+        }
+      ]
+    },
+    {
+      "id": "SNOW_ON_GROUND",
+      "label": "積もった雪",
+      "kind": "context",
+      "enabled": true,
+      "draft": true,
+      "cooldownMs": 1800000,
+      "when": {
+        "environment": {
+          "snow": [
+            "light",
+            "deep"
+          ]
+        },
+        "minStayMs": 30000
+      },
+      "steps": [
+        {
+          "type": "lookWindow"
+        },
+        {
+          "type": "wait",
+          "duration": [
+            1200,
+            2200
+          ]
+        },
+        {
+          "type": "speech",
+          "lines": {
+            "ja": [
+              "森もすっかり雪化粧です。"
+            ],
+            "en": [
+              "The forest is all dressed in white."
+            ]
+          }
+        },
+        {
+          "type": "returnToWork"
+        }
+      ]
+    },
+    {
+      "id": "NIGHT_QUIET",
+      "label": "夜の静けさ",
+      "kind": "context",
+      "enabled": true,
+      "draft": true,
+      "cooldownMs": 1800000,
+      "when": {
+        "environment": {
+          "timeOfDay": [
+            "night"
+          ]
+        },
+        "minStayMs": 60000
+      },
+      "steps": [
+        {
+          "type": "lookWindow"
+        },
+        {
+          "type": "wait",
+          "duration": [
+            1200,
+            2200
+          ]
+        },
+        {
+          "type": "speech",
+          "lines": {
+            "ja": [
+              "夜の森は静かですね。私も、この時間が好きなんです。"
+            ],
+            "en": [
+              "The forest is quiet at night. I'm rather fond of this hour."
+            ]
+          }
+        },
+        {
+          "type": "returnToWork"
+        }
+      ]
+    },
+    {
+      "id": "MORNING_LIGHT",
+      "label": "朝の光",
+      "kind": "context",
+      "enabled": true,
+      "draft": true,
+      "cooldownMs": 1800000,
+      "when": {
+        "environment": {
+          "timeOfDay": [
+            "morning"
+          ]
+        },
+        "minStayMs": 60000
+      },
+      "steps": [
+        {
+          "type": "lookWindow"
+        },
+        {
+          "type": "wait",
+          "duration": [
+            1200,
+            2200
+          ]
+        },
+        {
+          "type": "speech",
+          "lines": {
+            "ja": [
+              "森の朝は、少しずつ目が覚めていくようですね。"
+            ],
+            "en": [
+              "The forest seems to wake up little by little in the morning."
+            ]
+          }
+        },
+        {
+          "type": "returnToWork"
+        }
+      ]
+    },
+    {
+      "id": "EVENING_REST",
+      "label": "夕暮れ",
+      "kind": "context",
+      "enabled": true,
+      "draft": true,
+      "cooldownMs": 1800000,
+      "when": {
+        "environment": {
+          "timeOfDay": [
+            "evening"
+          ]
+        },
+        "minStayMs": 60000
+      },
+      "steps": [
+        {
+          "type": "lookWindow"
+        },
+        {
+          "type": "wait",
+          "duration": [
+            1200,
+            2200
+          ]
+        },
+        {
+          "type": "speech",
+          "lines": {
+            "ja": [
+              "少しずつ夕暮れの時間ですね。ここでは、どうぞ急がずに。"
+            ],
+            "en": [
+              "Evening is drawing in. There's no need to hurry here."
+            ]
+          }
+        },
+        {
+          "type": "returnToWork"
+        }
+      ]
+    },
+    {
+      "id": "SEASON_SPRING",
+      "label": "春の気配",
+      "kind": "context",
+      "enabled": true,
+      "draft": true,
+      "cooldownMs": 1800000,
+      "when": {
+        "environment": {
+          "season": [
+            "spring"
+          ]
+        },
+        "minStayMs": 180000
+      },
+      "steps": [
+        {
+          "type": "wait",
+          "duration": [
+            1200,
+            2200
+          ]
+        },
+        {
+          "type": "speech",
+          "lines": {
+            "ja": [
+              "春になると、森を歩く楽しみが増えますね。"
+            ],
+            "en": [
+              "Spring brings more little reasons to walk through the forest."
+            ]
+          }
+        },
+        {
+          "type": "returnToWork"
+        }
+      ]
+    },
+    {
+      "id": "SEASON_SUMMER",
+      "label": "夏のひと休み",
+      "kind": "context",
+      "enabled": true,
+      "draft": true,
+      "cooldownMs": 1800000,
+      "when": {
+        "environment": {
+          "season": [
+            "summer"
+          ]
+        },
+        "minStayMs": 180000
+      },
+      "steps": [
+        {
+          "type": "wait",
+          "duration": [
+            1200,
+            2200
+          ]
+        },
+        {
+          "type": "speech",
+          "lines": {
+            "ja": [
+              "夏の森から戻ったら、ここでひと休みしていってください。"
+            ],
+            "en": [
+              "After a summer walk in the forest, you are welcome to rest here."
+            ]
+          }
+        },
+        {
+          "type": "returnToWork"
+        }
+      ]
+    },
+    {
+      "id": "SEASON_AUTUMN",
+      "label": "秋の森",
+      "kind": "context",
+      "enabled": true,
+      "draft": true,
+      "cooldownMs": 1800000,
+      "when": {
+        "environment": {
+          "season": [
+            "autumn"
+          ]
+        },
+        "minStayMs": 180000
+      },
+      "steps": [
+        {
+          "type": "wait",
+          "duration": [
+            1200,
+            2200
+          ]
+        },
+        {
+          "type": "speech",
+          "lines": {
+            "ja": [
+              "秋の森には、つい足を止めたくなる景色がありますね。"
+            ],
+            "en": [
+              "Autumn has a way of making me stop and look around the forest."
+            ]
+          }
+        },
+        {
+          "type": "returnToWork"
+        }
+      ]
+    },
+    {
+      "id": "SEASON_WINTER",
+      "label": "冬の静けさ",
+      "kind": "context",
+      "enabled": true,
+      "draft": true,
+      "cooldownMs": 1800000,
+      "when": {
+        "environment": {
+          "season": [
+            "winter"
+          ]
+        },
+        "minStayMs": 180000
+      },
+      "steps": [
+        {
+          "type": "wait",
+          "duration": [
+            1200,
+            2200
+          ]
+        },
+        {
+          "type": "speech",
+          "lines": {
+            "ja": [
+              "冬は、店の中でゆっくり過ごす時間もいいものですね。"
+            ],
+            "en": [
+              "Winter is a lovely time to linger in the warmth of the tearoom."
+            ]
+          }
+        },
+        {
+          "type": "returnToWork"
+        }
+      ]
+    },
+    {
+      "id": "MALT_TEA_011",
+      "label": "カモミールの小話",
+      "kind": "drink",
+      "enabled": true,
+      "draft": true,
+      "cooldownMs": 1800000,
+      "when": {
+        "provided": true,
+        "drinkIds": [
+          "MALT_DRINK_001"
+        ],
+        "minStayMs": 20000
+      },
+      "steps": [
+        {
+          "type": "wait",
+          "duration": [
+            1200,
+            2200
+          ]
+        },
+        {
+          "type": "speech",
+          "lines": {
+            "ja": [
+              "小さな白い花から、こんな香りがするんですよ。",
+              "カモミールの名前には、ギリシャ語で「大地のリンゴ」という意味があるそうです。",
+              "なるほど、少しリンゴに似た香りでしょう？"
+            ],
+            "en": [
+              "Such a lovely scent from tiny white flowers.",
+              "Chamomile gets its name from Greek words meaning ground apple.",
+              "It does smell a little like apples, doesn’t it?"
+            ]
+          }
+        },
+        {
+          "type": "returnToWork"
+        }
+      ]
+    },
+    {
+      "id": "MALT_TEA_OTHER_001",
+      "label": "淹れ方の小話",
+      "kind": "drink",
+      "enabled": true,
+      "draft": true,
+      "cooldownMs": 1800000,
+      "when": {
+        "provided": true,
+        "drinkIds": [
+          "MALT_DRINK_008"
+        ],
+        "minStayMs": 20000
+      },
+      "steps": [
+        {
+          "type": "wait",
+          "duration": [
+            1200,
+            2200
+          ]
+        },
+        {
+          "type": "speech",
+          "lines": {
+            "ja": [
+              "お茶というのは面白いですね。",
+              "同じ茶葉でも、淹れ方ひとつで違う表情を見せてくれます。"
+            ],
+            "en": [
+              "Tea is fascinating.",
+              "The same leaves can taste quite different depending on how you brew them."
+            ]
+          }
+        },
+        {
+          "type": "returnToWork"
+        }
+      ]
+    },
+    {
+      "id": "MALT_FOREST_001",
+      "label": "森の住人の小話",
+      "kind": "forest",
+      "enabled": true,
+      "draft": true,
+      "cooldownMs": 1800000,
+      "when": {
+        "minStayMs": 180000
+      },
+      "steps": [
+        {
+          "type": "wait",
+          "duration": [
+            1200,
+            2200
+          ]
+        },
+        {
+          "type": "speech",
+          "lines": {
+            "ja": [
+              "アコさんがね、どんぐりを大事そうに抱えて歩いていましたよ。",
+              "……何に使うんでしょうねぇ。"
+            ],
+            "en": [
+              "I saw Aco carrying an acorn ever so carefully.",
+              "I wonder what it’s for."
+            ]
+          }
+        },
+        {
+          "type": "returnToWork"
+        }
+      ]
+    },
+    {
+      "id": "MALT_FOREST_006",
+      "label": "森の住人の小話",
+      "kind": "forest",
+      "enabled": true,
+      "draft": true,
+      "cooldownMs": 1800000,
+      "when": {
+        "minStayMs": 180000
+      },
+      "steps": [
+        {
+          "type": "wait",
+          "duration": [
+            1200,
+            2200
+          ]
+        },
+        {
+          "type": "speech",
+          "lines": {
+            "ja": [
+              "エルダーさんとお茶を飲んでいると、つい昔のお話に聞き入ってしまいましてね。"
+            ],
+            "en": [
+              "When I share tea with Elder, I get lost in the old stories."
+            ]
+          }
+        },
+        {
+          "type": "returnToWork"
+        }
+      ]
+    },
+    {
+      "id": "MALT_FOREST_007",
+      "label": "森の住人の小話",
+      "kind": "forest",
+      "enabled": true,
+      "draft": true,
+      "cooldownMs": 1800000,
+      "when": {
+        "minStayMs": 180000
+      },
+      "steps": [
+        {
+          "type": "wait",
+          "duration": [
+            1200,
+            2200
+          ]
+        },
+        {
+          "type": "speech",
+          "lines": {
+            "ja": [
+              "この森の昔のことでしたら、エルダーさんに聞いてみると面白いですよ。"
+            ],
+            "en": [
+              "If you’re curious about the forest long ago, Elder has some lovely stories."
+            ]
+          }
+        },
+        {
+          "type": "returnToWork"
+        }
+      ]
+    },
+    {
+      "id": "GUEST_QUIET",
+      "label": "呼び出し時のひとこと",
+      "kind": "guest",
+      "manualOnly": true,
+      "enabled": true,
+      "when": {},
+      "steps": [
+        {
+          "type": "speech",
+          "lines": {
+            "ja": [
+              "どうぞ、ごゆっくり。私はここで仕事をしておりますので。"
+            ],
+            "en": [
+              "Please make yourself comfortable. I'll be working just here."
+            ]
+          }
+        },
+        {
+          "type": "motion",
+          "motion": "idle_wipe"
+        }
+      ]
+    }
+  ],
+  "unmappedTeaTopics": [
+    {
+      "id": "MALT_TEA_001",
+      "enabled": false,
+      "reason": "対応するお茶の提供メニュー未登録。自動・強制とも再生禁止。",
+      "lines": {
+        "ja": [
+          "この紅茶、少し柑橘の香りがするでしょう？",
+          "ベルガモットという果物の香りをつけた紅茶なんです。",
+          "私は、カップに顔を近づけたときの香りが好きでしてね。"
+        ],
+        "en": [
+          "Can you smell a hint of citrus?",
+          "This tea is scented with bergamot.",
+          "I love that fragrance as I lift the cup."
+        ]
+      }
+    },
+    {
+      "id": "MALT_TEA_002",
+      "enabled": false,
+      "reason": "対応するお茶の提供メニュー未登録。自動・強制とも再生禁止。",
+      "lines": {
+        "ja": [
+          "こちらはダージリン。",
+          "紅茶のシャンパンなんて呼ばれることもあるんですよ。",
+          "いい茶葉は、マスカットのような香りがするんです。",
+          "まずは何も入れずに、どうぞ。"
+        ],
+        "en": [
+          "This is Darjeeling, sometimes called the champagne of teas.",
+          "Some fine Darjeelings have a muscat grape aroma.",
+          "Try it plain first, if you like."
+        ]
+      }
+    },
+    {
+      "id": "MALT_TEA_003",
+      "enabled": false,
+      "reason": "対応するお茶の提供メニュー未登録。自動・強制とも再生禁止。",
+      "lines": {
+        "ja": [
+          "今日は少し濃いめの紅茶を淹れてみました。",
+          "アッサムという紅茶でしてね。",
+          "ミルクを入れても、しっかりお茶の味が残るんです。",
+          "寒い日には、これがいいんですよ。"
+        ],
+        "en": [
+          "I’ve brewed something a little stronger today.",
+          "Assam has a rich flavor that holds up well to milk.",
+          "Lovely on a cold day."
+        ]
+      }
+    },
+    {
+      "id": "MALT_TEA_004",
+      "enabled": false,
+      "reason": "対応するお茶の提供メニュー未登録。自動・強制とも再生禁止。",
+      "lines": {
+        "ja": [
+          "この紅茶は、少し変わった香りがするんです。",
+          "ウバというスリランカのお茶で、ものによってはミントのような香りもするんですよ。",
+          "お茶の香りというのは、奥が深いものですね。"
+        ],
+        "en": [
+          "This tea has an unusual fragrance.",
+          "Some Uva teas from Sri Lanka have a mint-like note.",
+          "Tea has so many secrets, doesn’t it?"
+        ]
+      }
+    },
+    {
+      "id": "MALT_TEA_005",
+      "enabled": false,
+      "reason": "対応するお茶の提供メニュー未登録。自動・強制とも再生禁止。",
+      "lines": {
+        "ja": [
+          "何を飲もうか迷ったときは、私はこの紅茶を選ぶことがありましてね。",
+          "ディンブラという、スリランカのお茶です。",
+          "香りも味も、うまくまとまっているんですよ。"
+        ],
+        "en": [
+          "When I can’t decide, I sometimes reach for this tea.",
+          "It’s Dimbula, from Sri Lanka.",
+          "The flavor and aroma are nicely balanced."
+        ]
+      }
+    },
+    {
+      "id": "MALT_TEA_006",
+      "enabled": false,
+      "reason": "対応するお茶の提供メニュー未登録。自動・強制とも再生禁止。",
+      "lines": {
+        "ja": [
+          "今日は中国の紅茶をお淹れしました。",
+          "キームンといいましてね。",
+          "ほのかに煙を思わせる香りがするものもあるんです。",
+          "ゆっくり味わいたくなる紅茶ですよ。"
+        ],
+        "en": [
+          "Today I’ve brewed a Chinese black tea.",
+          "It’s called Keemun. Some have a delicate smoky note.",
+          "A tea to savor slowly."
+        ]
+      }
+    },
+    {
+      "id": "MALT_TEA_007",
+      "enabled": false,
+      "reason": "対応するお茶の提供メニュー未登録。自動・強制とも再生禁止。",
+      "lines": {
+        "ja": [
+          "おや、焚き火のような香りがしますか？",
+          "これはラプサンスーチョン。",
+          "昔ながらの製法では、松の木の煙で茶葉に香りをつけるんです。",
+          "森の焚き火を思い出す紅茶でしょう？"
+        ],
+        "en": [
+          "Does it remind you of a campfire?",
+          "Traditional Lapsang Souchong is scented with pine smoke.",
+          "Rather like a fire in the forest, isn’t it?"
+        ]
+      }
+    },
+    {
+      "id": "MALT_TEA_008",
+      "enabled": false,
+      "reason": "対応するお茶の提供メニュー未登録。自動・強制とも再生禁止。",
+      "lines": {
+        "ja": [
+          "朝食に合わせる紅茶というのもありましてね。",
+          "イングリッシュブレックファストといって、しっかりした味わいの茶葉をブレンドするんです。",
+          "トーストでも焼きたくなりますね。"
+        ],
+        "en": [
+          "Some teas are made to go with breakfast.",
+          "English Breakfast is a blend with a full, hearty flavor.",
+          "Makes me want a slice of toast."
+        ]
+      }
+    },
+    {
+      "id": "MALT_TEA_009",
+      "enabled": false,
+      "reason": "対応するお茶の提供メニュー未登録。自動・強制とも再生禁止。",
+      "lines": {
+        "ja": [
+          "セイロンというのは、スリランカの昔の名前なんですよ。",
+          "国の名前は変わりましたが、紅茶には今もその名前が残っているんです。",
+          "名前にも歴史があるものですね。"
+        ],
+        "en": [
+          "Ceylon is the former name of Sri Lanka.",
+          "The country’s name changed, but the tea kept its old name.",
+          "Even names have stories."
+        ]
+      }
+    },
+    {
+      "id": "MALT_TEA_010",
+      "enabled": false,
+      "reason": "対応するお茶の提供メニュー未登録。自動・強制とも再生禁止。",
+      "lines": {
+        "ja": [
+          "今日はリンゴの香りの紅茶をどうぞ。",
+          "乾燥させたリンゴの果肉を、茶葉に混ぜたものもあるんですよ。",
+          "お茶と果物というのも、なかなかいい組み合わせですね。"
+        ],
+        "en": [
+          "Here is some apple-scented tea today.",
+          "Some blends contain pieces of dried apple.",
+          "Fruit and tea make a lovely pair."
+        ]
+      }
+    },
+    {
+      "id": "MALT_TEA_012",
+      "enabled": false,
+      "reason": "対応するお茶の提供メニュー未登録。自動・強制とも再生禁止。",
+      "lines": {
+        "ja": [
+          "今日はラベンダーのお茶をどうぞ。",
+          "香りを楽しむだけでなく、飲用の花を使ってお茶にもできるんですよ。",
+          "私は少し控えめに淹れるのが好きでしてね。"
+        ],
+        "en": [
+          "Try some lavender tea today.",
+          "The edible flowers make a fragrant infusion.",
+          "I prefer to brew it rather lightly."
+        ]
+      }
+    },
+    {
+      "id": "MALT_TEA_013",
+      "enabled": false,
+      "reason": "対応するお茶の提供メニュー未登録。自動・強制とも再生禁止。",
+      "lines": {
+        "ja": [
+          "温かいお茶なのに、口の中が少し涼しく感じるでしょう？",
+          "ペパーミントという葉を使っているんです。",
+          "なんとも不思議なお茶ですね。"
+        ],
+        "en": [
+          "It’s warm, yet it feels cool in your mouth, doesn’t it?",
+          "That’s peppermint leaves at work.",
+          "A curious little tea."
+        ]
+      }
+    },
+    {
+      "id": "MALT_TEA_014",
+      "enabled": false,
+      "reason": "対応するお茶の提供メニュー未登録。自動・強制とも再生禁止。",
+      "lines": {
+        "ja": [
+          "レモンを入れたような香りがしますか？",
+          "実はレモンではなく、レモンバームという葉っぱなんです。",
+          "森には面白い植物がたくさんありますね。"
+        ],
+        "en": [
+          "Can you smell lemon?",
+          "There is no lemon in this one, just lemon balm leaves.",
+          "The forest has so many curious plants."
+        ]
+      }
+    },
+    {
+      "id": "MALT_TEA_015",
+      "enabled": false,
+      "reason": "対応するお茶の提供メニュー未登録。自動・強制とも再生禁止。",
+      "lines": {
+        "ja": [
+          "バラというと、皆さん花を思い浮かべますよね。",
+          "でも、花が咲いたあとにできる実も、お茶に使えるんですよ。",
+          "今日はそのローズヒップのお茶です。"
+        ],
+        "en": [
+          "Roses usually make us think of flowers.",
+          "But the fruit that forms afterward can be brewed into tea.",
+          "That’s rosehip tea, which we’re having today."
+        ]
+      }
+    },
+    {
+      "id": "MALT_TEA_016",
+      "enabled": false,
+      "reason": "対応するお茶の提供メニュー未登録。自動・強制とも再生禁止。",
+      "lines": {
+        "ja": [
+          "きれいな赤色でしょう？",
+          "ハイビスカスのお茶には、ローゼルという植物が使われているんですよ。",
+          "白いカップに入れると、この色がよく映えるんです。"
+        ],
+        "en": [
+          "Such a beautiful red, isn’t it?",
+          "Hibiscus tea is made from a plant called roselle.",
+          "The color looks especially lovely in a white cup."
+        ]
+      }
+    },
+    {
+      "id": "MALT_TEA_017",
+      "enabled": false,
+      "reason": "対応するお茶の提供メニュー未登録。自動・強制とも再生禁止。",
+      "lines": {
+        "ja": [
+          "こちらは、ずいぶん遠いところから来たお茶なんです。",
+          "南アフリカの植物でしてね。",
+          "ルイボスという名前は、赤い茂みという意味だそうです。",
+          "一杯のお茶で、ちょっと旅をした気分になりますね。"
+        ],
+        "en": [
+          "This tea has traveled a long way.",
+          "It’s from South Africa. Rooibos means red bush.",
+          "A little journey in a single cup."
+        ]
+      }
+    },
+    {
+      "id": "MALT_TEA_018",
+      "enabled": false,
+      "reason": "対応するお茶の提供メニュー未登録。自動・強制とも再生禁止。",
+      "lines": {
+        "ja": [
+          "このお茶、もともとは細長い草の葉なんですよ。",
+          "レモングラスといいまして、名前のとおりレモンのような香りがするんです。",
+          "見た目からは、ちょっと想像できませんね。"
+        ],
+        "en": [
+          "This tea comes from long, slender blades of grass.",
+          "It’s lemongrass, and it smells just as its name suggests.",
+          "You wouldn’t guess it from the look of it."
+        ]
+      }
+    },
+    {
+      "id": "MALT_TEA_019",
+      "enabled": false,
+      "reason": "対応するお茶の提供メニュー未登録。自動・強制とも再生禁止。",
+      "lines": {
+        "ja": [
+          "今日はニワトコの花のお茶です。",
+          "エルダーフラワーと呼ばれる、小さな花を使ったお茶なんですよ。",
+          "エルダーさんのことを思い出しますね。"
+        ],
+        "en": [
+          "Today we have elderflower tea.",
+          "It’s made from the little blossoms of the elder tree.",
+          "It reminds me of Elder."
+        ]
+      }
+    },
+    {
+      "id": "MALT_TEA_020",
+      "enabled": false,
+      "reason": "対応するお茶の提供メニュー未登録。自動・強制とも再生禁止。",
+      "lines": {
+        "ja": [
+          "こちらはリンデンフラワー。",
+          "西洋ボダイジュの花のお茶です。",
+          "草花だけでなく、木に咲く花からもお茶ができるんですよ。",
+          "森は、私にとって宝物のような場所です。"
+        ],
+        "en": [
+          "This is linden blossom tea.",
+          "Even the flowers of trees can make a lovely infusion.",
+          "The forest is a treasure to me."
+        ]
+      }
+    }
+  ],
+  "greetingVariants": {
+    "returning": [
+      {
+        "id": "RETURNING_01",
+        "lines": {
+          "ja": [
+            "またお会いできてうれしいです。どうぞ、ごゆっくり。"
+          ],
+          "en": [
+            "It's lovely to see you again. Please make yourself at home."
+          ]
+        }
+      },
+      {
+        "id": "RETURNING_02",
+        "lines": {
+          "ja": [
+            "おかえりなさい。どうぞ、お好きなだけゆっくりしていってください。"
+          ],
+          "en": [
+            "Welcome back. Please make yourself at home and take your time."
+          ]
+        }
+      }
+    ]
+  },
+  "offers": {
+    "tea": {
+      "ja": [
+        "ああ、そうだ。お茶でもどうぞ。"
+      ],
+      "en": [
+        "Oh, of course. Let me bring you some tea."
+      ]
+    },
+    "coffee": {
+      "ja": [
+        "ああ、そうだ。コーヒーでもどうぞ。"
+      ],
+      "en": [
+        "Oh, of course. Let me bring you a coffee."
+      ]
+    },
+    "cocoa": {
+      "ja": [
+        "ああ、そうだ。温かいチョコレートでもどうぞ。"
+      ],
+      "en": [
+        "Oh, of course. Let me bring you a hot chocolate."
+      ]
+    }
+  }
+}

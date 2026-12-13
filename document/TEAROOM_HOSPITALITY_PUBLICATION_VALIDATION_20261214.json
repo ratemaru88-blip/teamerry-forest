@@ -1,0 +1,75 @@
+{
+  "release": "20261214-hospitality-01",
+  "stage": "pre-publication",
+  "testSourceCommit": "0f11536ce66ba6511d31b35bf133f297746077b0",
+  "rollbackPublicCommit": "6f71f6e0ad988ac1c68414f97fbde3a6814de225",
+  "urlPath": "/teamerry-forest/tea_room.html",
+  "pageChecks": [
+    {
+      "lang": "ja",
+      "width": 375,
+      "automaticServeAtMs": 31402,
+      "cupId": "MALT_CUP_007",
+      "drinkId": "MALT_DRINK_007",
+      "geometry": {
+        "width": 375,
+        "max": 375
+      },
+      "books": "PASS",
+      "publicSettings": "PASS",
+      "errors": []
+    },
+    {
+      "lang": "en",
+      "width": 390,
+      "automaticServeAtMs": 31612,
+      "cupId": "MALT_CUP_002",
+      "drinkId": "MALT_DRINK_002",
+      "geometry": {
+        "width": 390,
+        "max": 390
+      },
+      "books": "PASS",
+      "publicSettings": "PASS",
+      "errors": []
+    },
+    {
+      "lang": "ja",
+      "width": 1366,
+      "desktop": true,
+      "geometry": {
+        "width": 1365,
+        "max": 0
+      },
+      "books": "PASS",
+      "publicSettings": "PASS",
+      "errors": []
+    },
+    {
+      "lang": "en",
+      "width": 1366,
+      "desktop": true,
+      "geometry": {
+        "width": 1365,
+        "max": 0
+      },
+      "books": "PASS",
+      "publicSettings": "PASS",
+      "errors": []
+    }
+  ],
+  "bellChecks": [
+    {
+      "lang": "ja",
+      "door": 0,
+      "call": 1
+    },
+    {
+      "lang": "en",
+      "door": 0,
+      "call": 1
+    }
+  ],
+  "creatorUIVisible": false,
+  "testSourceModified": false
+}
