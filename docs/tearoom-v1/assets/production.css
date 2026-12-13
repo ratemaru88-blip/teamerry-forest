@@ -23,4 +23,5 @@
 }
 @media(max-width:768px){
   .production-room main{min-height:100dvh;display:grid;align-content:center}
+  .production-room .scene-panel{min-width:0}
 }
