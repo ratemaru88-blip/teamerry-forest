@@ -3705,7 +3705,7 @@
         "id": "lyr_d51617af5c974f71",
         "visible": true,
         "locked": false,
-        "link": "https://ratemaru88.wixsite.com/teamerry/%E3%83%97%E3%83%A9%E3%82%A4%E3%83%90%E3%82%B7%E3%83%BC%E3%83%9D%E3%83%AA%E3%82%B7%E3%83%BC",
+        "link": "https://ratemaru88-blip.github.io/teamerry-forest/omikuji.html",
         "hitArea": {
           "enabled": true,
           "visible": true,
@@ -3746,7 +3746,7 @@
         },
         "clickAction": {
           "type": "external",
-          "target": "https://ratemaru88.wixsite.com/teamerry/%E3%83%97%E3%83%A9%E3%82%A4%E3%83%90%E3%82%B7%E3%83%BC%E3%83%9D%E3%83%AA%E3%82%B7%E3%83%BC"
+          "target": "https://ratemaru88-blip.github.io/teamerry-forest/omikuji.html"
         },
         "desktop": {
           "x": 810,
@@ -3933,7 +3933,7 @@
         "id": "lyr_1ffdae16fdf24b46",
         "visible": true,
         "locked": false,
-        "link": "https://ratemaru88.wixsite.com/teamerry/%E3%83%86%E3%82%B9%E3%83%88",
+        "link": "https://ratemaru88-blip.github.io/teamerry-forest/kids-fortune-cookie/?entrance=1",
         "hitArea": {
           "enabled": true,
           "visible": true,
@@ -3974,7 +3974,7 @@
         },
         "clickAction": {
           "type": "external",
-          "target": "https://ratemaru88.wixsite.com/teamerry/%E3%83%86%E3%82%B9%E3%83%88"
+          "target": "https://ratemaru88-blip.github.io/teamerry-forest/kids-fortune-cookie/?entrance=1"
         },
         "desktop": {
           "x": 810,
@@ -4840,7 +4840,7 @@
         "id": "lyr_8e1868c1d76a4364",
         "visible": true,
         "locked": false,
-        "link": "../../index.html",
+        "link": "https://ratemaru88-blip.github.io/teamerry-forest/forest.html",
         "hitArea": {
           "enabled": true,
           "visible": true,
@@ -4881,7 +4881,7 @@
         },
         "clickAction": {
           "type": "page",
-          "target": "../../index.html"
+          "target": "https://ratemaru88-blip.github.io/teamerry-forest/forest.html"
         },
         "desktop": {
           "x": 810,
