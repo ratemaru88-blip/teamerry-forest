@@ -34,8 +34,6 @@ document.addEventListener("DOMContentLoaded", () => {
   const observatoryStage = document.querySelector(".observatory-stage");
   const fairyImage = document.getElementById("fairyImage");
   const fairyBalloon = document.getElementById("fairyBalloon");
-  const forestWhisper = document.getElementById("forestWhisper");
-  const forestWhisperText = document.getElementById("forestWhisperText");
   const bottleMailButton = document.getElementById("bottleMailButton");
   const bottleMailSignButton = document.getElementById("bottleMailSignButton");
   const bottleMailDeskButton = document.getElementById("bottleMailDeskButton");
@@ -405,17 +403,6 @@ document.addEventListener("DOMContentLoaded", () => {
   const selectedMessage = isNight
     ? "夜の空には、みんなの願いが輝いているよ。"
     : "ここでは、ボトルメールを書いて森へ流せるんだよ。";
-  const forestWhispers = isNight
-    ? [
-      "星のあいだを、静かな願いが流れていきます。",
-      "夜風が、テラスの灯りをそっと揺らしています。",
-      "遠い星にも、小さな声は届くかもしれません。"
-    ]
-    : [
-      "風が、星風テラスの小さな便りを運んでいます。",
-      "雲のすきまから、森の光がこぼれています。",
-      "ここでは、書きかけの気持ちも風に預けられます。"
-    ];
 
   fairyImage.src = selectedFairy.image;
   fairyImage.alt = selectedFairy.alt;
@@ -464,62 +451,6 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   setInitialFairyMessage();
-
-  function showForestWhisper(message) {
-    if (!forestWhisper || !forestWhisperText) {
-      return;
-    }
-
-    forestWhisperText.textContent = message;
-    forestWhisper.classList.add("is-visible");
-    forestWhisper.setAttribute("aria-hidden", "false");
-    window.clearTimeout(showForestWhisper.timer);
-    showForestWhisper.timer = window.setTimeout(() => {
-      forestWhisper.classList.remove("is-visible");
-      forestWhisper.setAttribute("aria-hidden", "true");
-    }, 5200);
-  }
-
-  function getFallbackWhisper() {
-    return forestWhispers[Math.floor(Math.random() * forestWhispers.length)];
-  }
-
-  async function pickDialogueEngineForestWhisper() {
-    if (typeof window.pickForestWhisper !== "function") {
-      return null;
-    }
-
-    try {
-      return await window.pickForestWhisper({
-        place: "星風テラス",
-        time: isNight ? "夜" : "昼"
-      });
-    } catch (error) {
-      console.warn("[TeaMerry Observatory] Dialogue Engine whisper failed:", error);
-      return null;
-    }
-  }
-
-  async function showEventReaction(eventContext) {
-    if (typeof window.pickForestWhisper !== "function") {
-      return;
-    }
-
-    try {
-      const text = await window.pickForestWhisper({
-        place: "星風テラス",
-        time: isNight ? "夜" : "昼",
-        eventContext,
-        eventOnly: true
-      });
-
-      if (text) {
-        showForestWhisper(text);
-      }
-    } catch (error) {
-      console.warn("[TeaMerry Observatory] Dialogue Engine event reaction failed:", error);
-    }
-  }
 
   function dispatchTBalanceNativeEvent(eventName, payload = {}) {
     const name = String(eventName || "");
@@ -1578,16 +1509,6 @@ document.addEventListener("DOMContentLoaded", () => {
     renderTodayHokkoriBoard,
   };
 
-  window.setTimeout(async () => {
-    const text = await pickDialogueEngineForestWhisper();
-
-    if (text) {
-      showForestWhisper(text);
-    } else {
-      showForestWhisper(getFallbackWhisper());
-    }
-  }, 900);
-
   function getObservatoryDisplayName() {
     let displayName = (
       window.TeaMerryForestName &&
@@ -2437,10 +2358,6 @@ document.addEventListener("DOMContentLoaded", () => {
       const isPublic = button.dataset.bottlePublic === "true";
       if (!await recordSubmission("bottle_mail", bottleMessageInput, bottleWriterName, bottlePrivacyModal)) return;
       saveBottleMessage(isPublic);
-      showEventReaction({
-        event: "bottle_mail_sent",
-        public: String(isPublic)
-      });
       dispatchTBalanceNativeEvent("bottle-mail-sent", {
         public: Boolean(isPublic)
       });
@@ -2458,10 +2375,6 @@ document.addEventListener("DOMContentLoaded", () => {
       const isPublic = button.dataset.wishPublic === "true";
       if (!await recordSubmission("wish_star", wishMessageInput, wishWriterName, wishPrivacyModal)) return;
       saveWishMessage(isPublic);
-      showEventReaction({
-        event: "wish_star_sent",
-        public: String(isPublic)
-      });
       dispatchTBalanceNativeEvent("wish-star-sent", {
         public: Boolean(isPublic)
       });

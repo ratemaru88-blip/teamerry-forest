@@ -44,6 +44,9 @@
       destination = new URL(link.href);
       if (!reducedMotion.matches) destination.searchParams.set("entrance", "1");
       if (reducedMotion.matches) { finish(); return; }
+      // Playback starts from the language button gesture, allowing the door SE.
+      video.muted = false;
+      video.defaultMuted = false;
       video.currentTime = 0;
       watchdog = setTimeout(finish, 12000);
       video.play().then(checkEnd).catch(finish);
