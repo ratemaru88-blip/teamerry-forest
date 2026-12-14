@@ -28,14 +28,21 @@
   <script>if (new URLSearchParams(location.search).get("entrance") === "1") document.documentElement.setAttribute("data-forest-arrival", "");</script>
   <link rel="stylesheet" href="./css/forest-arrival.css?v=20261130-01">
   <link rel="stylesheet" href="./css/forest-language.css?v=20261130">
+  <script src="./js/forest-environment-core.js?v=20261214-winter-c1"></script>
+  <script src="./js/forest-winter-config.js?v=20261214-winter-c1"></script>
+  <script src="./js/forest-winter-media.js?v=20261214-winter-c1"></script>
+  <script src="./js/forest-winter-atmosphere.js?v=20261214-winter-c1"></script>
+  <script src="./js/forest-winter-ui.js?v=20261214-winter-c1"></script>
+  <script src="./js/forest-winter-runtime.js?v=20261214-winter-c1"></script>
 </head>
 <body>
   <main class="forest-scene" aria-label="TeaMerryの森を探索する入口">
     <div class="forest-stage viewport">
       <div id="stage" class="forest-world world">
         <div class="forest-background" aria-hidden="true">
-          <video class="forest-bg is-visible" data-bg-video data-current-src="./assets/backgrounds/決定稿_Webｍ/forest_day_v02.webm" autoplay muted loop playsinline src="./assets/backgrounds/決定稿_Webｍ/forest_day_v02.webm"></video>
+          <video class="forest-bg is-visible" data-bg-video data-default-src="./assets/backgrounds/決定稿_Webｍ/forest_day_v02.webm" autoplay muted loop playsinline></video>
           <video class="forest-bg" data-bg-video autoplay muted loop playsinline></video>
+          <script>if(!window.TeaMerryForestEnvironment?.isWinter()){const v=document.querySelector(".forest-bg[data-default-src]");v.src=v.dataset.defaultSrc;v.dataset.currentSrc=v.dataset.defaultSrc;}</script>
         </div>
 
         <div class="map-content forest-ui" aria-label="森の中にある入口">
@@ -175,7 +182,7 @@
   </div>
 
   <script src="./js/forest-home-screen.js?v=2026.10.14-home-01"></script>
-  <script src="forest.js?v=20261213-fixes-v02"></script>
+  <script src="forest.js?v=20261214-winter-c1"></script>
   <script src="./js/forest-ui-images.js?v=20261213-fixes-v02"></script>
   <script src="./js/forest-omikuji-overlay.js?v=2026.10.13-overlay-01"></script>
   <script src="./js/forest-mobile-navigation.js?v=2026.11.20-en-art-01"></script>

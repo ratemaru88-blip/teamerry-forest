@@ -1151,6 +1151,7 @@
   };
 
   const getCurrentBackgroundName = () => {
+    if(window.TeaMerryForestEnvironment?.isWinter())return window.TeaMerryForestEnvironment.snapshot().forestSlot;
     const now = new Date();
     const minutes = now.getHours() * 60 + now.getMinutes();
 
@@ -1170,7 +1171,7 @@
   };
 
   const playBackgroundVideo = (video) => {
-    if (!video || reduceMotion) {
+    if (!video || reduceMotion || document.hidden) {
       return;
     }
 
@@ -1182,6 +1183,7 @@
   };
 
   const updateForestBgVideo = (timeName) => {
+    if(window.TeaMerryForestEnvironment?.render(timeName))return;
     const slot = backgroundSlots[timeName];
 
     if (!slot || forestBgVideos.length === 0) {
@@ -1221,6 +1223,7 @@
   };
 
   const getTodayKey = () => {
+    if(window.TeaMerryForestEnvironment?.isWinter())return window.TeaMerryForestEnvironment.snapshot().dayKey;
     const now = new Date();
     const year = now.getFullYear();
     const month = String(now.getMonth() + 1).padStart(2, "0");
@@ -1250,6 +1253,7 @@
   };
 
   const getMoonPhaseName = () => {
+    if(window.TeaMerryForestEnvironment?.isWinter())return window.TeaMerryForestEnvironment.snapshot().raw.moonPhase;
     const now = new Date();
     const minutes = now.getHours() * 60 + now.getMinutes();
 
@@ -2730,7 +2734,8 @@
   } else if (typeof kakaoWalkerQuery.addListener === "function") {
     kakaoWalkerQuery.addListener(handleKakaoWalkerMediaChange);
   }
-  window.setInterval(applyTimePreset, 60 * 1000);
+  window.setInterval(() => {if(!document.hidden)applyTimePreset();}, 60 * 1000);
+  window.addEventListener("teamerry:forest-environment-change", () => applyTimePreset());
 
   ["pointerdown", "keydown", "touchstart"].forEach((eventName) => {
     window.addEventListener(eventName, ensureAudio, { once: true, passive: true });
