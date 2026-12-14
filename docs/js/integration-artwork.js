@@ -5,13 +5,17 @@
   let movie;
   let movieTimer;
   function apply() {
+    const winter = [12, 1, 2].includes(new Date().getMonth() + 1);
     const english = TeaMerryForestUI.readLocale() === "en";
     for (const [selector,file] of Object.entries(selectors)) {
-      const node = document.querySelector(selector); if (node) node.dataset.src = english ? base + file : originals.get(selector);
+      const node = document.querySelector(selector); if (node) {
+        const key = selector.replace(".observatory-scene__image--", "");
+        node.dataset.src = winter ? "./assets/winter/20261215-terrace/terrace-" + key + "-" + (english ? "en" : "ja") + ".webp" : english ? base + file : originals.get(selector);
+      }
     }
     /* 軽量化: 背景は現在必要な1枚だけ読み込む */
     if (window.StarwindLite) window.StarwindLite.ensureBackground();
-    const showMovie = english && matchMedia("(min-width:769px)").matches
+    const showMovie = !winter && english && matchMedia("(min-width:769px)").matches
       && !matchMedia("(hover: none) and (pointer: coarse)").matches
       && !document.getElementById("observatory").classList.contains("is-night");
     if (showMovie && !movie) {

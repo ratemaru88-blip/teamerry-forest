@@ -3,3 +3,8 @@
 .forest-language--forest{left:8px;right:auto}
 
 html.is-profile-open .forest-language{display:none}
+
+/* Keep mobile corner navigation clear, including landscape phones. */
+@media (max-width: 768px), (hover: none) and (pointer: coarse) {
+  .forest-language { display: none; }
+}

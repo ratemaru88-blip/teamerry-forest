@@ -15,7 +15,7 @@
     <link rel="stylesheet" href="./css/observatory-localization.css?v=20261129">
     <link rel="stylesheet" href="./css/hokkori-english.css?v=20261130">
     <link rel="stylesheet" href="./css/integration-artwork.css?v=20261203-portrait-board">
-  <link rel="stylesheet" href="./css/forest-language.css?v=20261130">
+  <link rel="stylesheet" href="./css/forest-language.css?v=20261215-mobile-hidden">
 </head>
 
 <body>
@@ -66,6 +66,7 @@
             "day-mobile": enBase + "星風英語バージョンWebp/observatory_day_mobile_eng.webp",
             "night-mobile": enBase + "星風英語バージョンWebp/observatory_night_mobile_eng.webp"
           };
+          var winter = [12, 1, 2].includes(new Date().getMonth() + 1);
           var key = (night ? "night" : "day") + "-" + (mobile ? "mobile" : "pc");
           document.querySelectorAll(".observatory-scene__image").forEach(function (img) {
             var k = img.className.match(/--(day|night)-(pc|mobile)/);
@@ -73,6 +74,7 @@
             var kk = k[1] + "-" + k[2];
             img.dataset.originalSrc = img.dataset.src;
             if (lang === "en") img.dataset.src = enFiles[kk];
+            if (winter) img.dataset.src = "./assets/winter/20261215-terrace/terrace-" + kk + "-" + lang + ".webp";
             if (kk === key) img.src = img.dataset.src;
           });
         })();
@@ -597,7 +599,7 @@
     <script src="./js/wish-english.js?v=20261130"></script>
     <script src="./js/bottle-english.js?v=20261130"></script>
     <script src="./js/starwind-lite.js?v=20261212-lite"></script>
-    <script src="./js/integration-artwork.js?v=20261212-lite"></script>
+    <script src="./js/integration-artwork.js?v=20261215-winter"></script>
     <script src="./observatory.js?v=20261215-no-whisper"></script>
     <script src="./js/build-info-badge.js?v=2026.07.18-hotspot-map"></script>
 
