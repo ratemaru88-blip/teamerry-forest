@@ -1,0 +1,5 @@
+DOCUMENT/server.log
+DOCUMENT/server-error.log
+DOCUMENT/server.pid
+DOCUMENT/*before*
+source.local.json

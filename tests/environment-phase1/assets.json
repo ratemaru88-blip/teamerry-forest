@@ -1,0 +1,218 @@
+{
+  "forest": {
+    "day": "/assets/winter-v2/forest_winter_day.webp",
+    "evening-a": "/assets/winter-v2/forest_winter_evening_a.webp",
+    "evening-b": "/assets/winter-v2/forest_winter_evening_b.webp",
+    "night": "/assets/winter-v2/forest_winter_night.webp"
+  },
+  "terrace": {
+    "day-pc-ja": "/assets/winter/terrace-day-pc-ja.webp",
+    "day-pc-en": "/assets/winter/terrace-day-pc-en.webp",
+    "day-mobile-ja": "/assets/winter/terrace-day-mobile-ja.webp",
+    "day-mobile-en": "/assets/winter/terrace-day-mobile-en.webp",
+    "night-pc-ja": "/assets/winter/terrace-night-pc-ja.webp",
+    "night-pc-en": "/assets/winter/terrace-night-pc-en.webp",
+    "night-mobile-ja": "/assets/winter/terrace-night-mobile-ja.webp",
+    "night-mobile-en": "/assets/winter/terrace-night-mobile-en.webp"
+  },
+  "bottle": {
+    "indoorWinter": null,
+    "entranceWinter": {
+      "day-pc-ja": "/assets/winter/terrace-day-pc-ja.webp",
+      "day-pc-en": "/assets/winter/terrace-day-pc-en.webp",
+      "day-mobile-ja": "/assets/winter/terrace-day-mobile-ja.webp",
+      "day-mobile-en": "/assets/winter/terrace-day-mobile-en.webp"
+    }
+  },
+  "window": {
+    "mappingVersion": 2,
+    "images": {
+      "sunny": "/assets/window/sunny.webp",
+      "rain": "/assets/window/rain.webp",
+      "snowing-reference": "/assets/window/snowing-reference.webp",
+      "snow-day": "/assets/window/snow-day.webp",
+      "snow-evening": "/assets/window/snow-evening.webp",
+      "snow-night": "/assets/window/snow-night.webp",
+      "night": "/assets/window/night.webp",
+      "evening": "/assets/window/evening.webp"
+    },
+    "daySnow": "/assets/window/snow-day.webp",
+    "daySettledSnow": "/assets/window/snow-day.webp",
+    "eveningSnow": "/assets/window/snow-evening.webp",
+    "nightSnow": "/assets/window/snow-night.webp",
+    "daySnowHasBakedSnowfall": false
+  },
+  "atmosphere": {
+    "version": 3,
+    "groups": {
+      "white": [
+        "/assets/provided-clouds/cloud_day_01.webp",
+        "/assets/provided-clouds/cloud_day_02.webp",
+        "/assets/provided-clouds/cloud_day_03.webp"
+      ],
+      "gray": [
+        "/assets/provided-clouds/cloud_gray_01.webp",
+        "/assets/provided-clouds/cloud_gray_02.webp",
+        "/assets/provided-clouds/cloud_gray_03.webp"
+      ],
+      "evening": [
+        "/assets/provided-clouds/cloud_evening_01.webp",
+        "/assets/provided-clouds/cloud_evening_02.webp",
+        "/assets/provided-clouds/cloud_evening_03.webp"
+      ],
+      "night": [
+        "/assets/provided-clouds/cloud_night_01.webp",
+        "/assets/provided-clouds/cloud_night_02.webp",
+        "/assets/provided-clouds/cloud_night_03.webp"
+      ],
+      "fog": [
+        "/assets/provided-fog/fog_01.webp",
+        "/assets/provided-fog/fog_02.webp",
+        "/assets/provided-fog/fog_03.webp"
+      ]
+    },
+    "forestWebmHasClouds": true,
+    "winterStaticHasClouds": false,
+    "dayTerraceExteriorMaskReady": false
+  },
+  "forestWinter": {
+    "version": 4,
+    "slots": {
+      "day": {
+        "video": "/assets/winter-v2/forest_winter_day.webm",
+        "poster": "/assets/winter-v2/forest_winter_day.webp",
+        "mobileVideo": "/assets/winter-mobile-v2/forest_winter_day_mobile.webm",
+        "mobileBytes": 752306,
+        "mobileSpec": {
+          "width": 1280,
+          "height": 720,
+          "fps": 18,
+          "codec": "VP8",
+          "audio": false
+        },
+        "posterBytes": 458226,
+        "videoBytes": 1945100
+      },
+      "evening-a": {
+        "video": "/assets/winter-v2/forest_winter_evening_a.webm",
+        "poster": "/assets/winter-v2/forest_winter_evening_a.webp",
+        "mobileVideo": "/assets/winter-mobile-v2/forest_winter_evening_a_mobile.webm",
+        "mobileBytes": 754295,
+        "mobileSpec": {
+          "width": 1280,
+          "height": 720,
+          "fps": 18,
+          "codec": "VP8",
+          "audio": false
+        },
+        "posterBytes": 461348,
+        "videoBytes": 1908703
+      },
+      "evening-b": {
+        "video": "/assets/winter-v2/forest_winter_evening_b.webm",
+        "poster": "/assets/winter-v2/forest_winter_evening_b.webp",
+        "mobileVideo": "/assets/winter-mobile-v2/forest_winter_evening_b_mobile.webm",
+        "mobileBytes": 775070,
+        "mobileSpec": {
+          "width": 1280,
+          "height": 720,
+          "fps": 18,
+          "codec": "VP8",
+          "audio": false
+        },
+        "posterBytes": 437020,
+        "videoBytes": 1819416
+      },
+      "night": {
+        "video": "/assets/winter-v2/forest_winter_night.webm",
+        "poster": "/assets/winter-v2/forest_winter_night.webp",
+        "mobileVideo": "/assets/winter-mobile-v2/forest_winter_night_mobile.webm",
+        "mobileBytes": 778011,
+        "mobileSpec": {
+          "width": 1280,
+          "height": 720,
+          "fps": 18,
+          "codec": "VP8",
+          "audio": false
+        },
+        "posterBytes": 469410,
+        "videoBytes": 2018380
+      }
+    },
+    "backgroundHasClouds": false
+  },
+  "uiSnow": [
+    {
+      "id": "snow_long_01",
+      "url": "/assets/ui-snow/snow_long_01.webp",
+      "width": 668,
+      "height": 186,
+      "bytes": 92002,
+      "sha256": "1dd83d86adc11424af6d04b81398c0016d648adc85154ac484352466226d698d"
+    },
+    {
+      "id": "snow_long_02",
+      "url": "/assets/ui-snow/snow_long_02.webp",
+      "width": 570,
+      "height": 192,
+      "bytes": 78054,
+      "sha256": "eeac4c56575662e4546011222221217f96da821f6db4bac79cf13310bb9413d8"
+    },
+    {
+      "id": "snow_long_03",
+      "url": "/assets/ui-snow/snow_long_03.webp",
+      "width": 434,
+      "height": 193,
+      "bytes": 62682,
+      "sha256": "be144a0f83c53ebd07f62cfc651fdc519939ba935e03c3e6a998603799e9f64b"
+    },
+    {
+      "id": "snow_long_04",
+      "url": "/assets/ui-snow/snow_long_04.webp",
+      "width": 451,
+      "height": 227,
+      "bytes": 76738,
+      "sha256": "35c1360611778b6c624aa5a7ea813763642e6a80a6c766e8d7328df9467c6e52"
+    },
+    {
+      "id": "snow_long_05",
+      "url": "/assets/ui-snow/snow_long_05.webp",
+      "width": 518,
+      "height": 169,
+      "bytes": 65842,
+      "sha256": "c6179be455fa9b0ed5817ff22a93685fbca12b33b31322e10e772ca8bf4145be"
+    },
+    {
+      "id": "snow_long_06",
+      "url": "/assets/ui-snow/snow_long_06.webp",
+      "width": 523,
+      "height": 184,
+      "bytes": 65924,
+      "sha256": "0224f852563bf079df0686aac8882b5a513ff0a0d219f649c0f822375223c9e3"
+    },
+    {
+      "id": "snow_long_07",
+      "url": "/assets/ui-snow/snow_long_07.webp",
+      "width": 223,
+      "height": 206,
+      "bytes": 30284,
+      "sha256": "c1548c59aa37e5b9f706cffa2baeffddafa5820d871104a261b0e440953134fd"
+    },
+    {
+      "id": "snow_long_08",
+      "url": "/assets/ui-snow/snow_long_08.webp",
+      "width": 264,
+      "height": 182,
+      "bytes": 30524,
+      "sha256": "8ad986df772dcbdb144e0321b10369b4caa5c6831f25d67ac3e495ea1018d6dd"
+    },
+    {
+      "id": "snow_long_09",
+      "url": "/assets/ui-snow/snow_long_09.webp",
+      "width": 271,
+      "height": 169,
+      "bytes": 32438,
+      "sha256": "0e066718ce463082f48f65209ba6db207ace0789626742cad3fc9e38ecd6a063"
+    }
+  ]
+}

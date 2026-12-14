@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "ui": {
+    "pc": {
+      "game": {
+        "dx": 0,
+        "dy": 0,
+        "scale": 1,
+        "angle": 0,
+        "z": null,
+        "hitPadding": 0,
+        "snow": {
+          "enabled": false,
+          "asset": "snow_long_01",
+          "x": 0.5,
+          "y": 0,
+          "width": 0.9,
+          "angle": 0
+        }
+      },
+      "fortune": {
+        "dx": 0,
+        "dy": 0,
+        "scale": 1,
+        "angle": 0,
+        "z": null,
+        "hitPadding": 0,
+        "snow": {
+          "enabled": true,
+          "asset": "snow_long_01",
+          "x": 0.5,
+          "y": 0,
+          "width": 0.9,
+          "angle": 0
+        }
+      },
+      "shrine": {
+        "dx": 0,
+        "dy": 0,
+        "scale": 1,
+        "angle": 0,
+        "z": null,
+        "hitPadding": 0,
+        "snow": {
+          "enabled": false,
+          "asset": "snow_long_01",
+          "x": 0.5,
+          "y": 0,
+          "width": 0.9,
+          "angle": 0
+        }
+      },
+      "blog": {
+        "dx": 0,
+        "dy": 0,
+        "scale": 1,
+        "angle": 0,
+        "z": null,
+        "hitPadding": 0,
+        "snow": {
+          "enabled": true,
+          "asset": "snow_long_01",
+          "x": 0.5,
+          "y": 0,
+          "width": 0.9,
+          "angle": 0
+        }
+      },
+      "contact": {
+        "dx": 0,
+        "dy": 0,
+        "scale": 1,
+        "angle": 0,
+        "z": null,
+        "hitPadding": 0,
+        "snow": {
+          "enabled": true,
+          "asset": "snow_long_09",
+          "x": 0.5,
+          "y": 0,
+          "width": 0.65,
+          "angle": 0
+        }
+      },
+      "observatory": {
+        "dx": -24.1,
+        "dy": 170.6,
+        "scale": 1,
+        "angle": 0,
+        "z": null,
+        "hitPadding": 12,
+        "snow": {
+          "enabled": true,
+          "asset": "snow_long_09",
+          "x": 0.5,
+          "y": 0,
+          "width": 0.9,
+          "angle": 0
+        }
+      }
+    },
+    "mobile": {
+      "game": {
+        "dx": 0,
+        "dy": 0,
+        "scale": 1,
+        "angle": 0,
+        "z": null,
+        "hitPadding": 0,
+        "snow": {
+          "enabled": false,
+          "asset": "snow_long_01",
+          "x": 0.5,
+          "y": 0,
+          "width": 0.9,
+          "angle": 0
+        }
+      },
+      "fortune": {
+        "dx": 0,
+        "dy": 0,
+        "scale": 1,
+        "angle": 0,
+        "z": null,
+        "hitPadding": 0,
+        "snow": {
+          "enabled": true,
+          "asset": "snow_long_01",
+          "x": 0.5,
+          "y": 0,
+          "width": 0.9,
+          "angle": 0
+        }
+      },
+      "shrine": {
+        "dx": 0,
+        "dy": 0,
+        "scale": 1,
+        "angle": 0,
+        "z": null,
+        "hitPadding": 0,
+        "snow": {
+          "enabled": false,
+          "asset": "snow_long_01",
+          "x": 0.5,
+          "y": 0,
+          "width": 0.9,
+          "angle": 0
+        }
+      },
+      "blog": {
+        "dx": 0,
+        "dy": 0,
+        "scale": 1,
+        "angle": 0,
+        "z": null,
+        "hitPadding": 0,
+        "snow": {
+          "enabled": true,
+          "asset": "snow_long_01",
+          "x": 0.5,
+          "y": 0,
+          "width": 0.9,
+          "angle": 0
+        }
+      },
+      "contact": {
+        "dx": 0,
+        "dy": 0,
+        "scale": 1,
+        "angle": 0,
+        "z": null,
+        "hitPadding": 0,
+        "snow": {
+          "enabled": true,
+          "asset": "snow_long_09",
+          "x": 0.5,
+          "y": 0,
+          "width": 0.65,
+          "angle": 0
+        }
+      },
+      "observatory": {
+        "dx": 0,
+        "dy": 0,
+        "scale": 1,
+        "angle": 0,
+        "z": null,
+        "hitPadding": 12,
+        "snow": {
+          "enabled": true,
+          "asset": "snow_long_09",
+          "x": 0.5,
+          "y": 0,
+          "width": 0.9,
+          "angle": 0
+        }
+      }
+    }
+  },
+  "atmosphere": {
+    "cloudScale": 1,
+    "cloudSpeed": 1,
+    "cloudHeight": 1,
+    "cloudCount": 3,
+    "cloudOpacity": 0.5,
+    "fogOpacity": 0.25
+  }
+}

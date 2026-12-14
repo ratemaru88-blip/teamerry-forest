@@ -1,0 +1,230 @@
+{
+  "sourceFolder": "C:\\Users\\kakao\\Desktop\\TeaMerry＿基本DATA\\Forest（新HP）\\季節の森背景\\clouds＿webp",
+  "items": [
+    {
+      "id": "cloud_day_01.webp",
+      "source": "C:\\Users\\kakao\\Desktop\\TeaMerry＿基本DATA\\Forest（新HP）\\季節の森背景\\clouds＿webp\\cloud_day_01.webp",
+      "webp": "assets\\provided-clouds\\cloud_day_01.webp",
+      "bytes": 53942,
+      "dimensions": [
+        813,
+        231
+      ],
+      "alpha": [
+        0,
+        253
+      ],
+      "sha256": "a6db30189828c9102fd34e832b03260ed28721d535885b8f09dcd3f5e4cb2c6b"
+    },
+    {
+      "id": "cloud_day_02.webp",
+      "source": "C:\\Users\\kakao\\Desktop\\TeaMerry＿基本DATA\\Forest（新HP）\\季節の森背景\\clouds＿webp\\cloud_day_02.webp",
+      "webp": "assets\\provided-clouds\\cloud_day_02.webp",
+      "bytes": 30286,
+      "dimensions": [
+        454,
+        208
+      ],
+      "alpha": [
+        0,
+        254
+      ],
+      "sha256": "c04fc167adc657f2d2941914f3126dd27700e8cb2e5d377409bff8d4a20a95d4"
+    },
+    {
+      "id": "cloud_day_03.webp",
+      "source": "C:\\Users\\kakao\\Desktop\\TeaMerry＿基本DATA\\Forest（新HP）\\季節の森背景\\clouds＿webp\\cloud_day_03.webp",
+      "webp": "assets\\provided-clouds\\cloud_day_03.webp",
+      "bytes": 17454,
+      "dimensions": [
+        286,
+        171
+      ],
+      "alpha": [
+        0,
+        253
+      ],
+      "sha256": "0550814073acc8e2218c13c7037217affbe83d60a13d8d10e7002f848409bbaf"
+    },
+    {
+      "id": "cloud_gray_01.webp",
+      "source": "C:\\Users\\kakao\\Desktop\\TeaMerry＿基本DATA\\Forest（新HP）\\季節の森背景\\clouds＿webp\\cloud_gray_01.webp",
+      "webp": "assets\\provided-clouds\\cloud_gray_01.webp",
+      "bytes": 47318,
+      "dimensions": [
+        771,
+        193
+      ],
+      "alpha": [
+        0,
+        253
+      ],
+      "sha256": "10aa2c0934d2a5d9e61dc9f92f3307185cc3785a8b9e36401558951d1c0dcc72"
+    },
+    {
+      "id": "cloud_gray_02.webp",
+      "source": "C:\\Users\\kakao\\Desktop\\TeaMerry＿基本DATA\\Forest（新HP）\\季節の森背景\\clouds＿webp\\cloud_gray_02.webp",
+      "webp": "assets\\provided-clouds\\cloud_gray_02.webp",
+      "bytes": 26230,
+      "dimensions": [
+        493,
+        181
+      ],
+      "alpha": [
+        0,
+        253
+      ],
+      "sha256": "ae8f1cc856ecbcf3f5f5645dd0ff6da4772834d6cc0d5a9867cfd5700e11bbf0"
+    },
+    {
+      "id": "cloud_gray_03.webp",
+      "source": "C:\\Users\\kakao\\Desktop\\TeaMerry＿基本DATA\\Forest（新HP）\\季節の森背景\\clouds＿webp\\cloud_gray_03.webp",
+      "webp": "assets\\provided-clouds\\cloud_gray_03.webp",
+      "bytes": 19696,
+      "dimensions": [
+        326,
+        186
+      ],
+      "alpha": [
+        0,
+        253
+      ],
+      "sha256": "7c0e1f70f27d72faba4f5830bed292f3aa4dcc34bf2533c580cc86f510871bc2"
+    },
+    {
+      "id": "cloud_evening_01.webp",
+      "source": "C:\\Users\\kakao\\Desktop\\TeaMerry＿基本DATA\\Forest（新HP）\\季節の森背景\\clouds＿webp\\cloud_evening_01.webp",
+      "webp": "assets\\provided-clouds\\cloud_evening_01.webp",
+      "bytes": 45560,
+      "dimensions": [
+        813,
+        171
+      ],
+      "alpha": [
+        0,
+        253
+      ],
+      "sha256": "9dd4396b8687d8de482179c6ca375f55eafeb936f0529584f20a5e15deb2c34d"
+    },
+    {
+      "id": "cloud_evening_02.webp",
+      "source": "C:\\Users\\kakao\\Desktop\\TeaMerry＿基本DATA\\Forest（新HP）\\季節の森背景\\clouds＿webp\\cloud_evening_02.webp",
+      "webp": "assets\\provided-clouds\\cloud_evening_02.webp",
+      "bytes": 23296,
+      "dimensions": [
+        447,
+        163
+      ],
+      "alpha": [
+        0,
+        253
+      ],
+      "sha256": "ef7d11614e9ffb19b569f4213e2b014724b0fab29b4cf33be72efe4777e1a14b"
+    },
+    {
+      "id": "cloud_evening_03.webp",
+      "source": "C:\\Users\\kakao\\Desktop\\TeaMerry＿基本DATA\\Forest（新HP）\\季節の森背景\\clouds＿webp\\cloud_evening_03.webp",
+      "webp": "assets\\provided-clouds\\cloud_evening_03.webp",
+      "bytes": 12692,
+      "dimensions": [
+        257,
+        141
+      ],
+      "alpha": [
+        0,
+        253
+      ],
+      "sha256": "e6def64c4e86a1e93d4664078eb9fb9050dfdf604e1a3abe04891721e2b7cc50"
+    },
+    {
+      "id": "cloud_night_01.webp",
+      "source": "C:\\Users\\kakao\\Desktop\\TeaMerry＿基本DATA\\Forest（新HP）\\季節の森背景\\clouds＿webp\\cloud_night_01.webp",
+      "webp": "assets\\provided-clouds\\cloud_night_01.webp",
+      "bytes": 42836,
+      "dimensions": [
+        803,
+        147
+      ],
+      "alpha": [
+        0,
+        253
+      ],
+      "sha256": "547c4dd757bb6fa2b7a2831a9f49cd885343ce4f5782344fa1c8261dfb66ab2d"
+    },
+    {
+      "id": "cloud_night_02.webp",
+      "source": "C:\\Users\\kakao\\Desktop\\TeaMerry＿基本DATA\\Forest（新HP）\\季節の森背景\\clouds＿webp\\cloud_night_02.webp",
+      "webp": "assets\\provided-clouds\\cloud_night_02.webp",
+      "bytes": 28222,
+      "dimensions": [
+        515,
+        145
+      ],
+      "alpha": [
+        0,
+        253
+      ],
+      "sha256": "fb52031cee696d38b685f507a5d0fbb1b126c0d6c4dfe2e659a35b40745326e0"
+    },
+    {
+      "id": "cloud_night_03.webp",
+      "source": "C:\\Users\\kakao\\Desktop\\TeaMerry＿基本DATA\\Forest（新HP）\\季節の森背景\\clouds＿webp\\cloud_night_03.webp",
+      "webp": "assets\\provided-clouds\\cloud_night_03.webp",
+      "bytes": 18796,
+      "dimensions": [
+        295,
+        165
+      ],
+      "alpha": [
+        0,
+        253
+      ],
+      "sha256": "2caff6f5a10f4346e3d1790a49f66537a8a33f8ac5c4f5501053237ea9edcf7e"
+    },
+    {
+      "id": "fog_01.webp",
+      "source": "C:\\Users\\kakao\\Desktop\\TeaMerry＿基本DATA\\Forest（新HP）\\季節の森背景\\clouds＿webp\\fog_webp\\fog_01.webp",
+      "webp": "assets\\provided-fog\\fog_01.webp",
+      "bytes": 45786,
+      "dimensions": [
+        668,
+        187
+      ],
+      "alpha": [
+        0,
+        249
+      ],
+      "sha256": "ecb4c66b338e2aad79214ac7e1659c231cb57033c9a02c568036a3cab41367a1"
+    },
+    {
+      "id": "fog_02.webp",
+      "source": "C:\\Users\\kakao\\Desktop\\TeaMerry＿基本DATA\\Forest（新HP）\\季節の森背景\\clouds＿webp\\fog_webp\\fog_02.webp",
+      "webp": "assets\\provided-fog\\fog_02.webp",
+      "bytes": 33564,
+      "dimensions": [
+        540,
+        187
+      ],
+      "alpha": [
+        0,
+        219
+      ],
+      "sha256": "3ec5d974a73bead111732e5b865568affd6a69b899b20a467d0001e2d0960987"
+    },
+    {
+      "id": "fog_03.webp",
+      "source": "C:\\Users\\kakao\\Desktop\\TeaMerry＿基本DATA\\Forest（新HP）\\季節の森背景\\clouds＿webp\\fog_webp\\fog_03.webp",
+      "webp": "assets\\provided-fog\\fog_03.webp",
+      "bytes": 49542,
+      "dimensions": [
+        609,
+        170
+      ],
+      "alpha": [
+        0,
+        253
+      ],
+      "sha256": "a32caadc940ef155ecb9734575f3b8fe24bb16dd1c4f29f995eb322dcc920b68"
+    }
+  ]
+}

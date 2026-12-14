@@ -1,0 +1,222 @@
+{
+  "malt": [
+    {
+      "id": "MALT_SUN_001",
+      "ja": "今日は気持ちのいい日ですね。",
+      "en": "It’s a lovely day today.",
+      "cond": {
+        "weather": "clear"
+      }
+    },
+    {
+      "id": "MALT_SUN_002",
+      "ja": "窓の外を眺めていると、つい仕事の手が止まりましてね。",
+      "en": "I sometimes forget my work when I look out the window.",
+      "cond": {
+        "weather": "clear"
+      }
+    },
+    {
+      "id": "MALT_SUN_003",
+      "ja": "こんな日は、森の散歩も楽しそうですね。",
+      "en": "A lovely day for a walk in the forest.",
+      "cond": {
+        "weather": "clear"
+      }
+    },
+    {
+      "id": "MALT_SUN_004",
+      "ja": "今日は木漏れ日がきれいですね。",
+      "en": "The sunlight through the leaves is lovely today.",
+      "cond": {
+        "weather": "clear"
+      }
+    },
+    {
+      "id": "MALT_RAIN_001",
+      "ja": "今日はよく降りますね。\n雨がやむまで、ごゆっくり。",
+      "en": "It’s really coming down today.\nStay until the rain passes, if you like.",
+      "cond": {
+        "weather": "rain"
+      }
+    },
+    {
+      "id": "MALT_RAIN_002",
+      "ja": "雨の日は、お茶を淹れる音がよく聞こえるんですよ。",
+      "en": "On rainy days, I seem to hear the tea being poured more clearly.",
+      "cond": {
+        "weather": "rain"
+      }
+    },
+    {
+      "id": "MALT_RAIN_003",
+      "ja": "雨音というのも、なかなかいい音楽ですね。",
+      "en": "The sound of rain makes rather lovely music.",
+      "cond": {
+        "weather": "rain"
+      }
+    },
+    {
+      "id": "MALT_RAIN_004",
+      "ja": "こんな日は、温かいミルクティーもいいものですよ。",
+      "en": "A warm milk tea is lovely on a day like this.",
+      "cond": {
+        "weather": "rain"
+      }
+    },
+    {
+      "id": "MALT_RAIN_005",
+      "ja": "雨音を聞きながらのお茶も、いいものですよ。",
+      "en": "Tea with the sound of rain is a lovely thing.",
+      "cond": {
+        "weather": "rain"
+      }
+    },
+    {
+      "id": "MALT_SNOW_001",
+      "ja": "おや、ずいぶん降ってきましたね。",
+      "en": "Oh, the snow is really coming down.",
+      "cond": {
+        "weather": "snow"
+      }
+    },
+    {
+      "id": "MALT_SNOW_002",
+      "ja": "森もすっかり雪化粧です。",
+      "en": "The forest is all dressed in white.",
+      "cond": {
+        "snowCover": true
+      }
+    },
+    {
+      "id": "MALT_SNOW_003",
+      "ja": "外は寒いでしょう。\nここで少し温まっていってください。",
+      "en": "It must be cold out there.\nStay and warm up a little.",
+      "cond": {
+        "weather": "snow"
+      }
+    },
+    {
+      "id": "MALT_SNOW_004",
+      "ja": "雪の日は不思議と森が静かになるんですよ。",
+      "en": "The forest grows strangely quiet when it snows.",
+      "cond": {
+        "weather": "snow"
+      }
+    },
+    {
+      "id": "MALT_SNOW_005",
+      "ja": "こんな日は、シナモンの香りが恋しくなりましてね。",
+      "en": "On days like this, I long for the scent of cinnamon.",
+      "cond": {
+        "weather": "snow"
+      }
+    },
+    {
+      "id": "MALT_NIGHT_001",
+      "ja": "すっかり日が暮れましたね。",
+      "en": "Night has settled in.",
+      "cond": {
+        "observatoryNight": true
+      }
+    },
+    {
+      "id": "MALT_NIGHT_002",
+      "ja": "夜の森も、なかなかいいものですよ。",
+      "en": "The forest is lovely at night, too.",
+      "cond": {
+        "observatoryNight": true
+      }
+    },
+    {
+      "id": "MALT_NIGHT_003",
+      "ja": "今夜は星風テラスから、きれいな星が見えるかもしれませんね。",
+      "en": "You might see some lovely stars from the terrace tonight.",
+      "cond": {
+        "observatoryNight": true
+      }
+    },
+    {
+      "id": "MALT_NIGHT_004",
+      "ja": "こんな時間には、カフェインの入っていないお茶もいいですよ。",
+      "en": "A caffeine-free tea can be lovely at this hour.",
+      "cond": {
+        "observatoryNight": true
+      }
+    },
+    {
+      "id": "MALT_NIGHT_005",
+      "ja": "今日も一日、お疲れさまでした。",
+      "en": "I hope you can unwind after your day.",
+      "cond": {
+        "observatoryNight": true
+      }
+    },
+    {
+      "id": "MALT_NIGHT_006",
+      "ja": "夜の森は静かでしょう。\n私もこの時間が好きなんです。",
+      "en": "The forest is quiet at night, isn’t it?\nI’m fond of this hour.",
+      "cond": {
+        "observatoryNight": true
+      }
+    }
+  ],
+  "mint": [
+    {
+      "id": "M001",
+      "ja": "ようこそ、TeaMerryの森へ。",
+      "cond": {}
+    },
+    {
+      "id": "M100",
+      "ja": "今日のおさんぽが、やさしい時間になりますように。",
+      "cond": {}
+    }
+  ],
+  "lilu": [
+    {
+      "id": "LI091",
+      "ja": "ここでは、ボトルメールを書いて森へ流せるんだよ。",
+      "en": "Here, you can write a bottle message and send it drifting into the forest.",
+      "cond": {}
+    },
+    {
+      "id": "LI092",
+      "ja": "昼の星風テラスでは、書いたボトルメールを森へそっと流せるよ。",
+      "en": "During the day at Star Breeze Terrace, you can gently send your bottle message into the forest.",
+      "cond": {
+        "observatoryNight": false
+      }
+    },
+    {
+      "id": "LI093",
+      "ja": "言葉をボトルに入れたら、ここから森へ送り出せるんだ。",
+      "en": "Put your words in a bottle, and you can send them on their way from here.",
+      "cond": {}
+    },
+    {
+      "id": "LI094",
+      "ja": "夜の星風テラスでは、願い星を書いて空へ届けられるんだよ。",
+      "en": "At night, you can write a wishing star and send it up into the sky from Star Breeze Terrace.",
+      "cond": {
+        "observatoryNight": true
+      }
+    },
+    {
+      "id": "LI095",
+      "ja": "今夜は、願いを書いて星のランタンにそっと預けられるよ。",
+      "en": "Tonight, you can place your wish gently in a star lantern.",
+      "cond": {
+        "observatoryNight": true
+      }
+    },
+    {
+      "id": "LI096",
+      "ja": "夜のここでは、小さな願いを星空へ送り出せるんだ。",
+      "en": "Here at night, you can send a little wish into the starry sky.",
+      "cond": {
+        "observatoryNight": true
+      }
+    }
+  ]
+}
