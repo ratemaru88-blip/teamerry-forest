@@ -1,0 +1,150 @@
+{
+  "checkedAt": "2026-12-15T06:46:40.211Z",
+  "result": "PASS",
+  "scope": "Node lifecycle simulation, not smartphone/browser visual verification",
+  "checks": [
+    {
+      "mobile": true,
+      "reduced": false,
+      "fail": false,
+      "date": "2026-12-15T12:00:00+09:00",
+      "weather": "snow",
+      "status": "playing",
+      "hiddenClockStopped": true,
+      "hiddenVideosStopped": true,
+      "restoredWithoutParallelPlayback": true
+    },
+    {
+      "mobile": true,
+      "reduced": false,
+      "fail": false,
+      "date": "2026-12-15T17:00:00+09:00",
+      "weather": "snow",
+      "status": "playing",
+      "hiddenClockStopped": true,
+      "hiddenVideosStopped": true,
+      "restoredWithoutParallelPlayback": true
+    },
+    {
+      "mobile": true,
+      "reduced": false,
+      "fail": false,
+      "date": "2026-12-15T17:45:00+09:00",
+      "weather": "snow",
+      "status": "playing",
+      "hiddenClockStopped": true,
+      "hiddenVideosStopped": true,
+      "restoredWithoutParallelPlayback": true
+    },
+    {
+      "mobile": true,
+      "reduced": false,
+      "fail": false,
+      "date": "2026-12-15T22:00:00+09:00",
+      "weather": "snow",
+      "status": "playing",
+      "hiddenClockStopped": true,
+      "hiddenVideosStopped": true,
+      "restoredWithoutParallelPlayback": true
+    },
+    {
+      "mobile": false,
+      "reduced": false,
+      "fail": false,
+      "date": "2026-12-15T12:00:00+09:00",
+      "weather": "snow",
+      "status": "playing",
+      "hiddenClockStopped": true,
+      "hiddenVideosStopped": true,
+      "restoredWithoutParallelPlayback": true
+    },
+    {
+      "mobile": false,
+      "reduced": false,
+      "fail": false,
+      "date": "2026-12-15T17:00:00+09:00",
+      "weather": "snow",
+      "status": "playing",
+      "hiddenClockStopped": true,
+      "hiddenVideosStopped": true,
+      "restoredWithoutParallelPlayback": true
+    },
+    {
+      "mobile": false,
+      "reduced": false,
+      "fail": false,
+      "date": "2026-12-15T17:45:00+09:00",
+      "weather": "snow",
+      "status": "playing",
+      "hiddenClockStopped": true,
+      "hiddenVideosStopped": true,
+      "restoredWithoutParallelPlayback": true
+    },
+    {
+      "mobile": false,
+      "reduced": false,
+      "fail": false,
+      "date": "2026-12-15T22:00:00+09:00",
+      "weather": "snow",
+      "status": "playing",
+      "hiddenClockStopped": true,
+      "hiddenVideosStopped": true,
+      "restoredWithoutParallelPlayback": true
+    },
+    {
+      "mobile": true,
+      "reduced": false,
+      "fail": false,
+      "date": "2026-12-15T12:00:00+09:00",
+      "weather": "clear",
+      "status": "playing",
+      "hiddenClockStopped": true,
+      "hiddenVideosStopped": true,
+      "restoredWithoutParallelPlayback": true
+    },
+    {
+      "mobile": true,
+      "reduced": false,
+      "fail": false,
+      "date": "2026-12-15T12:00:00+09:00",
+      "weather": "rain",
+      "status": "playing",
+      "hiddenClockStopped": true,
+      "hiddenVideosStopped": true,
+      "restoredWithoutParallelPlayback": true
+    },
+    {
+      "mobile": true,
+      "reduced": false,
+      "fail": false,
+      "date": "2026-12-15T12:00:00+09:00",
+      "weather": "fog",
+      "status": "playing",
+      "hiddenClockStopped": true,
+      "hiddenVideosStopped": true,
+      "restoredWithoutParallelPlayback": true
+    },
+    {
+      "mobile": true,
+      "reduced": false,
+      "fail": true,
+      "date": "2026-12-15T12:00:00+09:00",
+      "weather": "snow",
+      "status": "poster-fallback",
+      "hiddenClockStopped": true,
+      "hiddenVideosStopped": true,
+      "restoredWithoutParallelPlayback": true
+    },
+    {
+      "mobile": true,
+      "reduced": true,
+      "fail": false,
+      "date": "2026-12-15T12:00:00+09:00",
+      "weather": "snow",
+      "status": "poster",
+      "hiddenClockStopped": true,
+      "hiddenVideosStopped": true,
+      "restoredWithoutParallelPlayback": true
+    }
+  ]
+}

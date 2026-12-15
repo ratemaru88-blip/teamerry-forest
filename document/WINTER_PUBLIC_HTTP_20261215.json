@@ -1,0 +1,199 @@
+{
+  "checkedAt": "2026-12-15T06:45:15.554Z",
+  "result": "PASS",
+  "scope": "Published HTTP response, file identity, cache headers and Range support; not browser visual verification",
+  "records": [
+    {
+      "kind": "page",
+      "lang": "ja",
+      "url": "https://ratemaru88-blip.github.io/teamerry-forest/forest.html?lang=ja&v=20261214-winter-c1",
+      "status": 200,
+      "cacheControl": "max-age=600",
+      "etag": "W/\"6b208e0e-2b8d\""
+    },
+    {
+      "kind": "page",
+      "lang": "en",
+      "url": "https://ratemaru88-blip.github.io/teamerry-forest/forest.html?lang=en&v=20261214-winter-c1",
+      "status": 200,
+      "cacheControl": "max-age=600",
+      "etag": "W/\"6b208e0e-2b8d\""
+    },
+    {
+      "kind": "script",
+      "file": "forest-environment-core.js",
+      "status": 200,
+      "bytes": 17763,
+      "sha256": "728aa66a703992cec56518fdd9370e701229ed1617fad90fcaf3190937f8eab5",
+      "cacheControl": "max-age=600"
+    },
+    {
+      "kind": "script",
+      "file": "forest-winter-config.js",
+      "status": 200,
+      "bytes": 8246,
+      "sha256": "2be73ab572716f2d4263c37ede887ead176211aa6297ff5e82a8c8f2f5311b9a",
+      "cacheControl": "max-age=600"
+    },
+    {
+      "kind": "script",
+      "file": "forest-winter-media.js",
+      "status": 200,
+      "bytes": 5951,
+      "sha256": "88f044cf20610a92328ff7d3fdaa5f33017145c85dcd6285277efd2d06bb9037",
+      "cacheControl": "max-age=600"
+    },
+    {
+      "kind": "script",
+      "file": "forest-winter-atmosphere.js",
+      "status": 200,
+      "bytes": 3602,
+      "sha256": "8a260b6d5108975d9c134da5c9fc83550b15fe26af58be7f4518622e0317c581",
+      "cacheControl": "max-age=600"
+    },
+    {
+      "kind": "script",
+      "file": "forest-winter-ui.js",
+      "status": 200,
+      "bytes": 3259,
+      "sha256": "7e33a399649c4ef748251c1abed657d95997ce9f759870d2cc6393774adeeaea",
+      "cacheControl": "max-age=600"
+    },
+    {
+      "kind": "script",
+      "file": "forest-winter-runtime.js",
+      "status": 200,
+      "bytes": 6316,
+      "sha256": "ecde2336a0d2760d58a1dea253c94d1de8d5028e06203b3cfc209af699e24604",
+      "cacheControl": "max-age=600"
+    },
+    {
+      "kind": "video",
+      "slot": "day",
+      "url": "https://ratemaru88-blip.github.io/teamerry-forest/assets/winter/20261214-winter-c1/forest_winter_day.webm",
+      "status": 200,
+      "bytes": 1945100,
+      "sha256": "44fdfad0ddc1d90e2ed3e01436949d0e30f6bb315cae4ac686ef146d193d16a9",
+      "cacheControl": "max-age=600",
+      "etag": "\"6b208e0e-1dae0c\"",
+      "rangeStatus": 206,
+      "contentRange": "bytes 0-1023/1945100"
+    },
+    {
+      "kind": "poster",
+      "slot": "day",
+      "url": "https://ratemaru88-blip.github.io/teamerry-forest/assets/winter/20261214-winter-c1/forest_winter_day.webp",
+      "status": 200,
+      "bytes": 458226,
+      "sha256": "09a28b36a9380422e1038d5e01b0bfed41ce7c13387651f9d63361cbfe813fb9",
+      "cacheControl": "max-age=600",
+      "etag": "\"6b208e0e-6fdf2\""
+    },
+    {
+      "kind": "reserveVideo",
+      "slot": "day",
+      "url": "https://ratemaru88-blip.github.io/teamerry-forest/assets/winter/20261214-winter-c1/forest_winter_day_mobile.webm",
+      "status": 200,
+      "bytes": 752306,
+      "sha256": "ef9ea10f83443250e866865d9aeab00d7e4fa17258cb5dc2fab62cb1e5502a4e",
+      "cacheControl": "max-age=600",
+      "etag": "\"6b208e0e-b7ab2\""
+    },
+    {
+      "kind": "video",
+      "slot": "evening-a",
+      "url": "https://ratemaru88-blip.github.io/teamerry-forest/assets/winter/20261214-winter-c1/forest_winter_evening_a.webm",
+      "status": 200,
+      "bytes": 1908703,
+      "sha256": "e77006b0c3a00aa6eef6d1369bcccd60c22f1cce144f6384f8e8a2b192723641",
+      "cacheControl": "max-age=600",
+      "etag": "\"6b208e0e-1d1fdf\"",
+      "rangeStatus": 206,
+      "contentRange": "bytes 0-1023/1908703"
+    },
+    {
+      "kind": "poster",
+      "slot": "evening-a",
+      "url": "https://ratemaru88-blip.github.io/teamerry-forest/assets/winter/20261214-winter-c1/forest_winter_evening_a.webp",
+      "status": 200,
+      "bytes": 461348,
+      "sha256": "575c33f14cd0d7fe7f4028744ce9a6ab4a0444bb9e81e051945929fe194b3d49",
+      "cacheControl": "max-age=600",
+      "etag": "\"6b208e0e-70a24\""
+    },
+    {
+      "kind": "reserveVideo",
+      "slot": "evening-a",
+      "url": "https://ratemaru88-blip.github.io/teamerry-forest/assets/winter/20261214-winter-c1/forest_winter_evening_a_mobile.webm",
+      "status": 200,
+      "bytes": 754295,
+      "sha256": "79ee50e6cff4df3f377bf210a84f2cf672640c4b8bf6fe9a618d5686c9228da2",
+      "cacheControl": "max-age=600",
+      "etag": "\"6b208e0e-b8277\""
+    },
+    {
+      "kind": "video",
+      "slot": "evening-b",
+      "url": "https://ratemaru88-blip.github.io/teamerry-forest/assets/winter/20261214-winter-c1/forest_winter_evening_b.webm",
+      "status": 200,
+      "bytes": 1819416,
+      "sha256": "5b843f9b348b84ca4c5cbb48910908db368ce13d4c13308b86f81426f78a1c1b",
+      "cacheControl": "max-age=600",
+      "etag": "\"6b208e0e-1bc318\"",
+      "rangeStatus": 206,
+      "contentRange": "bytes 0-1023/1819416"
+    },
+    {
+      "kind": "poster",
+      "slot": "evening-b",
+      "url": "https://ratemaru88-blip.github.io/teamerry-forest/assets/winter/20261214-winter-c1/forest_winter_evening_b.webp",
+      "status": 200,
+      "bytes": 437020,
+      "sha256": "f5498a7eb81cb840d63e3855badde018ca0d17a6100fe751fd48bdee40496f9b",
+      "cacheControl": "max-age=600",
+      "etag": "\"6b208e0e-6ab1c\""
+    },
+    {
+      "kind": "reserveVideo",
+      "slot": "evening-b",
+      "url": "https://ratemaru88-blip.github.io/teamerry-forest/assets/winter/20261214-winter-c1/forest_winter_evening_b_mobile.webm",
+      "status": 200,
+      "bytes": 775070,
+      "sha256": "21aac69411ea6ca45caf0f4997e49f14201031333e3f9982e9befd8d306de84f",
+      "cacheControl": "max-age=600",
+      "etag": "\"6b208e0e-bd39e\""
+    },
+    {
+      "kind": "video",
+      "slot": "night",
+      "url": "https://ratemaru88-blip.github.io/teamerry-forest/assets/winter/20261214-winter-c1/forest_winter_night.webm",
+      "status": 200,
+      "bytes": 2018380,
+      "sha256": "b2893ff9e00a8c96aea0fbbfda94ac6630e539bfa3c707be5ec104b29a728ab4",
+      "cacheControl": "max-age=600",
+      "etag": "\"6b208e0e-1ecc4c\"",
+      "rangeStatus": 206,
+      "contentRange": "bytes 0-1023/2018380"
+    },
+    {
+      "kind": "poster",
+      "slot": "night",
+      "url": "https://ratemaru88-blip.github.io/teamerry-forest/assets/winter/20261214-winter-c1/forest_winter_night.webp",
+      "status": 200,
+      "bytes": 469410,
+      "sha256": "bd1cf214e6e652c2a1a8356ba227c17c07e193f3653e29697f7e602198895838",
+      "cacheControl": "max-age=600",
+      "etag": "\"6b208e0e-729a2\""
+    },
+    {
+      "kind": "reserveVideo",
+      "slot": "night",
+      "url": "https://ratemaru88-blip.github.io/teamerry-forest/assets/winter/20261214-winter-c1/forest_winter_night_mobile.webm",
+      "status": 200,
+      "bytes": 778011,
+      "sha256": "bde85bf3de91dc2bea5158e63ffd470642d81425a99cda747354af5b62399c3e",
+      "cacheControl": "max-age=600",
+      "etag": "\"6b208e0e-bdf1b\""
+    }
+  ]
+}
