@@ -30,7 +30,7 @@ function create({data,api,getCanvas,getActor,onState,onFinish}){
  else if(phase==='settle'){draw(frontWalk,frontWalk.stopIndex,from);if(elapsed>=400){finish();return;}}
  raf=requestAnimationFrame(tick);
  }raf=requestAnimationFrame(tick);return true;}
- return{get active(){return active;},start,cancel,bind:applyWeather,speechEnded(){speechDone=true;},setWeather(value){if(active||api.dialogue.snapshot().active)return false;if(!Object.hasOwn(settings.weatherAssets,value))return false;weather=value;applyWeather();return true;},snapshot(){return{active,kind,phase,weather,weatherCount,lastWeather,canvasDepth:getCanvas()?.style.zIndex,occluderDepth,normalDepth,elapsedMs:active?Math.max(0,performance.now()-started):0};}};
+ return{get active(){return active;},start,cancel,bind:applyWeather,speechEnded(){speechDone=true;},setWeather(value){if(!Object.hasOwn(settings.weatherAssets,value))return false;weather=value;applyWeather();return true;},snapshot(){return{active,kind,phase,weather,weatherCount,lastWeather,canvasDepth:getCanvas()?.style.zIndex,occluderDepth,normalDepth,elapsedMs:active?Math.max(0,performance.now()-started):0};}};
 }
 root.MaltRoomRoutes={create,ease,mix};if(typeof module!=='undefined')module.exports=root.MaltRoomRoutes;
 })(typeof window==='undefined'?globalThis:window);
