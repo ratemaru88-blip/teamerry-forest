@@ -1,0 +1,47 @@
+[
+  {
+    "area": "hokkaido",
+    "place": "noboribetsu",
+    "onlySelectedBackground": true,
+    "officialLink": true,
+    "aiCaption": true,
+    "closeFocus": true,
+    "triviaNavigation": true
+  },
+  {
+    "area": "tohoku",
+    "place": "sukkayu",
+    "onlySelectedBackground": true,
+    "officialLink": true,
+    "aiCaption": true,
+    "closeFocus": true,
+    "triviaNavigation": true
+  },
+  {
+    "area": "kanto",
+    "place": "hakone",
+    "onlySelectedBackground": true,
+    "officialLink": true,
+    "aiCaption": true,
+    "closeFocus": true,
+    "triviaNavigation": true
+  },
+  {
+    "area": "chubu",
+    "place": "wakura",
+    "onlySelectedBackground": true,
+    "officialLink": true,
+    "aiCaption": true,
+    "closeFocus": true,
+    "triviaNavigation": true
+  },
+  {
+    "area": "kansai",
+    "place": "yunomine",
+    "onlySelectedBackground": true,
+    "officialLink": true,
+    "aiCaption": true,
+    "closeFocus": true,
+    "triviaNavigation": true
+  }
+]

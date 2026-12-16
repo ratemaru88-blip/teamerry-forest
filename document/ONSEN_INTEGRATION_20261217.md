@@ -4,17 +4,21 @@
 
 ## 公開状況
 
-作業ブランチ `feature/onsen-content-20261217` で統合。正式サイトへの統合・PUSHは総監督承認後。
+作業ブランチ `feature/onsen-content-20261217` で統合。総監督から「プッシュしてください。」の承認を受け、2026-12-17に `main` へPUSHし、正式公開した。
+公開コードコミット: `280fe00d2f21a6ca4affaf0727547d7d200c9aa5`。
 公開前基準コミット: `e2cf37d1a0e96855ce11a63835e59126892a1d72`。
-GitHub Pages設定をAPIで確認: `main` の `/docs`、現在の公開ビルドも同コミット。
+GitHub Pages設定をAPIで確認: `main` の `/docs`。公開コードコミットのビルド成功を2026-12-17 02:14:16 JSTの更新記録で確認。
 
 - 正式サイト: https://ratemaru88-blip.github.io/teamerry-forest/
+- 正式温泉郷: https://ratemaru88-blip.github.io/teamerry-forest/yunokaori.html?lang=ja&opening=done
+- 温泉雑学: https://ratemaru88-blip.github.io/teamerry-forest/onsen-guide/?lang=ja#trivia
+- 温泉巡り: https://ratemaru88-blip.github.io/teamerry-forest/onsen-guide/?lang=en#onsen
 - 承認用ローカルTEST: http://127.0.0.1:18948/yunokaori.html?lang=ja&opening=done
 - 英語TEST: http://127.0.0.1:18948/yunokaori.html?lang=en&opening=done
 - 中部: http://127.0.0.1:18948/onsen-guide/?lang=ja&view=chubu&place=wakura#onsen
 - 関西: http://127.0.0.1:18948/onsen-guide/?lang=en&view=kansai&place=yunomine#onsen
 
-上記TESTはこのPCのローカルサーバー。正式公開URLの検証・公開コミットIDは承認後に追記する。
+ローカルTESTはこのPCのローカルサーバー。正式公開URLの検証結果は末尾に記録。
 
 ## ZIP確認結果と保全
 
@@ -73,7 +77,7 @@ READMEには制作途中の説明も残るため、最新の差分資料と実�
 
 - Museの権利台帳では、背景・絵はがきはTeaMerry制作のAI生成素材、全国MAPは自作模式図、案内役はTeaMerry公式絵の切り抜き。外部写真の転載はないとの制作記録を保持。
 - 採用した画像35点は、各ZIP内の完成画像とのSHA-256一致を確認。生成原本・中間画像・加工プログラム・旧背景・制作スクリーンショットは公開フォルダーに含めない。
-- 台帳の「正式公開はユーザー承認後」という履歴は改変せず保持。本統合は総監督の公開承認待ち。
+- 台帳の「正式公開はユーザー承認後」という履歴は改変せず保持。本統合の公開は2026-12-17に総監督から承認を受けた。
 - 権利不明として新たに公開へ追加した素材はない。権利確認は制作台帳・提供された素材に基づく。第1期の生成工程原本や全国MAP生成スクリプトは元ZIPに収録されていないため、原本からの再生成検証は未実施。
 - 公式サイトと出典は47 URL。直接取得45件でHTTP 200・転送先・ページタイトルを確認。直接取得に失敗した国土地理院とJNTOの2件はWeb閲覧で到達を確認。リンク先の営業状況・内容は将来変動する。
 - 温泉定義と入浴注意の主要記載を[環境省の定義](https://www.env.go.jp/nature/onsen/point/index.html)・[入浴注意の通知](https://www.env.go.jp/nature/onsen/pdf/2-5_p_11.pdf)で照合。
@@ -129,4 +133,15 @@ READMEには制作途中の説明も残るため、最新の差分資料と実�
 - 操作検証・画面記録の全量: `onsen-qa-20261217/`
 - ローカルプレビュー起動: 作業基点で `node onsen-preview.cjs`（ポート18948）。
 
-正式公開後、この報告に公開日時・公開コミットID・実URLでの日英PC/Mobile確認結果を追記する。
+## 正式公開後の確認（2026-12-17）
+
+- 公開コード: [280fe00d2f21a6ca4affaf0727547d7d200c9aa5](https://github.com/ratemaru88-blip/teamerry-forest/commit/280fe00d2f21a6ca4affaf0727547d7d200c9aa5)。強制PUSHなし、公開前のmainからのfast-forward。
+- Pagesビルド成功後、正式URLでPC 1440px／Mobile 390px × 日英の4通りを確認。両コーナーへの入口・つぶやきの開閉・記事・ピン復帰・温泉郷と森の往復が成功。コンソールエラー・JS実行エラー・記録対象のHTTPエラーは0件。
+- 公開URLで5地域それぞれの直接リンク、タップでのピン選択・絵はがき・公式リンク・AI生成表記、雑学の前後移動と閉じる操作を確認。
+- 地方へ直接入る場合、選択地方の背景1枚のみを取得し、全国や別地方の背景を余分に取得しないことを確認。
+- HTML・JS・CSS・両JSON・札なしボタン画像4枚の計12ファイルを正式URLから取得し、承認済みファイルとのSHA-256一致を確認（テキストの改行コード差を正規化）。
+- このPCの回線で、4倍CPU負荷のMobileエミュレーションによる東北直接表示は約0.67秒、取得リソース約0.98MBの測定例。実機Mobile・Safari・回線別の性能検証は未実施。
+- 公開直前にも和倉温泉の公式宿泊情報を再確認し、記事の営業再開11軒・一部仮営業という記載に変更がないことを確認した。
+- 証跡: `document/onsen-public-qa-20261217/assets.json`、`smoke.json`、`supplement.json`。
+
+本報告書と公開後の検証記録の追記は文書のみの更新であり、上記で確認した公開プログラム・記事・画像は変更していない。

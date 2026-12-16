@@ -1,0 +1,62 @@
+[
+  {
+    "path": "yunokaori.html",
+    "status": 200,
+    "hash": "e2c3c305fed8a5c57c4c6ca43d0902bf7e95d9cf4b7e9b694ea3938c5b8983bd"
+  },
+  {
+    "path": "yunokaori.js",
+    "status": 200,
+    "hash": "ea1b165b8af0b49be44b81c79de29921b484965a72dd9e8de445e7d31eabcd94"
+  },
+  {
+    "path": "js/yunokaori-localization.js",
+    "status": 200,
+    "hash": "78fbda6bd492554a339743f03e5c722aa4be1c7546af57ded90ecc9980c91434"
+  },
+  {
+    "path": "onsen-guide/index.html",
+    "status": 200,
+    "hash": "53c889687258eb34e5a94f79949334752a7ec5246a18504b45b9a9dd1beb0139"
+  },
+  {
+    "path": "onsen-guide/js/app.js",
+    "status": 200,
+    "hash": "a3b2cf18e6005fd59d1bf4e578488405aa3c8629623a13cf964738b2e96f8514"
+  },
+  {
+    "path": "onsen-guide/css/style.css",
+    "status": 200,
+    "hash": "427490ed91db5c4e970048650cde2e045486b0fcfd90b3cc153158b3f771e965"
+  },
+  {
+    "path": "onsen-guide/data/onsen.json",
+    "status": 200,
+    "hash": "4b44ff58af328a2637fa6550ca7b21844e83e461e8e5c8949801e869edd1852b"
+  },
+  {
+    "path": "onsen-guide/data/trivia.json",
+    "status": 200,
+    "hash": "952eddfff18a18f24d4287e61b10bc5a770c8208e285b0cafa39efd4ad173564"
+  },
+  {
+    "path": "assets/images/yunokaori/menu/jp/zatugaku_jp.webp",
+    "status": 200,
+    "hash": "c2f7c71d23f9d0412805a478bc985a4438937994e56205367593e9761155a2da"
+  },
+  {
+    "path": "assets/images/yunokaori/menu/jp/onsen_meguri_jp.webp",
+    "status": 200,
+    "hash": "c966b7d735cad42e0b9d449e7546717161b42bf8e3da0a41503b9a528be494bc"
+  },
+  {
+    "path": "assets/images/yunokaori/menu/en/zatugaku_en.webp",
+    "status": 200,
+    "hash": "e23fc227bd2053e3652beb8b1ef9a34fc1724446d78030185346b2d447912f76"
+  },
+  {
+    "path": "assets/images/yunokaori/menu/en/onsen_meguri_en.webp",
+    "status": 200,
+    "hash": "d943cdfb7536c405ae427d45a5349672c15362405dc714a1974781098400dbea"
+  }
+]
