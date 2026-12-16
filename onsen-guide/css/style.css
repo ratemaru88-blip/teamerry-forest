@@ -1,0 +1,306 @@
+/* 湯の香り温泉郷「温泉雑学・温泉巡り」独立TEST
+   世界観: 温かみのある3Dクレー / 木材・自然素材・古い旅日記
+   色: 深緑・木茶・生成り・湯気の白。外部依存なし。 */
+:root{
+  --green:#23483a; --green-2:#2f5d4a; --moss:#7d9b76;
+  --wood:#7a5230; --wood-dark:#5b3b21; --wood-light:#a97c50;
+  --paper:#f7f0dd; --paper-2:#efe3c8; --ink:#33302a; --ink-soft:#5c5648;
+  --steam:#fffdf6; --accent:#b5502f; --gold:#c99a3f;
+  --radius:18px; --shadow:0 10px 28px rgba(59,43,24,.18);
+  --font:"Hiragino Maru Gothic ProN","Hiragino Sans","Yu Gothic UI","Yu Gothic",Meiryo,system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--font);color:var(--ink);line-height:1.75;
+  background:
+    radial-gradient(900px 500px at 85% -5%,rgba(255,253,246,.9),transparent 60%),
+    linear-gradient(180deg,#dce8d8 0,#f2ead2 340px,var(--paper) 100%);}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--green);color:#fff;padding:.6em 1em;z-index:50}
+.skip-link:focus{left:8px;top:8px}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:40;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  padding:.55rem clamp(.8rem,4vw,2rem);background:rgba(35,72,58,.94);color:#fff;box-shadow:0 4px 16px rgba(0,0,0,.18)}
+.return-link{color:#fff;text-decoration:none;font-weight:700;padding:.35em .8em;border:1.5px solid rgba(255,255,255,.55);border-radius:999px}
+.return-link:hover{background:rgba(255,255,255,.14)}
+.lang-switch{display:flex;gap:.35rem}
+.lang-switch button{font:inherit;cursor:pointer;border:1.5px solid rgba(255,255,255,.55);background:transparent;color:#fff;
+  padding:.3em .9em;border-radius:999px}
+.lang-switch button[aria-pressed="true"]{background:var(--paper);color:var(--green);font-weight:700}
+
+main{max-width:1080px;margin:0 auto;padding:0 clamp(.9rem,4vw,2rem) 3rem}
+
+/* hero */
+.hero{position:relative;margin-top:1.2rem;border-radius:26px;overflow:hidden;box-shadow:var(--shadow);
+  background:linear-gradient(160deg,var(--green-2),var(--green) 55%,#17352a)}
+.hero-media{position:absolute;inset:0}
+.hero-media img{width:100%;height:100%;object-fit:cover;display:block}
+.hero-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(23,53,42,.18),rgba(23,53,42,.55))}
+.steam{position:absolute;bottom:8%;width:64px;height:150px;border-radius:50%;filter:blur(14px);
+  background:radial-gradient(ellipse at center,rgba(255,253,246,.85),transparent 70%);animation:rise 6s ease-in-out infinite}
+.steam-a{left:12%}.steam-b{left:46%;animation-delay:2s}.steam-c{right:12%;animation-delay:4s}
+@keyframes rise{0%,100%{transform:translateY(14px) scaleX(1);opacity:.55}50%{transform:translateY(-22px) scaleX(1.25);opacity:.95}}
+@media (prefers-reduced-motion:reduce){.steam{animation:none}html{scroll-behavior:auto}}
+.hero-card{position:relative;padding:clamp(1.6rem,5vw,3.2rem);color:var(--steam);text-align:center}
+.hero-kicker{letter-spacing:.35em;font-size:.8rem;margin:0;opacity:.9}
+.hero-card h1{margin:.2em 0;font-size:clamp(2rem,6vw,3.4rem);line-height:1.25;text-shadow:0 3px 14px rgba(0,0,0,.35)}
+.hero-en{display:block;font-size:.42em;letter-spacing:.18em;font-weight:600;opacity:.92}
+.hero-welcome{max-width:34em;margin:.6em auto 1.4em;font-size:clamp(1rem,2.6vw,1.15rem)}
+.corner-nav{display:grid;grid-template-columns:1fr 1fr;gap:1rem;max-width:720px;margin:0 auto}
+.corner-card{display:flex;flex-direction:column;align-items:center;gap:.25rem;text-decoration:none;color:var(--ink);
+  background:linear-gradient(180deg,var(--steam),var(--paper-2));border-radius:var(--radius);padding:1.1rem 1rem 1.25rem;
+  box-shadow:var(--shadow);border:2px solid rgba(122,82,48,.35);transition:transform .18s}
+.corner-card:hover{transform:translateY(-4px) rotate(-.4deg)}
+.corner-media{position:relative;width:100%;aspect-ratio:16/8;border-radius:12px;overflow:hidden;display:grid;place-items:center;
+  background:radial-gradient(circle at 50% 85%,#cfe3d2,#8fb39a 60%,var(--green-2))}
+.corner-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.corner-fallback{font-size:2.6rem}
+.corner-name{font-size:1.45rem;font-weight:800;color:var(--green)}
+.corner-desc{color:var(--ink-soft);font-size:.95rem}
+
+.status{min-height:1.6em;text-align:center;color:var(--ink-soft)}
+.load-error{background:#fbe9e2;border:2px solid var(--accent);border-radius:var(--radius);padding:1.1rem 1.3rem;margin:1rem 0}
+.load-error code{background:rgba(0,0,0,.08);padding:.1em .45em;border-radius:6px}
+
+/* sections */
+.section{margin-top:3rem;scroll-margin-top:76px}
+.section-head{display:flex;align-items:center;gap:1rem;margin-bottom:1.2rem}
+.section-head h2{margin:0;font-size:clamp(1.6rem,4.5vw,2.2rem);color:var(--green)}
+.section-head p{margin:.15em 0 0;color:var(--ink-soft)}
+.wood-sign{flex:none;width:58px;height:58px;display:grid;place-items:center;font-size:1.7rem;color:#fff;border-radius:14px;
+  background:linear-gradient(160deg,var(--wood-light),var(--wood) 60%,var(--wood-dark));
+  box-shadow:inset 0 0 0 3px rgba(255,255,255,.18),var(--shadow);transform:rotate(-3deg)}
+.head-illust{margin-left:auto;width:104px;height:104px;object-fit:cover;border-radius:50%;
+  border:4px solid var(--steam);box-shadow:var(--shadow)}
+
+/* trivia 木札カード */
+.trivia-list,.onsen-list{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+.trivia-list{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+.trivia-card{width:100%;height:100%;text-align:left;font:inherit;cursor:pointer;color:var(--ink);
+  background:linear-gradient(175deg,#c99a63,#a97c50 55%,#8a6238);border:none;border-radius:16px;padding:1.15rem 1.2rem 1.3rem;
+  box-shadow:var(--shadow),inset 0 0 0 3px rgba(255,248,230,.35);position:relative;transition:transform .18s}
+.trivia-card::before{content:"";position:absolute;top:10px;left:50%;transform:translateX(-50%);width:14px;height:14px;border-radius:50%;
+  background:var(--paper);box-shadow:inset 0 2px 4px rgba(0,0,0,.35)}
+.trivia-card:hover{transform:translateY(-4px) rotate(-.5deg)}
+.trivia-icon{display:block;font-size:2rem;margin-top:.7rem}
+.trivia-card h3{margin:.3em 0;color:#fff8ea;font-size:1.2rem;line-height:1.45}
+.trivia-card p{margin:0;color:#f3e6cd;font-size:.95rem}
+
+/* article / detail */
+.article{margin-top:1.4rem;background:linear-gradient(180deg,var(--steam),var(--paper));border:2px solid rgba(122,82,48,.3);
+  border-radius:22px;padding:clamp(1.3rem,4vw,2.4rem);box-shadow:var(--shadow)}
+.article h3{margin:.1em 0 .4em;font-size:clamp(1.4rem,4vw,1.9rem);color:var(--green);line-height:1.4}
+.article .lead{font-size:1.08rem;color:var(--ink-soft)}
+.article .body p{margin:.8em 0}
+.fact-box{background:#eef3e4;border-left:6px solid var(--moss);border-radius:12px;padding:1rem 1.2rem;margin:1.2rem 0}
+.fact-box strong{color:var(--green)}
+.sources{margin-top:1.4rem;border-top:1.5px dashed rgba(122,82,48,.45);padding-top:.9rem;font-size:.92rem;color:var(--ink-soft)}
+.sources h4{margin:0 0 .4em;color:var(--wood-dark)}
+.sources ul{margin:0;padding-left:1.2em}
+.sources a,.official-link{color:var(--accent);word-break:break-all}
+.article-nav{display:flex;justify-content:space-between;gap:.8rem;margin-top:1.6rem;flex-wrap:wrap}
+.btn{font:inherit;cursor:pointer;border-radius:999px;padding:.55em 1.3em;border:2px solid var(--green);
+  background:var(--green);color:#fff;font-weight:700}
+.btn.secondary{background:transparent;color:var(--green)}
+.btn:disabled{opacity:.38;cursor:not-allowed}
+.btn:hover:not(:disabled){filter:brightness(1.12)}
+
+/* map */
+.map-wrap{background:linear-gradient(180deg,#e8f0e2,#f7f0dd);border:2px solid rgba(47,93,74,.3);
+  border-radius:22px;padding:1rem;box-shadow:var(--shadow);text-align:center}
+#japan-map{width:min(100%,680px);height:auto}
+#japan-map .islands path{fill:#b9cf9f;stroke:var(--green-2);stroke-width:3;stroke-linejoin:round}
+.map-pin{cursor:pointer}
+.map-pin circle{fill:var(--accent);stroke:#fff;stroke-width:3}
+.map-leader{stroke:rgba(91,59,33,.55);stroke-width:1.6;stroke-dasharray:3 3;pointer-events:none}
+.map-pin text{font-size:16px;font-weight:700;fill:var(--wood-dark);paint-order:stroke;stroke:#f7f0dd;stroke-width:4}
+.map-pin:hover circle,.map-pin:focus-visible circle{fill:var(--gold)}
+.map-pin:focus{outline:none}
+.map-note{margin:.4em 0 0;color:var(--ink-soft);font-size:.88rem}
+
+/* onsen 絵はがきカード（写真・AI画像なし） */
+.onsen-list{grid-template-columns:repeat(auto-fill,minmax(260px,1fr));margin-top:1.4rem}
+.postcard{width:100%;height:100%;text-align:left;font:inherit;cursor:pointer;color:var(--ink);position:relative;
+  background:var(--steam);border:1px solid #ddd2b8;border-radius:10px;padding:1.15rem 1.2rem 1.3rem;
+  box-shadow:0 8px 22px rgba(59,43,24,.16);transition:transform .18s;overflow:hidden}
+.postcard::before{content:"";position:absolute;inset:0 0 auto;height:10px;
+  background:repeating-linear-gradient(45deg,var(--accent) 0 14px,var(--steam) 14px 28px,var(--green-2) 28px 42px,var(--steam) 42px 56px)}
+.postcard:hover{transform:translateY(-4px) rotate(.5deg)}
+.postcard .region{display:inline-block;margin-top:.5rem;background:#eef3e4;color:var(--green);font-weight:700;
+  font-size:.85rem;padding:.12em .8em;border-radius:999px}
+.postcard h3{margin:.45em 0 .25em;font-size:1.3rem;color:var(--wood-dark);line-height:1.4}
+.postcard .location{margin:0;color:var(--ink-soft);font-size:.92rem}
+.postcard .intro{margin:.6em 0 0;font-size:.97rem;
+  display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.stamp{position:absolute;right:14px;bottom:12px;width:74px;height:74px;border:3px solid rgba(181,80,47,.75);border-radius:50%;
+  color:rgba(181,80,47,.85);display:grid;place-items:center;text-align:center;font-size:.68rem;font-weight:800;line-height:1.35;
+  transform:rotate(-12deg);padding:.4em;pointer-events:none;background:rgba(255,253,246,.35)}
+.postcard-detail{position:relative;overflow:hidden}
+.postcard-detail::before{content:"";position:absolute;inset:0 0 auto;height:12px;
+  background:repeating-linear-gradient(45deg,var(--accent) 0 14px,var(--steam) 14px 28px,var(--green-2) 28px 42px,var(--steam) 42px 56px)}
+.detail-meta{color:var(--ink-soft);margin:.2em 0 1em}
+.detail-section{margin:1.15rem 0}
+.detail-section h4{margin:0 0 .35em;color:var(--green);font-size:1.12rem}
+.detail-section h4::before{content:"♨ ";color:var(--accent)}
+.detail-section p{margin:0}
+.official-box{background:#f3ead2;border:1.5px dashed var(--wood-light);border-radius:14px;padding:1rem 1.2rem;margin-top:1.4rem}
+
+.site-footer{text-align:center;color:var(--ink-soft);margin-top:3.2rem;font-size:.92rem}
+
+@media (max-width:640px){
+  .corner-nav{grid-template-columns:1fr}
+  .head-illust{display:none}
+  .section-head{gap:.7rem}
+  .article-nav .btn{flex:1}
+  .map-pin text{font-size:20px}
+}
+
+/* 茶々爺のぶらり温泉巡り（地方別・絵本風MAP）レイヤー構成:
+   1: .map-bg 背景 / 2: .map-icons アイコン・文字・クリック領域 / 3: .guide-layer 茶々爺＋吹き出し */
+.area-map{margin-bottom:1.6rem}
+.area-map h3{margin:0;font-size:clamp(1.35rem,4vw,1.8rem);color:var(--green)}
+.area-map-lead{margin:.2em 0 .9em;color:var(--ink-soft)}
+.region-tabs{display:flex;flex-wrap:wrap;gap:.45rem;margin-bottom:.9rem}
+.region-tab{font:inherit;cursor:pointer;border-radius:999px;padding:.42em 1.05em;font-weight:700;
+  border:2px solid var(--wood-light);background:linear-gradient(180deg,var(--steam),var(--paper-2));color:var(--wood-dark)}
+.region-tab.active{background:var(--green);border-color:var(--green);color:#fff}
+.region-tab:disabled{opacity:.45;cursor:not-allowed}
+.region-tab .soon{font-size:.75em;font-weight:600}
+.map-stage{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  border:3px solid rgba(122,82,48,.45);background:#e8f0e2;aspect-ratio:16/10}
+.map-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.map-icons{position:absolute;inset:0}
+.map-icon{position:absolute;transform:translate(-50%,-100%);font:inherit;cursor:pointer;background:none;border:none;
+  display:flex;flex-direction:column;align-items:center;gap:.15rem;padding:.2rem;min-width:64px;min-height:56px}
+.map-icon-pin{width:44px;height:44px;display:grid;place-items:center;font-size:1.35rem;color:#fff;border-radius:50% 50% 50% 6px;
+  transform:rotate(-45deg);background:radial-gradient(circle at 35% 30%,#d97a52,var(--accent) 65%,#8f3c20);
+  box-shadow:0 6px 14px rgba(59,43,24,.4),inset 0 0 0 3px rgba(255,253,246,.65);transition:transform .18s}
+.map-icon-glyph{transform:rotate(45deg);display:block}
+.map-icon:hover .map-icon-pin,.map-icon:focus-visible .map-icon-pin{transform:rotate(-45deg) scale(1.14)}
+.map-icon.selected .map-icon-pin{background:radial-gradient(circle at 35% 30%,#e3bc66,var(--gold) 65%,#9a742a)}
+.map-icon-label{font-weight:800;font-size:.92rem;color:var(--wood-dark);background:rgba(255,253,246,.92);
+  padding:.08em .7em;border-radius:999px;border:1.5px solid rgba(122,82,48,.5);box-shadow:0 3px 8px rgba(59,43,24,.25);white-space:nowrap}
+.guide-layer{position:absolute;right:1.2%;bottom:0;display:flex;align-items:flex-end;gap:.4rem;max-width:min(52%,430px);pointer-events:none}
+.guide-chachajii{width:clamp(74px,14vw,138px);height:auto;display:block;filter:drop-shadow(0 8px 12px rgba(59,43,24,.35))}
+.guide-bubble{pointer-events:auto;background:rgba(255,253,246,.96);border:2px solid rgba(122,82,48,.55);
+  border-radius:16px 16px 4px 16px;padding:.75rem .95rem;margin-bottom:12%;box-shadow:var(--shadow);font-size:.95rem;line-height:1.65}
+.guide-bubble p{margin:0}
+.guide-bubble .guide-name{font-weight:800;color:var(--green);margin-bottom:.2em}
+.guide-open{margin-top:.55rem;padding:.35em 1.1em;font-size:.92rem}
+@media (max-width:640px){
+  .map-stage{aspect-ratio:4/3.4}
+  .map-bg{object-position:38% 50%}
+  .map-icon{min-width:56px}
+  .map-icon-pin{width:38px;height:38px;font-size:1.15rem}
+  .map-icon-label{font-size:.8rem}
+  /* 茶々爺＋吹き出しはJSで地図の下へ移動する（地図とピンを隠さない） */
+  .guide-layer{position:static;max-width:none;margin-top:.8rem;align-items:center}
+  .guide-chachajii{width:92px;flex:none}
+  .guide-bubble{flex:1;font-size:.92rem;margin-bottom:0;padding:.7rem .85rem;
+    border-radius:16px 16px 16px 4px;max-height:190px;overflow-y:auto}
+}
+
+/* 全国MAP→地方MAP遷移（第1段階）: 背景/効果/アイコン/茶々爺/UIを独立レイヤー管理 */
+.map-fx{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.map-fx .fx-steam{position:absolute;width:54px;height:110px;border-radius:50%;filter:blur(13px);
+  background:radial-gradient(ellipse at center,rgba(255,253,246,.8),transparent 70%);animation:rise 7s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.map-fx .fx-steam{animation:none}}
+.map-back{position:absolute;left:12px;top:12px;z-index:5;font:inherit;cursor:pointer;font-weight:700;
+  border:2px solid rgba(122,82,48,.55);background:rgba(255,253,246,.94);color:var(--wood-dark);
+  border-radius:999px;padding:.42em 1.1em;box-shadow:0 4px 12px rgba(59,43,24,.3)}
+.map-back:hover{background:var(--paper-2)}
+.region-icon .map-icon-label{font-size:1rem;padding:.14em .95em}
+.region-icon.coming-soon .map-icon-pin{background:radial-gradient(circle at 35% 30%,#b9ac93,#8d8271 65%,#6d6355)}
+.region-icon .soon{font-size:.72em;font-weight:600;color:var(--ink-soft)}
+.detail-postcard{margin:0 0 1.2rem}
+.detail-postcard img{width:100%;height:auto;display:block;border-radius:14px;border:6px solid var(--steam);
+  box-shadow:var(--shadow)}
+.detail-postcard figcaption{margin-top:.45rem;color:var(--ink-soft);font-size:.85rem;text-align:center}
+.guide-quote{background:#eef3e4;border-left:6px solid var(--moss);border-radius:12px;padding:1rem 1.2rem;margin-top:1.4rem}
+.guide-quote-name{font-weight:800;color:var(--green)}
+.guide-quote p{margin:.25em 0 0}
+@media (max-width:640px){
+  .region-icon .map-icon-label{font-size:.78rem;padding:.1em .6em}
+  .region-icon{min-width:52px}
+  .guide-bubble{max-height:none;overflow:visible}
+}
+@media (max-width:640px){
+  .map-stage[data-view="national"]{aspect-ratio:16/10}
+  .map-stage[data-view="national"] .map-bg{object-position:center}
+  .region-icon .soon{display:none}
+  .region-icon .map-icon-pin{width:32px;height:32px;font-size:1rem}
+  .region-icon .map-icon-label{font-size:.72rem}
+}
+@media (max-width:640px){
+  .map-stage[data-view="national"] .region-icon .map-icon-pin{display:none}
+  .map-stage[data-view="national"] .region-icon{transform:translate(-50%,-50%);min-width:0;min-height:36px}
+}
+/* スマホでは「← 全国MAPへ」を地図の上・外に置く（JSで .map-stage の直前へ移動）。
+   地図左上に重ねると草津温泉ピンの上半分を隠すため。PC版は従来どおり左上オーバーレイ。 */
+@media (max-width:640px){
+  .map-back{position:static;margin:0 0 .6rem}
+  .map-back[hidden]{display:none}
+}
+
+/* デザイン採用・改善（2026-12-16）: 戻るボタンはMAP外、Mobile地方選択は1行コンパクト */
+.map-toolbar{display:flex;justify-content:flex-start;margin-bottom:.55rem}
+.map-toolbar:empty{display:none}
+.map-back{position:static}
+.onsen-list-title{margin:1.6rem 0 .2rem;font-size:1.15rem;color:var(--green)}
+@media (max-width:640px){
+  /* 地方選択: 横スクロール1行でMAP表示領域を確保（折り返しで縦を占有しない） */
+  .region-tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;
+    margin-left:-.2rem;margin-right:-.2rem;padding:.15rem .2rem .35rem}
+  .region-tabs::-webkit-scrollbar{display:none}
+  .region-tab{flex:none;padding:.34em .8em;font-size:.88rem}
+  .region-tab .soon{font-size:.68em}
+  .map-back{padding:.38em 1em;font-size:.92rem}
+}
+@media (max-width:640px){
+  /* 全国MAP Mobile: 英語ラベルの重なり回避（上下に振り分け） */
+  .map-stage[data-view="national"] .region-icon .map-icon-label{font-size:.62rem;padding:.06em .5em}
+  .map-stage[data-view="national"] .region-icon[data-region="chugoku"]{transform:translate(-50%,-130%)}
+  .map-stage[data-view="national"] .region-icon[data-region="kansai"]{transform:translate(-50%,30%)}
+  .map-stage[data-view="national"] .region-icon[data-region="chubu"]{transform:translate(-50%,-125%)}
+  .map-stage[data-view="national"] .region-icon[data-region="shikoku"]{transform:translate(-50%,35%)}
+}
+
+/* Production integration: keep header readable and map pins inside the schematic. */
+.site-header{position:relative;flex-wrap:wrap;gap:.5rem}
+.return-link{min-width:0;white-space:normal}
+.lang-switch{flex:none;margin-left:auto}
+.lang-switch button{white-space:nowrap;min-height:44px}
+.article,.section{scroll-margin-top:1rem}
+.map-stage:not([data-view="national"]) .map-bg{object-fit:fill}
+.map-stage:not([data-view="national"]) .map-icon{transform:translate(-50%,-50%)}
+@media(max-width:640px){
+ .site-header{padding:.5rem .65rem}
+ .return-link{font-size:.85rem;padding:.3rem .6rem}
+ .lang-switch button{padding:.25rem .65rem;font-size:.85rem}
+ .map-stage:not([data-view="national"]){aspect-ratio:16/10}
+ .map-stage:not([data-view="national"]) .map-icon-label{font-size:.65rem;padding:.08rem .25rem}
+ .map-stage:not([data-view="national"]) .map-icon-pin{width:30px;height:30px;font-size:1rem}
+ .map-stage:not([data-view="national"]) .map-icon{min-height:44px;min-width:44px}
+}
+@media(min-width:641px){
+ html[lang="en"] .region-icon[data-region="chubu"]{margin-top:-24px}
+ html[lang="en"] .region-icon[data-region="kansai"]{margin-top:24px}
+}
+
+/* National labels: status stays in the region tabs; labels remain clear on the map. */
+.map-stage[data-view="national"] .region-icon{transform:translate(-50%,-50%)!important;margin-top:0!important}
+.map-stage[data-view="national"] .map-icon-pin,.map-stage[data-view="national"] .soon{display:none}
+.map-stage[data-view="national"] .map-icon-label{line-height:1.5}
+
+/* More vertical room and wrapped labels prevent overlapping touch targets on small maps. */
+@media(max-width:640px){
+ .map-stage:not([data-view="national"]){aspect-ratio:4/3.4}
+ .map-stage:not([data-view="national"]) .map-icon{line-height:1.2;padding:2px}
+ .map-stage:not([data-view="national"]) .map-icon-label{white-space:normal;width:max-content;max-width:78px;font-size:.6rem;line-height:1.2;text-align:center}
+ .map-stage:not([data-view="national"]) .map-icon-pin{width:26px;height:26px}
+}
+
+/* Keep the guide outside the map so its bubble cannot intercept any town pin. */
+.guide-layer{position:static;max-width:none;justify-content:flex-end;margin-top:.8rem}
+.guide-bubble{margin-bottom:0;max-width:720px}

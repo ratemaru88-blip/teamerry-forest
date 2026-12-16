@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>湯の香り温泉郷 Yunokaori Onsen — 温泉雑学・温泉巡り</title>
+<meta name="description" content="TeaMerry Forest 湯の香り温泉郷。温泉雑学と温泉巡りのコーナーです。">
+<link rel="icon" href="../assets/icons/favicon.ico">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main" data-i18n="skip">本文へ移動</a>
+
+<header class="site-header">
+  <!-- Codex移植時: data-return-url を正式な湯の香り温泉郷ページのURLに差し替えてください（既定は ../ への相対リンク）。 -->
+  <a id="return-link" class="return-link" href="../yunokaori.html" data-return-url="../yunokaori.html" aria-label="湯の香り温泉郷へ戻る">
+    <span aria-hidden="true">♨</span> <span data-i18n="return">湯の香り温泉郷へ戻る</span>
+  </a>
+  <div class="lang-switch" role="group" aria-label="Language / 言語">
+    <button type="button" id="lang-ja" aria-pressed="true">日本語</button>
+    <button type="button" id="lang-en" aria-pressed="false">English</button>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <!-- ===== 冒頭 ===== -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-media" aria-hidden="true">
+      <img src="assets/hero_onsen.webp" alt="" onerror="this.remove()">
+      <div class="steam steam-a"></div><div class="steam steam-b"></div><div class="steam steam-c"></div>
+    </div>
+    <div class="hero-card">
+      <p class="hero-kicker" data-i18n="kicker">TeaMerry Forest</p>
+      <h1 id="hero-title"><span data-i18n="heroTitle">湯の香り温泉郷</span><span class="hero-en">Yunokaori Onsen</span></h1>
+      <p class="hero-welcome" data-i18n="welcome">ようこそ、おさんぽさん。湯気の向こうで、のんびり寄り道していってね。</p>
+      <nav class="corner-nav" aria-label="コーナー入口">
+        <a class="corner-card" href="#trivia" data-corner="trivia">
+          <span class="corner-media" aria-hidden="true"><img src="assets/trivia_egg.webp" alt="" onerror="this.remove()"><span class="corner-fallback">🥚</span></span>
+          <span class="corner-name" data-i18n="cornerTrivia">温泉雑学</span>
+          <span class="corner-desc" data-i18n="cornerTriviaDesc">湯けむりの向こうの、小さな「へえ」。</span>
+        </a>
+        <a class="corner-card" href="#onsen" data-corner="onsen">
+          <span class="corner-media" aria-hidden="true"><img src="assets/map_postcard.webp" alt="" onerror="this.remove()"><span class="corner-fallback">🗾</span></span>
+          <span class="corner-name" data-i18n="cornerOnsen">温泉巡り</span>
+          <span class="corner-desc" data-i18n="cornerOnsenDesc">絵はがきをめくるように、日本の湯めぐり。</span>
+        </a>
+      </nav>
+    </div>
+  </section>
+
+  <p id="status" class="status" role="status" aria-live="polite"></p>
+  <div id="load-error" class="load-error" hidden role="alert"></div>
+
+  <!-- ===== 温泉雑学 ===== -->
+  <section id="trivia" class="section" aria-labelledby="trivia-title">
+    <div class="section-head">
+      <span class="wood-sign" aria-hidden="true">♨</span>
+      <div>
+        <h2 id="trivia-title" data-i18n="cornerTrivia">温泉雑学</h2>
+        <p data-i18n="triviaLead">気になる木札を選んでみてね。</p>
+      </div>
+      <img class="head-illust" src="assets/chachajii_onsen.webp" alt="" aria-hidden="true" onerror="this.remove()">
+    </div>
+    <ul id="trivia-list" class="trivia-list"></ul>
+    <article id="trivia-article" class="article" hidden tabindex="-1" aria-labelledby="trivia-article-title"></article>
+  </section>
+
+  <!-- ===== 温泉巡り ===== -->
+  <section id="onsen" class="section" aria-labelledby="onsen-title">
+    <div class="section-head">
+      <span class="wood-sign" aria-hidden="true">✉</span>
+      <div>
+        <h2 id="onsen-title" data-i18n="cornerOnsen">温泉巡り</h2>
+        <p data-i18n="onsenLead">地図のピンか、絵はがきから旅先を選んでね。写真の代わりに、手形スタンプと湯気でお届けします。</p>
+      </div>
+    </div>
+
+    <!-- ===== 茶々爺のぶらり温泉巡り（地方別・絵本風MAP試作） ===== -->
+    <div class="area-map" aria-labelledby="area-map-title">
+      <h3 id="area-map-title" data-i18n="areaMapTitle">茶々爺のぶらり温泉巡り</h3>
+      <p class="area-map-lead" data-i18n="areaMapLead">地方を選んで、絵本の地図をぶらり。茶々爺が案内するよ。</p>
+      <div id="region-tabs" class="region-tabs" role="group" aria-label="地方 / Region"></div>
+      <!-- 戻るボタンはMAPの外（温泉地ピンと重ねない） -->
+      <div class="map-toolbar"><button type="button" class="map-back" id="map-back" hidden></button></div>
+      <div class="map-stage" id="map-stage">
+        <!-- レイヤー1: MAP背景（イメージイラスト）。src はJSが表示中の地方の分だけ設定する
+             （深いリンクで地方MAPを開くとき全国MAP背景を余分に読み込まないため） -->
+        <img class="map-bg" id="map-bg" alt="" aria-hidden="true" onerror="this.remove()">
+        <!-- レイヤー2: 湯けむり等の効果（将来アニメーション用に独立管理） -->
+        <div class="map-fx" id="map-fx" aria-hidden="true"><span class="fx-steam" style="left:16%;bottom:14%"></span><span class="fx-steam" style="left:60%;bottom:34%;animation-delay:2.4s"></span><span class="fx-steam" style="right:12%;bottom:58%;animation-delay:4.2s"></span></div>
+        <!-- レイヤー3: 地方/温泉地アイコン＋文字＋クリック領域（JS描画） -->
+        <div class="map-icons" id="map-icons"></div>
+        <!-- レイヤー4: 茶々爺（公式絵切り抜き）＋吹き出し -->
+        <div class="guide-layer">
+          <div class="guide-bubble" id="guide-bubble" role="status" aria-live="polite"></div>
+          <img class="guide-chachajii" src="assets/chachajii_guide_layer.webp" alt="" aria-hidden="true" onerror="this.remove()">
+        </div>
+      </div>
+      <p class="map-note" id="area-map-note"></p>
+    </div>
+
+
+    <h3 id="onsen-list-title" class="onsen-list-title"></h3>
+    <ul id="onsen-list" class="onsen-list"></ul>
+    <article id="onsen-detail" class="article postcard-detail" hidden tabindex="-1" aria-labelledby="onsen-detail-title"></article>
+  </section>
+
+  <footer class="site-footer">
+    <p data-i18n="footer">湯の香り温泉郷 — 温泉雑学と茶々爺のぶらり温泉巡り。</p>
+  </footer>
+</main>
+<script src="js/app.js"></script>
+</body>
+</html>

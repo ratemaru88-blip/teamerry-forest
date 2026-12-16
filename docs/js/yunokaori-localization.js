@@ -33,7 +33,7 @@
         if (viewport === "mobile") Object.assign(node.style,{left:"810px",top:"1580px",width:"260px",height:"190px"});
       }
     },
-    asset(source) { if (english && source.includes("/menu/jp/")) return source.replace("/menu/jp/", "/menu/en/").replace("_jp.webp", "_en.webp"); return english && files[source.split("/").pop()] ? base + files[source.split("/").pop()] : source; },
+    asset(source) { if (/\/(zatugaku|onsen_meguri)_jp\.webp$/.test(source)) { const menuSource = english ? source.replace("/menu/jp/", "/menu/en/").replace("_jp.webp", "_en.webp") : source; return menuSource + "?v=20261217"; } if (english && source.includes("/menu/jp/")) return source.replace("/menu/jp/", "/menu/en/").replace("_jp.webp", "_en.webp"); return english && files[source.split("/").pop()] ? base + files[source.split("/").pop()] : source; },
     finish(video) {
       if (!english || !video.src.endsWith("yunokaori_opening_pc_eng.webm")) return;
       video.loop = false;

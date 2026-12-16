@@ -1,0 +1,363 @@
+{
+  "articles": [
+    {
+      "id": "trivia-01",
+      "icon": "♨",
+      "title": {
+        "ja": "温泉と銭湯、どう違うの？",
+        "en": "Onsen and sento: what's the difference?"
+      },
+      "lead": {
+        "ja": "おさんぽさん、湯の香り温泉郷へようこそ。まずは似て非なる二つのお風呂から。",
+        "en": "Welcome to Yunokaori Onsen, Roamy. Let's start with two baths that look alike but aren't quite the same."
+      },
+      "body": {
+        "ja": "温泉は、地中から湧き出る温水や鉱水などを指す言葉で、日本では温泉法という法律で決められています。源泉で25℃以上あるか、決められた成分を一定以上含んでいれば、冷たく感じても温泉と呼ばれることがあります。一方、銭湯は街の公衆浴場のこと。お湯を沸かして使うところが多く、近所の人が日常的に通う場所です。もちろん温泉を使った銭湯もあります。どちらも、体を洗ってから湯船に入るのが基本ですよ。温泉地の宿や共同浴場、街の銭湯は、成り立ちは違っても「みんなで湯を分け合う」場所という点は共通しています。看板の名前だけでなく、源泉や浴場の案内表示を見ると、その湯の素性が分かります。",
+        "en": "In Japan, onsen is a legal term: water, mineral water or steam rising from underground counts as onsen under the Hot Springs Act if it is at least 25°C at the source, or contains a set amount of certain minerals — so even a cool-feeling spring can qualify. A sento, by contrast, is a neighbourhood public bathhouse, usually heating ordinary water, where locals drop in as part of daily life. Some sento do use real spring water. In both, the shared rule is simple: wash your body first, then get into the tub. Whether it is an inn bath, a communal bathhouse or a city sento, the shared idea is the same: people sharing the same water. Reading the signs about the source tells you what kind of bath you are about to enjoy."
+      },
+      "fact": {
+        "ja": "へえポイント：25℃未満でも、成分の条件を満たせば温泉になることがあります。",
+        "en": "Good to know: a spring below 25°C can still be legally onsen if its mineral content meets the standard."
+      },
+      "sources": [
+        {
+          "name": "環境省「温泉の定義［温泉の保護と利用］」",
+          "url": "https://www.env.go.jp/nature/onsen/point/index.html",
+          "checked": "2026-12-16"
+        },
+        {
+          "name": "Japan National Tourism Organization (JNTO) “ONSEN”",
+          "url": "https://www.japan.travel/en/sg/story/onsen/",
+          "checked": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "trivia-02",
+      "icon": "🌋",
+      "title": {
+        "ja": "なぜ温泉は湧き出るの？",
+        "en": "Why do hot springs bubble up?"
+      },
+      "lead": {
+        "ja": "おさんぽさん、足もとの地球は、思ったより忙しく働いています。",
+        "en": "Roamy, the earth beneath your feet is busier than it looks."
+      },
+      "body": {
+        "ja": "雨や雪が地面にしみ込み、地下深くへ旅をします。火山の近くでは地下の熱い岩やマグマに温められ、岩の成分を少しずつ溶かし込みながら、割れ目を通って地表へ戻ってきます。これが火山性の温泉です。火山から遠い場所でも、地下深くは地熱で温かく、長い時間をかけて温まった水や、昔の海水が地層に残ったものが湧くことがあります。つまり温泉は、地球の中を巡る水の長い旅の出口なのです。日本列島は火山が多く、地熱の恵みを受けやすい土地です。だからこそ、山あいにも海辺にも、街の中にも温泉が見つかります。湯けむりを見たら、その下で地球が静かに働いていることを思い出してみてください。",
+        "en": "Rain and snow soak into the ground and travel deep below. Near volcanoes, hot rock and magma warm that water; as it dissolves minerals from the rock, it finds cracks and rises back to the surface. Far from volcanoes, deep groundwater can still be warmed by geothermal heat, and ancient seawater trapped in rock layers sometimes emerges too. In short, an onsen is the exit of water's long journey through the earth — which is why Japan, with its many volcanoes, has springs almost everywhere. Japan's many volcanoes make geothermal gifts easy to find, in mountains, by the sea and even in the middle of towns. When you see steam rising, remember the quiet work going on below."
+      },
+      "fact": {
+        "ja": "へえポイント：温泉の水は、雨や雪として降ったものが地下を旅して戻ってきた姿でもあります。",
+        "en": "Good to know: spring water often began as rain or snow that travelled underground and came back up."
+      },
+      "sources": [
+        {
+          "name": "大分県「大分県の温泉について」",
+          "url": "https://www.pref.oita.jp/soshiki/13002/oitaspring.html",
+          "checked": "2026-12-16"
+        },
+        {
+          "name": "JNTO / National Parks of Japan “Hot Springs: What Are They?”",
+          "url": "https://www.japan.travel/national-parks/plan-your-visit/guides-and-stories/hot-springs-what-are-they/",
+          "checked": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "trivia-03",
+      "icon": "🎨",
+      "title": {
+        "ja": "色や香りが違うのはなぜ？",
+        "en": "Why do springs differ in colour and smell?"
+      },
+      "lead": {
+        "ja": "白い湯、茶色い湯、ゆで卵みたいな香り。おさんぽさん、湯にも個性があります。",
+        "en": "Milky white, rusty brown, smelling faintly of boiled eggs — Roamy, every spring has its own character."
+      },
+      "body": {
+        "ja": "温泉の色や香りは、地下で溶け込んだ成分で決まります。硫黄を含む湯は白く濁ったり、ゆで卵のような香りがしたりします。鉄分が多い湯は、空気に触れて茶色っぽく変わることがあります。成分が少なめの湯は透明で、香りも穏やかです。同じ温泉地でも、源泉が違えば色も香りも肌ざわりも少しずつ違います。湯船に入る前に、まず色と香りを観察してみると、その土地の地下の様子がなんとなく見えてきます。入浴前後で湯の色が変わって見えることもありますが、それは成分が空気や光に反応しているためです。写真では伝わりにくい香りや肌ざわりこそ、現地で湯に入る楽しみの一つです。",
+        "en": "Colour and scent come from what the water dissolved underground. Sulfur-rich springs can turn milky and smell like boiled eggs. Iron-rich water often browns when it meets the air. Springs with few minerals stay clear and gentle-smelling. Even within one town, different sources can differ in colour, scent and feel on the skin. Before you slip in, Roamy, take a moment to look and sniff — you are reading a little report from the rocks below. The colour may even seem to change as minerals react with air and light. Scent and skin-feel rarely survive in photos, which is exactly why soaking on the spot is such a pleasure."
+      },
+      "fact": {
+        "ja": "へえポイント：透明だから成分がゼロ、というわけではありません。見えない成分もたくさんあります。",
+        "en": "Good to know: clear water is not empty water — plenty of minerals are invisible."
+      },
+      "sources": [
+        {
+          "name": "環境省「温泉の定義［温泉の保護と利用］」",
+          "url": "https://www.env.go.jp/nature/onsen/point/index.html",
+          "checked": "2026-12-16"
+        },
+        {
+          "name": "JNTO / National Parks of Japan “Hot Springs: What Are They?”",
+          "url": "https://www.japan.travel/national-parks/plan-your-visit/guides-and-stories/hot-springs-what-are-they/",
+          "checked": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "trivia-04",
+      "icon": "❄️",
+      "title": {
+        "ja": "湯の花の正体は？",
+        "en": "What exactly is yunohana, the 'hot-spring flower'?"
+      },
+      "lead": {
+        "ja": "湯に浮かぶ白いふわふわ。おさんぽさん、あれはゴミではありません。",
+        "en": "That white fluff floating in the bath, Roamy, is not dirt — it has a pretty name."
+      },
+      "body": {
+        "ja": "湯の花は、温泉に溶けていた成分が、冷えたり空気に触れたりして固まり、沈殿したものです。硫黄や石灰、鉄など、泉質によって中身はさまざまで、色も白や黄色、茶色と変わります。草津温泉の湯畑では、木の樋に湯を流して冷ましながら湯の花を採る光景が見られます。別府の明礬温泉では、藁ぶきの小屋の中で結晶を育てる伝統的な製法が受け継がれています。花と呼ぶにふさわしい、鉱物の小さな結晶なのです。ただし、湯船に浮かぶものがすべて湯の花とは限りません。気になる場合は施設の案内を見たり、係の人に聞いたりすると安心です。お土産の湯の花は、家のお風呂で温泉気分を思い出す品としても親しまれています。",
+        "en": "Yunohana — literally 'hot-spring flower' — forms when minerals dissolved in the water cool down or meet the air and settle out as tiny crystals. Depending on the spring, it may contain sulfur, lime or iron, and appear white, yellow or brown. At Kusatsu, water runs through wooden channels in the Yubatake field to cool while crystals collect. In Beppu's Myoban area, crystals are grown inside thatched huts by a traditional method. A flower made of minerals: the name fits. Not everything floating in a bath is yunohana, so check the facility's notices if unsure. Packets of yunohana are also sold as souvenirs, a way to recall the spring in your bath at home."
+      },
+      "fact": {
+        "ja": "へえポイント：湯の花が多い湯は、源泉の成分が濃いサインの一つとされます。",
+        "en": "Good to know: plenty of yunohana is often a sign of mineral-rich source water."
+      },
+      "sources": [
+        {
+          "name": "大分県「大分県の温泉について」",
+          "url": "https://www.pref.oita.jp/soshiki/13002/oitaspring.html",
+          "checked": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "trivia-05",
+      "icon": "🥚",
+      "title": {
+        "ja": "温泉卵はなぜあの固さ？",
+        "en": "Why is an onsen egg soft in that particular way?"
+      },
+      "lead": {
+        "ja": "白身はとろり、黄身はねっとり。おさんぽさん、逆転の仕組みです。",
+        "en": "Silky white, jammy yolk — Roamy, this egg works in reverse."
+      },
+      "body": {
+        "ja": "ふつうのゆで卵は外側の白身から固まりますが、温泉卵は違います。黄身は65℃前後から固まり始め、白身がしっかり固まるにはもっと高い温度が必要です。そこで65〜70℃くらいの湯にゆっくりつけておくと、黄身はねっとり固まり、白身はとろりとやわらかいままになります。温泉地では源泉の熱を利用して作られ、湯めぐりの合間のおやつとして親しまれています。温度の差が作る、小さな科学のおいしさです。食べる時は殻を割って器に出し、だし醤油を少し垂らす食べ方がよく知られています。とろりとした白身と濃い黄身の組み合わせは、湯上がりの体にもやさしく感じられます。",
+        "en": "A boiled egg sets from the outside in, but an onsen tamago is different. The yolk begins to set around 65°C, while the white needs a higher temperature to firm up fully. Hold the egg in water of about 65–70°C and the yolk turns rich and jammy while the white stays silky-soft. At hot-spring towns, eggs are often cooked in the spring water itself and sold as a snack between baths. A small, delicious piece of temperature science, Roamy. Crack it into a small bowl and add a little seasoned soy sauce — the silky white and rich yolk feel especially gentle after a bath."
+      },
+      "fact": {
+        "ja": "へえポイント：温泉卵の鍵は時間よりも温度。熱すぎると、ただのゆで卵に近づきます。",
+        "en": "Good to know: temperature matters more than time — too hot, and it becomes an ordinary boiled egg."
+      },
+      "sources": [
+        {
+          "name": "Z会おうち学習ナビ「卵を黄身だけ固めるには？」",
+          "url": "https://www.zkai.co.jp/z-navi/post-111736/",
+          "checked": "2026-12-16"
+        },
+        {
+          "name": "Japan National Tourism Organization (JNTO) “ONSEN”",
+          "url": "https://www.japan.travel/en/sg/story/onsen/",
+          "checked": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "trivia-06",
+      "icon": "♨",
+      "title": {
+        "ja": "温泉マークの由来",
+        "en": "Where does the ♨ symbol come from?"
+      },
+      "lead": {
+        "ja": "三本の湯気と丸い湯壺。おさんぽさん、あの記号には歴史があります。",
+        "en": "Three wisps of steam over a round pool — Roamy, that little sign has a history."
+      },
+      "body": {
+        "ja": "温泉マークは、泉源の湯壺と、立ちのぼる湯けむりを組み合わせた地図記号です。国土地理院の地形図でも使われていて、主に温泉や鉱泉が湧いている場所を示します。群馬県の磯部温泉では、1661年の絵図に似た記号が描かれていたことから、発祥の地として知られています。海外の人には温かい飲み物に見えることもあるそうで、人物入りの国際的な記号も作られました。日本では一目で温泉と分かる、長寿のマークです。地図や看板でこの記号を見つけたら、近くに湯がある合図です。旅先でふと目に入ると、つい寄り道したくなる人も多いのではないでしょうか。小さな記号が、湯への案内役を務めています。",
+        "en": "The ♨ mark combines a round spring pool, the yutsubo, with rising steam. It is an official map symbol used by the Geospatial Information Authority of Japan, marking where hot or mineral springs emerge. At Isobe Onsen in Gunma, a similar mark appears on a map from 1661, so the town is known as its birthplace. Visitors from abroad sometimes read it as a hot drink, so an international version with a bather was also created. In Japan, though, one glance says: bath ahead. Spotting this mark on a map or sign means hot water is near, and many travellers feel tempted to detour. A tiny symbol doing the work of a guide."
+      },
+      "fact": {
+        "ja": "へえポイント：2月22日は、湯気に似た「2」が三つ並ぶことから「温泉マークの日」とされています。",
+        "en": "Good to know: 22 February is 'Onsen Mark Day' in Japan, because three 2s resemble the steam."
+      },
+      "sources": [
+        {
+          "name": "国土地理院「地図記号：温泉」",
+          "url": "https://www.gsi.go.jp/KIDS/map-sign-tizukigou-2022-onsen.htm",
+          "checked": "2026-12-16"
+        },
+        {
+          "name": "日本気象協会 tenki.jp「日本最古のピクトグラム!? 2月22日は『温泉マークの日』です」",
+          "url": "https://tenki.jp/suppl/grapefruit_j02/2021/02/21/30262.html",
+          "checked": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "trivia-07",
+      "icon": "📜",
+      "title": {
+        "ja": "日本の温泉の歴史を少し",
+        "en": "A short history of bathing in Japan"
+      },
+      "lead": {
+        "ja": "おさんぽさん、日本人と温泉の付き合いは千年以上になります。",
+        "en": "Roamy, Japan's relationship with hot springs goes back more than a thousand years."
+      },
+      "body": {
+        "ja": "日本の古い記録には、すでに温泉に入る人々の姿が登場します。道後温泉のように、約三千年の歴史があるといわれる湯もあります。江戸時代には、病気や疲れを癒すため長く滞在する「湯治」が庶民にも広がり、温泉地の番付表まで作られました。鉄道が通ると、日帰りや一泊の温泉旅行も楽しめるようになります。湯治の場から、散策や食事も含めた旅の目的地へ。温泉の楽しみ方は時代と一緒に広がってきました。今も温泉地には、共同浴場や湯めぐりの仕組みなど、昔の湯治の名残が見られます。歴史を知って歩くと、温泉街の建物や看板の一つひとつが少し違って見えてきます。",
+        "en": "Japan's oldest chronicles already mention people bathing in hot springs, and Dogo Onsen is said to have a history of some 3,000 years. In the Edo period, toji — staying at a spring for days or weeks to rest and recover — spread among ordinary people, and ranking charts of famous springs were even published. Railways later made short trips easy. So onsen grew from places of healing stays into destinations for strolling, eating and relaxing — a change Roamy can still feel in every spring town. Traces of toji remain in communal bathhouses and bath-hopping passes. Knowing a little history makes every building and sign in a spring town look slightly different."
+      },
+      "fact": {
+        "ja": "へえポイント：「湯治」は数日〜数週間滞在する昔ながらの温泉の使い方です。",
+        "en": "Good to know: toji, the traditional long stay at a spring, could last from days to several weeks."
+      },
+      "sources": [
+        {
+          "name": "Japan National Tourism Organization (JNTO) “ONSEN”",
+          "url": "https://www.japan.travel/en/sg/story/onsen/",
+          "checked": "2026-12-16"
+        },
+        {
+          "name": "道後温泉",
+          "url": "https://dogo.jp/",
+          "checked": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "trivia-08",
+      "icon": "🐵",
+      "title": {
+        "ja": "温泉に入る動物たち",
+        "en": "Animals that take the waters"
+      },
+      "lead": {
+        "ja": "雪の中で湯につかるサル。おさんぽさん、気持ちよさそうですね。",
+        "en": "Monkeys soaking in the snow — Roamy, they look very content."
+      },
+      "body": {
+        "ja": "長野県の地獄谷野猿公苑では、野生のニホンザルが冬に温泉へ入る姿が見られます。もともとは近くの露天風呂に入ることを覚えた子ザルから広がり、今ではサル専用の露天風呂が用意されています。厳しい寒さをしのぐための知恵で、暖かい時期にはあまり入りません。各地には、傷を癒した動物の伝説が残る温泉も多くあります。人だけでなく、動物にとっても湯は特別な場所だったのかもしれません。見学する時は、野生のサルに近づきすぎず、食べ物を見せないなどのルールを守ることが大切です。動物の暮らしを邪魔しない距離感が、よい観察の秘訣です。",
+        "en": "At Jigokudani Monkey Park in Nagano, wild Japanese macaques bathe in an outdoor hot spring in winter. The habit reportedly began when a young monkey discovered a nearby open-air bath, and today the monkeys have a pool of their own. It is a way to endure bitter cold, so they rarely bother in warmer months. Many springs across Japan also keep legends of animals healing their wounds in the water. Perhaps, Roamy, hot springs have always been special to more than just people. When visiting, keep a respectful distance and never show food to the wild monkeys. Not disturbing their lives is the secret to good watching."
+      },
+      "fact": {
+        "ja": "へえポイント：サルたちが温泉に入るのは主に寒い冬。夏はあまり入りません。",
+        "en": "Good to know: the monkeys bathe mainly in cold winter weather, not in summer."
+      },
+      "sources": [
+        {
+          "name": "地獄谷野猿公苑「温泉に入るサル」",
+          "url": "https://jigokudani-yaenkoen.co.jp/knowledge/onsen/",
+          "checked": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "trivia-09",
+      "icon": "🌍",
+      "title": {
+        "ja": "世界の温泉文化",
+        "en": "Hot-spring cultures around the world"
+      },
+      "lead": {
+        "ja": "おさんぽさん、湯の楽しみ方は国によってずいぶん違います。",
+        "en": "Roamy, the way people enjoy hot water differs a lot from country to country."
+      },
+      "body": {
+        "ja": "世界各地に温泉や温浴の文化があります。アイスランドでは地熱を利用した野外の湯が親しまれ、水着で入るのが一般的です。ドイツや東欧には、療養や保養を目的とした温泉保養地が多くあります。トルコのハマムは蒸気と洗浄を楽しむ浴場文化です。日本の温泉は、裸で入り、体を洗ってから静かに湯につかるのが特徴で、湯そのものと景色、季節を味わう文化といえます。違いを知ると、日本の湯の個性が見えてきます。どの文化にも共通するのは、温かい湯や蒸気で体を休め、人と時間を分かち合うことです。作法は違っても、湯上がりのほっとした顔は世界共通かもしれません。",
+        "en": "Hot bathing takes many forms worldwide. In Iceland, geothermal outdoor pools are enjoyed in swimwear. Germany and Eastern Europe have spa towns centred on rest and health programmes. Turkey's hammam is a culture of steam and washing. Japan's onsen is distinctive: bathers enter nude, wash first, then soak quietly, savouring the water, the view and the season together. Knowing the differences, Roamy, helps you see what makes Japanese bathing culture its own thing. What all these cultures share is resting the body in warm water or steam, and sharing that time with others. The rules differ, but the relaxed after-bath face is universal."
+      },
+      "fact": {
+        "ja": "へえポイント：水着で入る国もあれば、裸が基本の日本のような国もあります。現地のルール確認が大切です。",
+        "en": "Good to know: some countries expect swimwear, Japan expects none — always check the local rules."
+      },
+      "sources": [
+        {
+          "name": "Japan National Tourism Organization (JNTO) “ONSEN”",
+          "url": "https://www.japan.travel/en/sg/story/onsen/",
+          "checked": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "trivia-10",
+      "icon": "🛁",
+      "title": {
+        "ja": "入り方とマナー",
+        "en": "How to bathe: the gentle rules"
+      },
+      "lead": {
+        "ja": "おさんぽさん、初めてでも大丈夫。順番を覚えれば安心です。",
+        "en": "First time, Roamy? No worries — just follow the order."
+      },
+      "body": {
+        "ja": "まず脱衣所で服をすべて脱ぎ、小さなタオルだけを持って浴室へ。湯船に入る前に体を洗い、かけ湯をして温度に慣らします。タオルや髪は湯に入れず、頭の上にのせたり縁に置いたりします。湯の中では泳いだり騒いだりせず、静かに。写真撮影は禁止です。上がったら体を拭いてから脱衣所へ戻りましょう。入れ墨への対応は施設ごとに違うので、事前に確認すると安心です。みんなで湯を気持ちよく使うための約束です。分からないことがあれば、受付や近くのお客さんに静かに聞いてみるのも手です。日本の温泉では、周りへの小さな気配りが、自分の湯の時間も気持ちよくしてくれます。",
+        "en": "Undress fully in the changing room and take only a small towel into the bathing area. Wash your body, then pour hot water over yourself — kakeyu — to get used to the heat. Keep towel and hair out of the water; rest the towel on your head or the bath's edge. Soak quietly, no swimming or splashing, and never take photos. Dry off before returning to the changing room. Tattoo policies vary by facility, so check ahead. These small rules keep the shared water pleasant for everyone, Roamy. If you are unsure, quietly asking staff or a fellow bather is perfectly fine. Small consideration for others makes your own soak more pleasant too."
+      },
+      "fact": {
+        "ja": "へえポイント：かけ湯は汚れを流すだけでなく、急な温度変化に体を慣らす役目もあります。",
+        "en": "Good to know: kakeyu rinses you off and also helps your body adjust to the heat."
+      },
+      "sources": [
+        {
+          "name": "環境省「温泉法第18条第1項の規定に基づく禁忌症及び入浴又は飲用上の注意の掲示等の基準」",
+          "url": "https://www.env.go.jp/nature/onsen/pdf/2-5_p_11.pdf",
+          "checked": "2026-12-16"
+        },
+        {
+          "name": "Japan National Tourism Organization (JNTO) “ONSEN”",
+          "url": "https://www.japan.travel/en/sg/story/onsen/",
+          "checked": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "trivia-11",
+      "icon": "🍂",
+      "title": {
+        "ja": "季節ごとの楽しみ方",
+        "en": "A spring for every season"
+      },
+      "lead": {
+        "ja": "春の花、夏の緑、秋の紅葉、冬の雪。おさんぽさん、湯は季節と一緒に楽しめます。",
+        "en": "Spring blossom, summer green, autumn leaves, winter snow — Roamy, baths come with seasons."
+      },
+      "body": {
+        "ja": "露天風呂は季節を感じる場所です。春は桜や新緑、夏は川の音や朝の涼しい空気、秋は紅葉、冬は雪見風呂が人気です。湯上がりには、春は散策、夏は冷たい飲み物、秋は地元の味覚、冬は温かい食事がよく合います。緑茶の妖精・茶々爺なら、湯上がりの一杯のお茶を勧めるかもしれません。同じ温泉でも季節が変われば景色も香りも変わります。四季のある日本ならではの楽しみ方です。季節ごとに名物の食べ物や祭りも変わるので、湯と一緒にその土地の旬を味わうのもおすすめです。おさんぽさんの次の湯は、どの季節にしましょうか。湯の香り温泉郷でも、季節の移ろいを感じてみてくださいね。",
+        "en": "An open-air bath, rotenburo, is a front-row seat to the season: cherry blossom and fresh green in spring, river sounds and cool mornings in summer, red maples in autumn, and snow-viewing baths in winter. Afterwards, a stroll, a cold drink, local autumn flavours or a warm winter meal each fit their season. Chachajii, the green-tea fairy, might recommend a cup of tea after your soak. Visit the same spring in a different season, Roamy, and the view and scent will have changed. Seasonal foods and festivals change too, so taste the local season along with the bath. Which season will you choose for your next soak, Roamy? Here at Yunokaori Onsen, too, we hope you feel the seasons turning."
+      },
+      "fact": {
+        "ja": "へえポイント：冬の雪見風呂は人気ですが、湯船の外は冷えるので、上がる前に肩まで温まるのがおすすめです。",
+        "en": "Good to know: for a winter snow-view bath, warm up to your shoulders before getting out into the cold air."
+      },
+      "sources": [
+        {
+          "name": "Japan National Tourism Organization (JNTO) “ONSEN”",
+          "url": "https://www.japan.travel/en/sg/story/onsen/",
+          "checked": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "trivia-12",
+      "icon": "🌡️",
+      "title": {
+        "ja": "温度と長湯の注意",
+        "en": "Temperature and the art of not over-soaking"
+      },
+      "lead": {
+        "ja": "熱い湯が好きでも、無理は禁物。おさんぽさん、ほどほどが一番です。",
+        "en": "Love it hot, Roamy? Still, easy does it — moderation feels best."
+      },
+      "body": {
+        "ja": "温泉の温度は源泉と浴槽で違い、浴槽は40℃前後が多いとされます。熱い湯に長く入ると、のぼせたり脱水になったりすることがあります。環境省の目安では、初めは3〜10分程度、慣れてきたら15〜20分程度までとされています。入る前後には水分をとり、飲酒後や食事の直前直後は避けましょう。気分が悪くなったら、無理せず上がって休むこと。気持ちよく終わるのが、よい湯の入り方です。湯船の温度表示や施設の注意書きにも目を通しておくと安心です。熱さの感じ方には個人差があるので、周りに合わせすぎず、自分の体の声を聞いてくださいね。",
+        "en": "Source water and bath water differ in temperature; baths are often around 40°C. Staying too long in hot water can make you dizzy or dehydrated. Japan's Ministry of the Environment suggests about 3–10 minutes at first, extending to 15–20 minutes once you are used to it. Drink water before and after, and avoid bathing right after meals or drinking alcohol. If you feel unwell, get out and rest. Finishing while it still feels good, Roamy — that is the skill. Check the temperature display and the facility's notices, too. Heat feels different to everyone, so listen to your own body rather than matching others."
+      },
+      "fact": {
+        "ja": "へえポイント：42℃以上の高温浴は、高齢の方や血圧・心臓に不安のある方は避けるよう案内されています。",
+        "en": "Good to know: baths of 42°C or hotter are best avoided by older bathers and anyone with blood-pressure or heart concerns."
+      },
+      "sources": [
+        {
+          "name": "環境省「温泉法第18条第1項の規定に基づく禁忌症及び入浴又は飲用上の注意の掲示等の基準」",
+          "url": "https://www.env.go.jp/nature/onsen/pdf/2-5_p_11.pdf",
+          "checked": "2026-12-16"
+        }
+      ]
+    }
+  ]
+}

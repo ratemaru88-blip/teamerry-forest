@@ -1,0 +1,98 @@
+{
+  "results": [
+    {
+      "mobile": false,
+      "lang": "ja",
+      "musings": true,
+      "journey": true,
+      "trivia": true,
+      "closeToPin": true,
+      "backToForest": true,
+      "forestEntrance": true,
+      "errors": []
+    },
+    {
+      "mobile": false,
+      "lang": "en",
+      "musings": true,
+      "journey": true,
+      "trivia": true,
+      "closeToPin": true,
+      "backToForest": true,
+      "forestEntrance": true,
+      "errors": []
+    },
+    {
+      "mobile": true,
+      "lang": "ja",
+      "musings": true,
+      "journey": true,
+      "trivia": true,
+      "closeToPin": true,
+      "backToForest": true,
+      "forestEntrance": true,
+      "errors": []
+    },
+    {
+      "mobile": true,
+      "lang": "en",
+      "musings": true,
+      "journey": true,
+      "trivia": true,
+      "closeToPin": true,
+      "backToForest": true,
+      "forestEntrance": true,
+      "errors": []
+    }
+  ],
+  "performance": {
+    "readyMs": 582.4000000059605,
+    "resources": [
+      {
+        "name": "style.css",
+        "bytes": 21030
+      },
+      {
+        "name": "hero_onsen.webp",
+        "bytes": 111546
+      },
+      {
+        "name": "trivia_egg.webp",
+        "bytes": 86532
+      },
+      {
+        "name": "map_postcard.webp",
+        "bytes": 143686
+      },
+      {
+        "name": "chachajii_onsen.webp",
+        "bytes": 113920
+      },
+      {
+        "name": "chachajii_guide_layer.webp",
+        "bytes": 41668
+      },
+      {
+        "name": "app.js",
+        "bytes": 28025
+      },
+      {
+        "name": "trivia.json",
+        "bytes": 31317
+      },
+      {
+        "name": "onsen.json",
+        "bytes": 86044
+      },
+      {
+        "name": "favicon.ico",
+        "bytes": 133896
+      },
+      {
+        "name": "map_tohoku_bg.webp",
+        "bytes": 302250
+      }
+    ],
+    "horizontalOverflow": false
+  }
+}

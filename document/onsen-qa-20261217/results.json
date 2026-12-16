@@ -1,0 +1,104 @@
+{
+  "results": [
+    {
+      "width": 320,
+      "lang": "ja",
+      "articles": 12,
+      "places": 26,
+      "maps": 5,
+      "failures": []
+    },
+    {
+      "width": 320,
+      "lang": "en",
+      "articles": 12,
+      "places": 26,
+      "maps": 5,
+      "failures": []
+    },
+    {
+      "width": 375,
+      "lang": "ja",
+      "articles": 12,
+      "places": 26,
+      "maps": 5,
+      "failures": []
+    },
+    {
+      "width": 375,
+      "lang": "en",
+      "articles": 12,
+      "places": 26,
+      "maps": 5,
+      "failures": []
+    },
+    {
+      "width": 390,
+      "lang": "ja",
+      "articles": 12,
+      "places": 26,
+      "maps": 5,
+      "failures": []
+    },
+    {
+      "width": 390,
+      "lang": "en",
+      "articles": 12,
+      "places": 26,
+      "maps": 5,
+      "failures": []
+    },
+    {
+      "width": 430,
+      "lang": "ja",
+      "articles": 12,
+      "places": 26,
+      "maps": 5,
+      "failures": []
+    },
+    {
+      "width": 430,
+      "lang": "en",
+      "articles": 12,
+      "places": 26,
+      "maps": 5,
+      "failures": []
+    },
+    {
+      "width": 768,
+      "lang": "ja",
+      "articles": 12,
+      "places": 26,
+      "maps": 5,
+      "failures": []
+    },
+    {
+      "width": 768,
+      "lang": "en",
+      "articles": 12,
+      "places": 26,
+      "maps": 5,
+      "failures": []
+    },
+    {
+      "width": 1440,
+      "lang": "ja",
+      "articles": 12,
+      "places": 26,
+      "maps": 5,
+      "failures": []
+    },
+    {
+      "width": 1440,
+      "lang": "en",
+      "articles": 12,
+      "places": 26,
+      "maps": 5,
+      "failures": []
+    }
+  ],
+  "deepLink": true,
+  "allPlaces": true,
+  "menu": true,
+  "errors": []
+}

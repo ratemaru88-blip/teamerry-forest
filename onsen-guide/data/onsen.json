@@ -1,0 +1,1839 @@
+{
+  "places": [
+    {
+      "id": "noboribetsu",
+      "area": "hokkaido",
+      "name": {
+        "ja": "登別温泉",
+        "en": "Noboribetsu Onsen"
+      },
+      "region": {
+        "ja": "北海道",
+        "en": "Hokkaido"
+      },
+      "location": {
+        "ja": "北海道登別市",
+        "en": "Noboribetsu, Hokkaido"
+      },
+      "intro": {
+        "ja": "地獄谷の湯けむりと鬼の像が迎える、北海道を代表する温泉地です。おさんぽさん、迫力満点です。",
+        "en": "Hell Valley's steam and statues of oni demons greet you at one of Hokkaido's great spring towns, Roamy."
+      },
+      "history": {
+        "ja": "古くから湯が湧く地として知られ、明治以降に温泉地として発展しました。鬼は地獄谷にちなむシンボルです。",
+        "en": "Long known for its springs, it grew as a resort from the Meiji era. The oni became its symbol, inspired by Hell Valley."
+      },
+      "features": {
+        "ja": "登別温泉と近くのカルルス温泉を合わせて10種類の泉質があると紹介され、硫黄泉など多彩な湯を楽しめます。",
+        "en": "Together with nearby Karurusu, the area is said to offer ten types of spring water, including sulfur springs."
+      },
+      "scenery": {
+        "ja": "見どころは地獄谷と大湯沼。噴気や熱水が湧く荒々しい景色と、遊歩道の散策が楽しめます。",
+        "en": "Jigokudani (Hell Valley) and Oyunuma pond offer dramatic steaming, bubbling scenery and walking trails."
+      },
+      "seasons": {
+        "ja": "春は新緑、秋は紅葉、冬は雪と湯けむりの対比が美しい季節です。",
+        "en": "Fresh green in spring, autumn colour, and in winter a striking contrast of snow and steam."
+      },
+      "specialty": {
+        "ja": "登別の牛乳や乳製品、地獄をイメージした辛いラーメンなどが親しまれています。",
+        "en": "Local milk and dairy products, plus spicy 'hell ramen', are popular tastes of the town."
+      },
+      "story": {
+        "ja": "温泉街のあちこちに鬼の像が立ち、節分の時期には鬼にちなんだ行事も行われます。",
+        "en": "Oni statues stand around town, and demon-themed events are held around Setsubun in February."
+      },
+      "official": {
+        "name": "一般社団法人 登別国際観光コンベンション協会 公式サイト",
+        "url": "https://noboribetsu-spa.jp/",
+        "checked": "2026-12-16"
+      },
+      "sources": [
+        {
+          "name": "一般社団法人 登別国際観光コンベンション協会 公式サイト",
+          "url": "https://noboribetsu-spa.jp/",
+          "checked": "2026-12-16"
+        }
+      ],
+      "map": {
+        "x": 73,
+        "y": 63
+      },
+      "guide": {
+        "en": "Hell Valley's steam is like an oni's napping breath. Soak quietly, so as not to wake it.",
+        "ja": "地獄谷の湯けむりは、鬼の昼寝の寝息みたいじゃのう。……起こさんよう、静かに浸かるがよい。"
+      },
+      "postcard": "assets/postcard_noboribetsu.webp"
+    },
+    {
+      "id": "ginzan",
+      "area": "tohoku",
+      "name": {
+        "ja": "銀山温泉",
+        "en": "Ginzan Onsen"
+      },
+      "region": {
+        "ja": "東北（山形県）",
+        "en": "Tohoku (Yamagata)"
+      },
+      "location": {
+        "ja": "山形県尾花沢市",
+        "en": "Obanazawa, Yamagata"
+      },
+      "intro": {
+        "ja": "川の両岸に木造旅館が並ぶ、大正ロマンの温泉街です。夕暮れのガス灯が、おさんぽさんを待っています。",
+        "en": "Wooden inns line both banks of the river in this Taisho-era romantic townscape, Roamy; gas lamps glow at dusk."
+      },
+      "history": {
+        "ja": "16世紀に銀鉱が発見され、江戸時代には銀山として栄えました。その湯治場が温泉街の始まりとされます。",
+        "en": "Silver was found here in the 16th century and mined in the Edo period; the miners' bathing place became the spring town."
+      },
+      "features": {
+        "ja": "含食塩硫化水素泉とされ、川沿いの旅館や共同浴場、足湯で湯を楽しめます。",
+        "en": "The water is a salt- and hydrogen-sulfide spring, enjoyed in riverside inns, public baths and footbaths."
+      },
+      "scenery": {
+        "ja": "銀山川沿いの町並み、白銀の滝、銀坑洞など、散策の見どころがコンパクトに集まっています。",
+        "en": "The riverside streets, Shirogane Falls and the old silver mine tunnel are all within an easy stroll."
+      },
+      "seasons": {
+        "ja": "冬の雪景色が特に有名で、夏は緑と川の涼しさ、秋は紅葉が楽しめます。",
+        "en": "Snowy winter scenes are famous; summer brings green hills and a cool river, autumn brings colour."
+      },
+      "specialty": {
+        "ja": "カリーパンや蕎麦、地元の豆腐などが食べ歩きの人気です。",
+        "en": "Curry bread, soba noodles and local tofu are favourite snacks while strolling."
+      },
+      "story": {
+        "ja": "旅館の壁には鏝絵（こてえ）と呼ばれる漆喰の絵が描かれ、歩きながら探す楽しみがあります。",
+        "en": "Look for kote-e, decorative plaster reliefs, on the inn walls as you walk."
+      },
+      "official": {
+        "name": "銀山温泉 公式サイト",
+        "url": "https://www.ginzanonsen.jp/",
+        "checked": "2026-12-16"
+      },
+      "sources": [
+        {
+          "name": "銀山温泉 公式サイト",
+          "url": "https://www.ginzanonsen.jp/",
+          "checked": "2026-12-16"
+        },
+        {
+          "name": "尾花沢市「銀山温泉」",
+          "url": "https://www.city.obanazawa.yamagata.jp/kanko/kankochi/1346",
+          "checked": "2026-12-16"
+        }
+      ],
+      "map": {
+        "x": 47,
+        "y": 60
+      },
+      "guide": {
+        "en": "When snow dances in the gaslight, even the river sounds like an old tale.",
+        "ja": "ガス灯の明かりに雪が舞うと、川の音まで昔話みたいに聞こえるのう。"
+      },
+      "postcard": "assets/postcard_ginzan.webp"
+    },
+    {
+      "id": "kusatsu",
+      "name": {
+        "ja": "草津温泉",
+        "en": "Kusatsu Onsen"
+      },
+      "region": {
+        "ja": "関東（群馬県）",
+        "en": "Kanto (Gunma)"
+      },
+      "location": {
+        "ja": "群馬県吾妻郡草津町",
+        "en": "Kusatsu, Gunma"
+      },
+      "intro": {
+        "ja": "町の中心に湯畑が広がる、日本三名泉の一つに数えられる温泉地です。おさんぽさん、湯けむりが目印です。",
+        "en": "One of Japan's three celebrated springs, centred on the steaming Yubatake field, Roamy."
+      },
+      "history": {
+        "ja": "古くから知られた湯で、江戸時代には湯治客でにぎわいました。湯もみは明治初期に始まったとされます。",
+        "en": "Known since old times and busy with toji guests in the Edo period; yumomi stirring is said to date from early Meiji."
+      },
+      "features": {
+        "ja": "強い酸性の湯が特徴で、源泉の温度が高いため、板で湯をかき混ぜて冷ます「湯もみ」が生まれました。",
+        "en": "Strongly acidic, very hot source water led to yumomi — stirring the bath with wooden boards to cool it."
+      },
+      "scenery": {
+        "ja": "湯畑、西の河原公園、裏草津の地蔵エリアなど、湯けむりと散策を楽しめる場所が集まっています。",
+        "en": "The Yubatake, Sainokawara Park and the Ura-Kusatsu Jizo area make for steamy, scenic strolling."
+      },
+      "seasons": {
+        "ja": "標高が高く夏は涼しく、冬は雪景色と湯けむりが幻想的です。",
+        "en": "High altitude keeps summers cool; winter pairs snow with drifting steam."
+      },
+      "specialty": {
+        "ja": "温泉まんじゅうや湯の花、花豆を使った甘味などがお土産の定番です。",
+        "en": "Onsen manju buns, yunohana crystals and sweet hanamame beans are classic souvenirs."
+      },
+      "story": {
+        "ja": "湯もみの時に歌われる「草津節」は、温泉地の情景を歌った民謡として親しまれています。",
+        "en": "The Kusatsu-bushi folk song, sung during yumomi, paints scenes of the spring town."
+      },
+      "official": {
+        "name": "草津温泉観光協会 公式サイト",
+        "url": "https://www.kusatsu-onsen.ne.jp/",
+        "checked": "2026-12-16"
+      },
+      "sources": [
+        {
+          "name": "草津温泉観光協会 公式サイト",
+          "url": "https://www.kusatsu-onsen.ne.jp/",
+          "checked": "2026-12-16"
+        }
+      ],
+      "area": "kanto",
+      "map": {
+        "x": 22,
+        "y": 32
+      },
+      "guide": {
+        "ja": "湯畑の湯けむりは、町の時計みたいなもんじゃ。……眺めてるだけで、肩の力が抜けるのう。",
+        "en": "The steam over the Yubatake is like the town clock. Just watching it loosens your shoulders."
+      },
+      "postcard": "assets/postcard_kusatsu.webp"
+    },
+    {
+      "id": "gero",
+      "area": "chubu",
+      "name": {
+        "ja": "下呂温泉",
+        "en": "Gero Onsen"
+      },
+      "region": {
+        "ja": "中部（岐阜県）",
+        "en": "Chubu (Gifu)"
+      },
+      "location": {
+        "ja": "岐阜県下呂市",
+        "en": "Gero, Gifu"
+      },
+      "intro": {
+        "ja": "飛騨川沿いに広がる、日本三名泉の一つです。おさんぽさん、川と山に囲まれた湯の町です。",
+        "en": "One of Japan's three celebrated springs, spread along the Hida River between mountains, Roamy."
+      },
+      "history": {
+        "ja": "室町時代の僧・万里集九が草津・有馬と並べて名湯に挙げたとされ、古くから知られていました。",
+        "en": "The Muromachi-era monk Banri Shukyu is said to have ranked it with Kusatsu and Arima among Japan's finest."
+      },
+      "features": {
+        "ja": "アルカリ性の単純温泉で、なめらかな肌ざわりから「美人の湯」と呼ばれることがあります。",
+        "en": "An alkaline simple spring, often called a 'beauty bath' for its smooth feel on the skin."
+      },
+      "scenery": {
+        "ja": "飛騨川の景色、下呂温泉合掌村、温泉寺など、散策と見学の両方が楽しめます。",
+        "en": "Enjoy the Hida River views, the Gassho Village of thatched houses, and Onsenji Temple."
+      },
+      "seasons": {
+        "ja": "春の桜、夏の川風、秋の紅葉、冬の雪景色と、四季の移ろいがはっきりしています。",
+        "en": "Cherry blossom, summer river breezes, autumn leaves and winter snow mark the seasons clearly."
+      },
+      "specialty": {
+        "ja": "飛騨牛や鶏ちゃん（鶏肉の味噌焼き）、温泉プリンなどが人気です。",
+        "en": "Hida beef, keichan miso-grilled chicken and onsen pudding are local favourites."
+      },
+      "story": {
+        "ja": "川原の噴泉池は下呂のシンボルでしたが、現在は入浴できず、見る場所になっています。",
+        "en": "The riverside Funsen-ike pool was a symbol of Gero; today it is for viewing, not bathing."
+      },
+      "official": {
+        "name": "下呂温泉観光協会 公式サイト",
+        "url": "https://www.gero-spa.com/",
+        "checked": "2026-12-16"
+      },
+      "sources": [
+        {
+          "name": "下呂温泉観光協会 公式サイト",
+          "url": "https://www.gero-spa.com/",
+          "checked": "2026-12-16"
+        }
+      ],
+      "guide": {
+        "en": "Bathing with the Hida River breeze is the Gero way — gassho roofs and all.",
+        "ja": "飛騨川の風と一緒に湯に入るのが下呂流じゃ。合掌造りの屋根も見えるのう。"
+      },
+      "map": {
+        "x": 29,
+        "y": 79
+      },
+      "postcard": "assets/postcard_gero.webp"
+    },
+    {
+      "id": "arima",
+      "area": "kansai",
+      "name": {
+        "ja": "有馬温泉",
+        "en": "Arima Onsen"
+      },
+      "region": {
+        "ja": "関西（兵庫県）",
+        "en": "Kansai (Hyogo)"
+      },
+      "location": {
+        "ja": "兵庫県神戸市北区有馬町",
+        "en": "Arima-cho, Kita-ku, Kobe, Hyogo"
+      },
+      "intro": {
+        "ja": "六甲山の北側に広がる、日本三名泉の一つ。神戸からも近く、おさんぽさんに人気の湯です。",
+        "en": "One of Japan's three celebrated springs, north of the Rokko mountains and close to Kobe, Roamy."
+      },
+      "history": {
+        "ja": "古くから知られた湯で、豊臣秀吉が何度も訪れ、まちづくりにも関わったと伝えられています。",
+        "en": "A spring known since ancient times; Toyotomi Hideyoshi visited often and is said to have helped develop the town."
+      },
+      "features": {
+        "ja": "鉄分を含み茶色く濁る「金泉」と、無色透明の「銀泉」という二つの湯が楽しめます。",
+        "en": "Two waters to try: iron-rich, brownish Kinsen ('gold spring') and clear Ginsen ('silver spring')."
+      },
+      "scenery": {
+        "ja": "坂道の温泉街、瑞宝寺公園の紅葉、六甲山への眺めなど、散策が楽しいまちです。",
+        "en": "Sloping lanes, maples at Zuihoji Park and views toward Mt. Rokko make strolling a pleasure."
+      },
+      "seasons": {
+        "ja": "秋の紅葉が特に知られ、春は桜、冬は澄んだ空気の中で湯が楽しめます。",
+        "en": "Autumn leaves are especially famous; spring blossom and crisp winter air suit a soak too."
+      },
+      "specialty": {
+        "ja": "炭酸せんべいが名物で、薄く焼いた素朴な甘さが湯上がりに合います。",
+        "en": "Tansan senbei, thin crisp wafers made with carbonated spring water, are the classic souvenir."
+      },
+      "story": {
+        "ja": "秀吉が愛した湯として知られ、太閤の湯など秀吉にちなむ名前が今も残っています。",
+        "en": "Hideyoshi's fondness lives on in names like Taiko-no-yu, 'the Taiko's bath'."
+      },
+      "official": {
+        "name": "有馬温泉観光協会 公式サイト",
+        "url": "https://www.arima-onsen.com/",
+        "checked": "2026-12-16"
+      },
+      "sources": [
+        {
+          "name": "有馬温泉観光協会 公式サイト",
+          "url": "https://www.arima-onsen.com/",
+          "checked": "2026-12-16"
+        },
+        {
+          "name": "神戸市「有馬温泉」",
+          "url": "https://www.city.kobe.lg.jp/a64051/arimasengen.html",
+          "checked": "2026-12-16"
+        }
+      ],
+      "guide": {
+        "en": "Two waters here, gold and silver. Even the Taiko climbed these lanes.",
+        "ja": "金泉と銀泉、二つの湯があるのう。太閤さんも通った坂道じゃ。"
+      },
+      "map": {
+        "x": 64,
+        "y": 36
+      },
+      "postcard": "assets/postcard_arima.webp"
+    },
+    {
+      "id": "dogo",
+      "area": "shikoku",
+      "name": {
+        "ja": "道後温泉",
+        "en": "Dogo Onsen"
+      },
+      "region": {
+        "ja": "四国（愛媛県）",
+        "en": "Shikoku (Ehime)"
+      },
+      "location": {
+        "ja": "愛媛県松山市道後湯之町",
+        "en": "Dogo Yunomachi, Matsuyama, Ehime"
+      },
+      "intro": {
+        "ja": "日本最古といわれる湯と、歴史ある本館が迎える温泉地です。おさんぽさん、物語の世界へどうぞ。",
+        "en": "Said to be Japan's oldest spring, watched over by its historic Honkan bathhouse — step into the story, Roamy."
+      },
+      "history": {
+        "ja": "約三千年の歴史があるといわれ、白鷺が傷を癒したという伝説が残っています。本館は国の重要文化財です。",
+        "en": "Its history is said to span 3,000 years, with a legend of a white egret healing its leg; the Honkan is an Important Cultural Property."
+      },
+      "features": {
+        "ja": "アルカリ性単純温泉で、本館・別館 飛鳥乃湯泉・椿の湯の三つの外湯を楽しめます。",
+        "en": "An alkaline simple spring with three public bathhouses: the Honkan, Asuka-no-yu and Tsubaki-no-yu."
+      },
+      "scenery": {
+        "ja": "道後商店街、伊佐爾波神社、空の散歩道からの眺めなど、まち歩きが充実しています。",
+        "en": "The shopping arcade, Isaniwa Shrine and the Sora-no-Sanpomichi viewpoint reward a wander."
+      },
+      "seasons": {
+        "ja": "春は桜、夏は夕涼みの散策、秋は紅葉、冬は椿と、季節の花が楽しめます。",
+        "en": "Cherry blossom, cool evening strolls, autumn leaves and winter camellias colour the year."
+      },
+      "specialty": {
+        "ja": "一六タルトやみかんを使った菓子、坊っちゃん団子などが親しまれています。",
+        "en": "Ichiroku tart rolls, mikan citrus sweets and Botchan dango dumplings are beloved treats."
+      },
+      "story": {
+        "ja": "夏目漱石の小説『坊っちゃん』に登場することでも知られ、からくり時計も人気です。",
+        "en": "It appears in Natsume Soseki's novel Botchan, and the mechanical clock is a crowd favourite."
+      },
+      "official": {
+        "name": "道後温泉",
+        "url": "https://dogo.jp/",
+        "checked": "2026-12-16"
+      },
+      "sources": [
+        {
+          "name": "道後温泉",
+          "url": "https://dogo.jp/",
+          "checked": "2026-12-16"
+        },
+        {
+          "name": "松山市公式ホームページ「道後温泉」",
+          "url": "https://www.city.matsuyama.ehime.jp/kanko/kankoguide/kankomeisho/dogoonsen/index.html",
+          "checked": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "beppu",
+      "area": "kyushu",
+      "name": {
+        "ja": "別府温泉",
+        "en": "Beppu Onsen"
+      },
+      "region": {
+        "ja": "九州（大分県）",
+        "en": "Kyushu (Oita)"
+      },
+      "location": {
+        "ja": "大分県別府市",
+        "en": "Beppu, Oita"
+      },
+      "intro": {
+        "ja": "源泉数と湧出量で知られる温泉都市です。おさんぽさん、街のあちこちから湯けむりが上がります。",
+        "en": "A hot-spring city famed for its many sources and abundant water, Roamy — steam rises all over town."
+      },
+      "history": {
+        "ja": "古くから湯が湧く地で、明治以降、港と鉄道の発展とともに温泉地として大きく広がりました。",
+        "en": "Springs have flowed here since old times; the port and railway helped it grow from the Meiji era."
+      },
+      "features": {
+        "ja": "別府八湯と呼ばれる八つの温泉地があり、泉質も景色もさまざま。砂湯や蒸し湯も楽しめます。",
+        "en": "Eight spring districts, the Beppu Hatto, offer varied waters and scenery, plus sand baths and steam baths."
+      },
+      "scenery": {
+        "ja": "色とりどりの源泉を見て回る「地獄めぐり」が名物で、海地獄や血の池地獄などが知られています。",
+        "en": "The 'hell tour' visits vividly coloured springs such as Umi Jigoku and Chinoike Jigoku."
+      },
+      "seasons": {
+        "ja": "春は桜と海の景色、夏は祭り、秋は湯けむり、冬は温かい湯が一層うれしい季節です。",
+        "en": "Blossom and sea views in spring, summer festivals, autumn steam, and winter soaks that feel extra warm."
+      },
+      "specialty": {
+        "ja": "地獄蒸し料理やとり天、別府冷麺、竹細工が名物として親しまれています。",
+        "en": "Jigoku-mushi steam-cooked food, toriten chicken tempura, Beppu cold noodles and bamboo craft are local specialities."
+      },
+      "story": {
+        "ja": "鉄輪温泉では、噴気で食材を蒸す「地獄蒸し」が暮らしの中に息づいています。",
+        "en": "In Kannawa, cooking food in spring steam — jigoku-mushi — is still part of everyday life."
+      },
+      "official": {
+        "name": "別府市公式観光情報Webサイト「別府たび」",
+        "url": "https://beppu-tourism.com",
+        "checked": "2026-12-16"
+      },
+      "sources": [
+        {
+          "name": "別府市公式観光情報Webサイト「別府たび」",
+          "url": "https://beppu-tourism.com",
+          "checked": "2026-12-16"
+        },
+        {
+          "name": "大分県「大分県の温泉について」",
+          "url": "https://www.pref.oita.jp/soshiki/13002/oitaspring.html",
+          "checked": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "ikaho",
+      "area": "kanto",
+      "map": {
+        "x": 55,
+        "y": 53
+      },
+      "name": {
+        "ja": "伊香保温泉",
+        "en": "Ikaho Onsen"
+      },
+      "region": {
+        "ja": "関東（群馬県）",
+        "en": "Kanto (Gunma)"
+      },
+      "location": {
+        "ja": "群馬県渋川市伊香保町",
+        "en": "Ikaho-machi, Shibukawa, Gunma"
+      },
+      "intro": {
+        "ja": "365段の石段街の両側に旅館や店が並ぶ、坂の温泉街です。おさんぽさん、登るほどに景色が開けます。",
+        "en": "A hillside spring town where inns and shops line a 365-step stone stairway, Roamy — the view opens as you climb."
+      },
+      "history": {
+        "ja": "「伊香保」の名は万葉集にも登場するとされ、古くから知られた湯です。石段街は温泉街の中心として親しまれてきました。",
+        "en": "The name Ikaho is said to appear in the Manyoshu poetry anthology; its stone steps have long been the heart of town."
+      },
+      "features": {
+        "ja": "鉄分を含み茶褐色の「黄金の湯」と、無色透明の「白銀の湯」という二つの源泉が楽しめます。",
+        "en": "Two sources to try: iron-rich, amber Kogane-no-yu ('golden water') and clear Shirogane-no-yu ('silver water')."
+      },
+      "scenery": {
+        "ja": "石段街の頂上には伊香保神社があり、河鹿橋や榛名山方面の眺めも散策の楽しみです。",
+        "en": "Ikaho Shrine crowns the steps; Kajika Bridge and views toward Mt. Haruna reward a stroll."
+      },
+      "seasons": {
+        "ja": "春は新緑、秋は紅葉のライトアップ、冬は雪化粧の石段が風情を添えます。",
+        "en": "Fresh green in spring, illuminated autumn leaves, and snow-dusted steps in winter."
+      },
+      "specialty": {
+        "ja": "湯の花まんじゅうや水沢うどんが名物として親しまれています。",
+        "en": "Yunohana manju buns and Mizusawa udon noodles are beloved local tastes."
+      },
+      "story": {
+        "ja": "石段は365段あるとされ、一年を通してにぎわう温泉街への願いが込められているといわれます。",
+        "en": "The 365 steps are said to carry a wish that the town stays lively all year round."
+      },
+      "guide": {
+        "ja": "石段は365段。……一年分じゃ。今日は半分で勘弁してやろうかのう。",
+        "en": "365 steps — a whole year of them. Half will do for today, perhaps."
+      },
+      "official": {
+        "name": "渋川伊香保温泉観光協会 公式サイト",
+        "url": "https://www.ikaho-kankou.com/",
+        "checked": "2026-12-16"
+      },
+      "sources": [
+        {
+          "name": "渋川伊香保温泉観光協会 公式サイト",
+          "url": "https://www.ikaho-kankou.com/",
+          "checked": "2026-12-16"
+        }
+      ],
+      "postcard": "assets/postcard_ikaho.webp"
+    },
+    {
+      "id": "hakone",
+      "area": "kanto",
+      "map": {
+        "x": 42,
+        "y": 80
+      },
+      "name": {
+        "ja": "箱根温泉",
+        "en": "Hakone Onsen"
+      },
+      "region": {
+        "ja": "関東（神奈川県）",
+        "en": "Kanto (Kanagawa)"
+      },
+      "location": {
+        "ja": "神奈川県足柄下郡箱根町",
+        "en": "Hakone, Kanagawa"
+      },
+      "intro": {
+        "ja": "山と湖に囲まれた、十七の温泉地「箱根十七湯」からなる温泉郷です。おさんぽさん、湯めぐりの旅ができます。",
+        "en": "A mountain-and-lake spring country of seventeen hot-spring towns, Roamy — made for a bathing tour."
+      },
+      "history": {
+        "ja": "湯本温泉は奈良時代の開湯と伝えられ、江戸時代には東海道の宿場とともに全国に知られる温泉場となりました。",
+        "en": "Yumoto is said to date from the Nara period and grew famous in the Edo era along the Tokaido road."
+      },
+      "features": {
+        "ja": "エリアごとに泉質が異なり、単純温泉から塩化物泉まで多彩な湯を楽しめます。",
+        "en": "Each district has different waters, from simple springs to chloride springs."
+      },
+      "scenery": {
+        "ja": "芦ノ湖と富士山の眺め、大涌谷の噴気、登山鉄道のスイッチバックなど見どころが集まっています。",
+        "en": "Lake Ashi with Mt. Fuji views, the steaming Owakudani valley, and the switchback mountain railway."
+      },
+      "seasons": {
+        "ja": "春は桜、夏は湖畔の涼しさ、秋は紅葉、冬は澄んだ空気と富士の眺めが楽しめます。",
+        "en": "Blossom, cool lakeside summers, autumn colour, and crisp winter views of Fuji."
+      },
+      "specialty": {
+        "ja": "黒たまごや寄木細工、温泉まんじゅうなどがお土産の定番です。",
+        "en": "Black eggs, yosegi wood marquetry and onsen manju are classic souvenirs."
+      },
+      "story": {
+        "ja": "大涌谷で茹でられる黒たまごは、食べると寿命が延びるという言い伝えで親しまれています。",
+        "en": "Legend says eating a black egg boiled at Owakudani adds years to your life."
+      },
+      "guide": {
+        "ja": "十七も湯があると、選ぶのに日が暮れる。……まあ、湯の中で考えればよいのじゃ。",
+        "en": "Seventeen springs — choosing takes all day. Best decided while soaking."
+      },
+      "official": {
+        "name": "箱根町観光協会公式サイト（湯本温泉）",
+        "url": "https://www.hakone.or.jp/6892",
+        "checked": "2026-12-16"
+      },
+      "sources": [
+        {
+          "name": "箱根町観光協会公式サイト（湯本温泉）",
+          "url": "https://www.hakone.or.jp/6892",
+          "checked": "2026-12-16"
+        }
+      ],
+      "postcard": "assets/postcard_hakone.webp"
+    },
+    {
+      "id": "nasu",
+      "area": "kanto",
+      "map": {
+        "x": 82,
+        "y": 25
+      },
+      "name": {
+        "ja": "那須温泉",
+        "en": "Nasu Onsen"
+      },
+      "region": {
+        "ja": "関東（栃木県）",
+        "en": "Kanto (Tochigi)"
+      },
+      "location": {
+        "ja": "栃木県那須郡那須町",
+        "en": "Nasu, Tochigi"
+      },
+      "intro": {
+        "ja": "那須岳の麓に広がる高原の温泉地です。おさんぽさん、硫黄の香りと山の空気が迎えてくれます。",
+        "en": "A highland spring town at the foot of Mt. Nasu, Roamy, scented with sulfur and mountain air."
+      },
+      "history": {
+        "ja": "湯本の鹿の湯は約1300年の歴史があると伝えられ、傷ついた鹿が湯で傷を癒したという伝説が残っています。",
+        "en": "Shika-no-yu in Yumoto is said to be some 1,300 years old, with a legend of a deer healing its wounds there."
+      },
+      "features": {
+        "ja": "湯本エリアは硫黄泉、奥那須エリアは単純泉など、場所によって湯の個性が変わります。",
+        "en": "Sulfur springs around Yumoto and simple springs in Oku-Nasu give each area its own character."
+      },
+      "scenery": {
+        "ja": "殺生石や那須ロープウェイ、つつじ吊橋など、高原らしい景色が楽しめます。",
+        "en": "The Sessho-seki boulder, the Nasu ropeway and the Tsutsuji suspension bridge show off the highlands."
+      },
+      "seasons": {
+        "ja": "春はつつじ、夏は避暑、秋は紅葉、冬は雪景色と、季節の移ろいがはっきりしています。",
+        "en": "Azaleas, cool summers, autumn leaves and winter snow mark the seasons clearly."
+      },
+      "specialty": {
+        "ja": "乳製品やチーズ、那須の野菜を使った料理が親しまれています。",
+        "en": "Dairy products, cheese and dishes with Nasu vegetables are local favourites."
+      },
+      "story": {
+        "ja": "鹿の湯では温度の違う浴槽が並び、熱い湯に挑戦する常連さんの姿も見られます。",
+        "en": "At Shika-no-yu, baths of different temperatures line up — regulars love testing the hottest."
+      },
+      "guide": {
+        "ja": "鹿が見つけた湯じゃそうな。……動物は、いい湯をよく知っとる。",
+        "en": "They say a deer found this spring. Animals know good water."
+      },
+      "official": {
+        "name": "那須町観光協会 公式サイト",
+        "url": "https://www.nasukogen.org/",
+        "checked": "2026-12-16"
+      },
+      "sources": [
+        {
+          "name": "那須町観光協会 公式サイト",
+          "url": "https://www.nasukogen.org/",
+          "checked": "2026-12-16"
+        }
+      ],
+      "postcard": "assets/postcard_nasu.webp"
+    },
+    {
+      "area": "hokkaido",
+      "features": {
+        "en": "A sodium chloride spring, with sources scattered along the Toyohira River; footbaths and hand baths join the inn baths.",
+        "ja": "泉質はナトリウム-塩化物泉。豊平川沿いに源泉が点在し、宿の湯のほか足湯・手湯も楽しめます。"
+      },
+      "guide": {
+        "en": "Pour water on a kappa's head-plate and your wish may come true, they say. Wish someone would top up my teacup, too.",
+        "ja": "かっぱの皿に湯を注ぐと願いが叶うとか。……わしの湯のみにも、誰か注いでくれんかのう。"
+      },
+      "history": {
+        "en": "It is said to have begun in 1866, when the monk Miizumi Jozan, guided by Ainu people, found the spring and opened a bathing place. The town bears his name.",
+        "ja": "1866年、修験僧の美泉定山がアイヌの人々の案内で泉源を見つけ、湯治場を開いたのが始まりとされます。地名はその定山の名にちなみます。"
+      },
+      "id": "jozankei",
+      "intro": {
+        "en": "Sapporo's 'inner parlour', tucked into a gorge — kappa statues greet you around town, Roamy.",
+        "ja": "渓谷に抱かれた「札幌の奥座敷」。おさんぽさん、街のあちこちでかっぱ像が迎えてくれます。"
+      },
+      "location": {
+        "en": "Jozankei Onsen, Minami-ku, Sapporo, Hokkaido",
+        "ja": "北海道札幌市南区定山渓温泉"
+      },
+      "name": {
+        "en": "Jozankei Onsen",
+        "ja": "定山渓温泉"
+      },
+      "official": {
+        "checked": "2026-12-16",
+        "name": "一般社団法人 定山渓観光協会 公式サイト",
+        "url": "https://jozankei.jp/"
+      },
+      "region": {
+        "en": "Hokkaido (Sapporo)",
+        "ja": "北海道（札幌市）"
+      },
+      "scenery": {
+        "en": "The red Futami suspension bridge over the Toyohira River, Kappa-buchi pool and Futami Park reward a stroll.",
+        "ja": "豊平川にかかる赤い二見吊橋と、かっぱ淵、二見公園が散策の見どころです。"
+      },
+      "seasons": {
+        "en": "Autumn colour is famous; winter brings the Yukitouro snow lanterns, spring fresh green in the gorge.",
+        "ja": "秋の紅葉が特に知られ、冬は雪灯路の灯り、春は新緑と、渓谷の表情が季節ごとに変わります。"
+      },
+      "sources": [
+        {
+          "checked": "2026-12-16",
+          "name": "一般社団法人 定山渓観光協会 公式サイト",
+          "url": "https://jozankei.jp/"
+        }
+      ],
+      "specialty": {
+        "en": "Onsen manju buns are the classic treat, and you can cook onsen eggs at the source park.",
+        "ja": "温泉まんじゅうが定番で、源泉公園では温泉たまご作りも楽しめます。"
+      },
+      "story": {
+        "en": "A kappa legend clings to Kappa-buchi by the bridge, and the kappa is now the town's mascot.",
+        "ja": "二見吊橋のそばの「かっぱ淵」には、かっぱにまつわる伝説が残り、今ではかっぱが温泉街のマスコットになっています。"
+      },
+      "map": {
+        "x": 23,
+        "y": 32
+      },
+      "postcard": "assets/postcard_jozankei.webp"
+    },
+    {
+      "area": "hokkaido",
+      "features": {
+        "en": "A sodium-calcium chloride spring, enjoyed at lakeside inns and in footbaths and hand baths.",
+        "ja": "泉質はナトリウム・カルシウム-塩化物泉。湖畔の宿や足湯・手湯で気軽に楽しめます。"
+      },
+      "guide": {
+        "en": "Soak while watching the moon on the lake, and time itself gets dizzy before you do.",
+        "ja": "湖に映る月を眺めて湯につかると、時間の方が先にのぼせてしまうのう。"
+      },
+      "history": {
+        "en": "Hot water is said to have appeared on the shore after Mt. Usu's 1910 eruption; the first inn opened in 1917 — a rare spring with a known birthday.",
+        "ja": "1910年の有珠山・四十三山の噴火のあと湖岸に温泉が湧き出したとされ、1917年に最初の温泉宿が開業しました。誕生の時期がはっきりした珍しい温泉です。"
+      },
+      "id": "toyako",
+      "intro": {
+        "en": "A spring town on the south shore of a caldera lake, Roamy, with views of the lake, Nakajima islands and Mt. Usu.",
+        "ja": "カルデラ湖の南岸に広がる温泉街です。おさんぽさん、湖と中島、有珠山を眺めながらの湯です。"
+      },
+      "location": {
+        "en": "Toyako Onsen, Toyako, Hokkaido",
+        "ja": "北海道虻田郡洞爺湖町洞爺湖温泉"
+      },
+      "name": {
+        "en": "Lake Toya Onsen",
+        "ja": "洞爺湖温泉"
+      },
+      "official": {
+        "checked": "2026-12-16",
+        "name": "一般社団法人 洞爺湖温泉観光協会 公式サイト",
+        "url": "https://www.laketoya.com/"
+      },
+      "region": {
+        "en": "Hokkaido",
+        "ja": "北海道"
+      },
+      "scenery": {
+        "en": "Lake Toya and its Nakajima islands, Mt. Yotei, Mt. Usu and Showa Shinzan, plus a lakeside promenade and sculpture park.",
+        "ja": "洞爺湖と中島、羊蹄山、有珠山・昭和新山の眺め、湖畔の遊歩道と彫刻公園が見どころです。"
+      },
+      "seasons": {
+        "en": "Long-run fireworks light the sky from spring to autumn; an illumination tunnel glows in winter.",
+        "ja": "春から秋はロングラン花火大会が夜空を彩り、冬はイルミネーショントンネルが灯ります。"
+      },
+      "sources": [
+        {
+          "checked": "2026-12-16",
+          "name": "一般社団法人 洞爺湖温泉観光協会 公式サイト",
+          "url": "https://www.laketoya.com/"
+        },
+        {
+          "checked": "2026-12-16",
+          "name": "洞爺湖温泉を「知ろう」｜洞爺湖温泉観光協会",
+          "url": "https://www.laketoya.com/knowledge/"
+        }
+      ],
+      "specialty": {
+        "en": "Lake and sea produce, and vegetables and fruit grown in volcanic soil, fill local menus.",
+        "ja": "湖や近海の幸、火山灰の土で育つ野菜や果物を使った料理が親しまれています。"
+      },
+      "story": {
+        "en": "The lake is said to have been born in a huge eruption about 110,000 years ago; the area is a UNESCO Global Geopark.",
+        "ja": "洞爺湖は約11万年前の巨大噴火で生まれたカルデラ湖とされ、周辺はユネスコ世界ジオパークに認定されています。"
+      },
+      "map": {
+        "x": 28,
+        "y": 60
+      },
+      "postcard": "assets/postcard_toyako.webp"
+    },
+    {
+      "area": "hokkaido",
+      "features": {
+        "en": "Mainly a sodium-calcium chloride spring, clear and plentiful, with a footbath called Yumeguri Butai.",
+        "ja": "泉質は主にナトリウム・カルシウム-塩化物泉で、無色透明の湯が豊富に湧きます。足湯「湯巡り舞台」もあります。"
+      },
+      "guide": {
+        "en": "Even the monkeys take the waters in a Hakodate winter. They know how to enjoy a bath, those ones.",
+        "ja": "サルも湯につかる冬の函館。……あやつら、なかなか湯の楽しみ方を知っとるのう。"
+      },
+      "history": {
+        "en": "Its origin is said to be a Matsumae lord's cure in 1653; Enomoto Takeaki is said to have rested wounded soldiers here during the Hakodate War.",
+        "ja": "1653年、松前藩主の湯治が発祥といわれます。箱館戦争の頃には榎本武揚が傷病兵を療養させたと伝えられます。"
+      },
+      "id": "yunokawa",
+      "intro": {
+        "en": "Hakodate's spring town facing the Tsugaru Strait, Roamy — close to the airport, with sea-view baths.",
+        "ja": "津軽海峡に面した函館の温泉街です。おさんぽさん、空港からも近く、海を眺める湯が楽しめます。"
+      },
+      "location": {
+        "en": "Yukawa-cho, Hakodate, Hokkaido",
+        "ja": "北海道函館市湯川町"
+      },
+      "name": {
+        "en": "Yunokawa Onsen",
+        "ja": "湯の川温泉"
+      },
+      "official": {
+        "checked": "2026-12-16",
+        "name": "函館湯の川温泉旅館協同組合 公式サイト",
+        "url": "https://www.hakodate-yunokawa.jp/"
+      },
+      "region": {
+        "en": "Hokkaido (Hakodate)",
+        "ja": "北海道（函館市）"
+      },
+      "scenery": {
+        "en": "Views over the Tsugaru Strait, Yukura Shrine and the Hakodate Tropical Botanical Garden.",
+        "ja": "津軽海峡の眺め、湯倉神社、函館市熱帯植物園が散策の見どころです。"
+      },
+      "seasons": {
+        "en": "In winter, monkeys soak in a hot spring at the botanical garden, and winter lights brighten the town.",
+        "ja": "冬は熱帯植物園で温泉につかるサルが見られ、温泉街では冬の灯りの催しもあります。"
+      },
+      "sources": [
+        {
+          "checked": "2026-12-16",
+          "name": "函館湯の川温泉旅館協同組合 公式サイト",
+          "url": "https://www.hakodate-yunokawa.jp/"
+        },
+        {
+          "checked": "2026-12-16",
+          "name": "湯の川温泉とは（歴史）｜函館湯の川温泉旅館協同組合",
+          "url": "https://hakodate-yunokawa.jp/history/"
+        }
+      ],
+      "specialty": {
+        "en": "Hakodate seafood and local flavours in the town's shops and eateries.",
+        "ja": "函館の海の幸をはじめ、温泉街の商店や飲食店で地元の味が楽しめます。"
+      },
+      "story": {
+        "en": "The name Yunokawa is generally explained from Ainu 'yu' (hot water) and 'petsu' (river).",
+        "ja": "「湯の川」の名は、アイヌ語の「ユ（湯）＋ペツ（川）」に由来するというのが定説と紹介されています。"
+      },
+      "map": {
+        "x": 42,
+        "y": 85
+      },
+      "postcard": "assets/postcard_yunokawa.webp"
+    },
+    {
+      "area": "hokkaido",
+      "features": {
+        "en": "Water varies by source and inn — simple springs, sulfur springs and more — so each stay tastes different.",
+        "ja": "源泉や施設により単純温泉・硫黄泉など泉質が異なり、宿ごとに違う湯を楽しめます。"
+      },
+      "guide": {
+        "en": "Bathe to the sound of waterfalls, and it feels as if the mountain falls asleep first.",
+        "ja": "滝の音を聞きながら湯につかると、山の方が先に眠ってしまう気がするのう。"
+      },
+      "history": {
+        "en": "The springs were noted in the late Edo period and inns grew in Meiji and Taisho times; poet Omachi Keigetsu is said to have named the gorge in 1921.",
+        "ja": "幕末に温泉が知られ、明治・大正期に宿が増えました。「層雲峡」の名は1921年に歌人の大町桂月が命名したとされます。"
+      },
+      "id": "sounkyo",
+      "intro": {
+        "en": "A spring town in a gorge of columnar cliffs at the foot of the Daisetsu mountains, Roamy.",
+        "ja": "大雪山の麓、柱状節理の断崖が続く峡谷の温泉街です。おさんぽさん、山の懐の湯です。"
+      },
+      "location": {
+        "en": "Sounkyo, Kamikawa, Hokkaido",
+        "ja": "北海道上川郡上川町層雲峡"
+      },
+      "name": {
+        "en": "Sounkyo Onsen",
+        "ja": "層雲峡温泉"
+      },
+      "official": {
+        "checked": "2026-12-16",
+        "name": "層雲峡観光協会 公式サイト",
+        "url": "https://sounkyo.net/"
+      },
+      "region": {
+        "en": "Hokkaido",
+        "ja": "北海道"
+      },
+      "scenery": {
+        "en": "Ryusei and Ginga Falls, both among Japan's hundred finest, the Obako and Kobako cliffs, and the Kurodake ropeway.",
+        "ja": "日本の滝百選の流星の滝・銀河の滝、大函・小函の岩壁、黒岳ロープウェイが見どころです。"
+      },
+      "seasons": {
+        "en": "Autumn colour, the winter Ice Fall Festival's lit ice sculptures, and summer climbing mark the mountain year.",
+        "ja": "秋の紅葉、冬の氷瀑まつりの氷の造形と灯り、夏の登山と、山の四季がはっきりしています。"
+      },
+      "sources": [
+        {
+          "checked": "2026-12-16",
+          "name": "層雲峡観光協会 公式サイト",
+          "url": "https://sounkyo.net/"
+        },
+        {
+          "checked": "2026-12-16",
+          "name": "層雲峡温泉｜北海道の観光・旅行情報サイト HOKKAIDO LOVE!",
+          "url": "https://www.visit-hokkaido.jp/spa/spot/detail_10611.html"
+        }
+      ],
+      "specialty": {
+        "en": "Kamikawa calls itself a ramen town, with noodles made from Daisetsu water, plus local sake.",
+        "ja": "上川町は「ラーメン日本一の町」を掲げ、大雪山の水で打つ麺や地酒も親しまれています。"
+      },
+      "story": {
+        "en": "The Ainu are said to have called the Daisetsu area Kamui Mintara, 'the garden where the gods play'.",
+        "ja": "アイヌの人々は大雪山一帯を「カムイミンタラ（神々の遊ぶ庭）」と呼んできたと紹介されています。"
+      },
+      "map": {
+        "x": 63,
+        "y": 24
+      },
+      "postcard": "assets/postcard_sounkyo.webp"
+    },
+    {
+      "area": "tohoku",
+      "features": {
+        "en": "Each of the seven inns has its own source — over ten springs in all — and guests can buy a bath-hopping pass.",
+        "ja": "七湯それぞれが独自の源泉を持ち、十種類以上の源泉があると紹介されています。宿泊者向けの湯めぐり帖もあります。"
+      },
+      "guide": {
+        "en": "Hop through seven baths and you forget which one was the dream. And that's just fine.",
+        "ja": "七つの湯を巡るうちに、どこの湯が夢だったか分からなくなる。……それでイーサ。"
+      },
+      "history": {
+        "en": "The oldest inn, Tsurunoyu, dates to the Edo period; Lord Satake Yoshitaka is said to have taken the cure there in 1638.",
+        "ja": "最古の鶴の湯は江戸時代から続くとされ、1638年に秋田藩主・佐竹義隆が湯治に訪れたと伝えられます。"
+      },
+      "id": "nyuto",
+      "intro": {
+        "en": "Seven inns scattered in beech forest at the foot of Mt. Nyuto, Roamy — a village made for bath-hopping.",
+        "ja": "ブナの原生林に囲まれた乳頭山麓に、七つの湯宿が点在する秘湯の里です。おさんぽさん、湯めぐりの里です。"
+      },
+      "location": {
+        "en": "Obonai, Tazawako, Semboku, Akita",
+        "ja": "秋田県仙北市田沢湖生保内"
+      },
+      "name": {
+        "en": "Nyuto Onsenkyo",
+        "ja": "乳頭温泉郷"
+      },
+      "official": {
+        "checked": "2026-12-16",
+        "name": "乳頭温泉組合 公式サイト",
+        "url": "http://www.nyuto-onsenkyo.com/"
+      },
+      "region": {
+        "en": "Tohoku (Akita)",
+        "ja": "東北（秋田県）"
+      },
+      "scenery": {
+        "en": "Beech woods, streams and the thatched Honjin lodge keep the old mountain cure-town scenery.",
+        "ja": "ブナ林と渓流、茅葺き屋根の本陣など、山の湯治場の風景が残っています。"
+      },
+      "seasons": {
+        "en": "Snow-viewing baths in winter, fresh green and wild greens in spring, autumn colour and mushrooms.",
+        "ja": "冬の雪見露天、春の新緑と山菜、秋の紅葉ときのこと、山の恵みが季節を告げます。"
+      },
+      "sources": [
+        {
+          "checked": "2026-12-16",
+          "name": "乳頭温泉組合 公式サイト",
+          "url": "http://www.nyuto-onsenkyo.com/"
+        },
+        {
+          "checked": "2026-12-16",
+          "name": "乳頭温泉郷 歴史年表｜乳頭温泉組合",
+          "url": "http://www.nyuto-onsenkyo.com/history/chronology/"
+        }
+      ],
+      "specialty": {
+        "en": "Yama-no-imo hotpot, kiritanpo hotpot and other Akita mountain dishes appear at inn tables.",
+        "ja": "山の芋鍋やきりたんぽ鍋など、秋田の山の幸を使った郷土料理が宿の食卓に並びます。"
+      },
+      "story": {
+        "en": "Tsurunoyu's name is said to come from a hunter who saw a crane healing its wound in the spring.",
+        "ja": "鶴の湯の名は、傷を癒す鶴を猟師が見たことに由来すると伝えられています。"
+      },
+      "map": {
+        "x": 18,
+        "y": 36
+      },
+      "postcard": "assets/postcard_nyuto.webp"
+    },
+    {
+      "area": "tohoku",
+      "features": {
+        "en": "A strongly acidic sulfur spring, milky-white with a sulfur scent; three communal bathhouses serve the town.",
+        "ja": "強酸性の硫黄泉で、白く濁る湯と硫黄の香りが特徴です。上湯・下湯・川原湯の共同浴場もあります。"
+      },
+      "guide": {
+        "en": "The snow monsters look fierce, but beside the bath steam they are just sleepy white hills.",
+        "ja": "樹氷は山の雪の化け物じゃが、湯けむりの前では、ただの眠そうな白い山じゃのう。"
+      },
+      "history": {
+        "en": "The spring is said to date to around AD 110 and was long called Takayu; legend credits a retainer of Yamato Takeru with finding it.",
+        "ja": "開湯は西暦110年頃と伝えられ、古くは高湯と呼ばれました。日本武尊の家臣が湯を見つけたという伝説が残ります。"
+      },
+      "id": "zao",
+      "intro": {
+        "en": "A highland spring town at about 880 m on the western foot of the Zao range, Roamy — snow monsters in winter, the Okama crater in summer.",
+        "ja": "蔵王連峰の西麓、標高約880mの高原の温泉街です。おさんぽさん、冬は樹氷、夏は御釜の山の湯です。"
+      },
+      "location": {
+        "en": "Zao Onsen, Yamagata, Yamagata",
+        "ja": "山形県山形市蔵王温泉"
+      },
+      "name": {
+        "en": "Zao Onsen",
+        "ja": "蔵王温泉"
+      },
+      "official": {
+        "checked": "2026-12-16",
+        "name": "蔵王温泉観光協会「蔵王温泉マウンテン＆スノーリゾート」公式サイト",
+        "url": "https://zaomountainresort.com/"
+      },
+      "region": {
+        "en": "Tohoku (Yamagata)",
+        "ja": "東北（山形県）"
+      },
+      "scenery": {
+        "en": "The juhyo snow-monster fields from the ropeway, the Okama crater lake, and steam over the town.",
+        "ja": "蔵王ロープウェイからの樹氷原、火口湖の御釜、温泉街の湯けむりが見どころです。"
+      },
+      "seasons": {
+        "en": "Skiing and snow monsters in winter; the crater lake and highland walks from spring to autumn.",
+        "ja": "冬はスキーと樹氷、春から秋は御釜や高原の散策と、四季を通して山を楽しめます。"
+      },
+      "sources": [
+        {
+          "checked": "2026-12-16",
+          "name": "蔵王温泉観光協会「蔵王温泉マウンテン＆スノーリゾート」公式サイト",
+          "url": "https://zaomountainresort.com/"
+        },
+        {
+          "checked": "2026-12-16",
+          "name": "蔵王温泉｜やまがたへの旅 山形県公式観光サイト",
+          "url": "https://yamagatakanko.com/attractions/detail_2766.html"
+        }
+      ],
+      "specialty": {
+        "en": "Jingisukan lamb, imoni stew and tama-konnyaku bring Yamagata flavours to the town.",
+        "ja": "ジンギスカンや芋煮、玉こんにゃくなど山形の味が温泉街でも親しまれています。"
+      },
+      "story": {
+        "en": "Dried cakes of yunohana spring minerals were long carried home as souvenirs by cure guests.",
+        "ja": "湯の花を固めて干したものは、古くから湯治客のお土産にされてきたと紹介されています。"
+      },
+      "map": {
+        "x": 35,
+        "y": 85
+      },
+      "postcard": "assets/postcard_zao.webp"
+    },
+    {
+      "area": "tohoku",
+      "features": {
+        "en": "Acidic, sulfur-bearing, milky water; the 160-tatami all-hiba-wood Senninburo hall holds four different sources.",
+        "ja": "酸性の含硫黄泉で白く濁る湯が特徴です。総ヒバ造り160畳の大浴場「ヒバ千人風呂」に四つの源泉があります。"
+      },
+      "guide": {
+        "en": "A bath for a thousand, yet in the steam everyone is alone. My teacup suits me fine.",
+        "ja": "千人風呂じゃが、湯けむりの中では誰もが一人。……わしは湯のみの中で十分じゃ。"
+      },
+      "history": {
+        "en": "Tradition dates its opening to 1684, long a place of cure; in 1954 it became Japan's first designated National Recreational Hot Spring.",
+        "ja": "1684年の開湯と伝承され、江戸時代から湯治場として親しまれてきました。1954年に国民保養温泉地第1号に指定されました。"
+      },
+      "id": "sukkayu",
+      "intro": {
+        "en": "A lone inn at about 900 m in the Hakkoda mountains, Roamy — a cure place above the clouds.",
+        "ja": "八甲田山系、標高約900mの高地に佇む一軒宿の湯です。おさんぽさん、雲の上の湯治場です。"
+      },
+      "location": {
+        "en": "Sukayuzawa, Arakawa, Aomori, Aomori",
+        "ja": "青森県青森市荒川南荒川山国有林酸湯沢"
+      },
+      "name": {
+        "en": "Sukayu Onsen",
+        "ja": "酸ヶ湯温泉"
+      },
+      "official": {
+        "checked": "2026-12-16",
+        "name": "酸ヶ湯温泉旅館 公式サイト",
+        "url": "https://sukayu.jp/"
+      },
+      "region": {
+        "en": "Tohoku (Aomori)",
+        "ja": "東北（青森県）"
+      },
+      "scenery": {
+        "en": "Ringed by the Hakkoda peaks and beech forest, it is also a base for climbing and marsh walks.",
+        "ja": "八甲田連峰の山並みとブナ林に囲まれ、登山や湿原散策の拠点にもなっています。"
+      },
+      "seasons": {
+        "en": "Deep snow in winter, lingering snow and fresh green in spring, and strong autumn colour.",
+        "ja": "冬は深い雪に包まれ、春は残雪と新緑、秋は紅葉と、山の季節が色濃く表れます。"
+      },
+      "sources": [
+        {
+          "checked": "2026-12-16",
+          "name": "酸ヶ湯温泉旅館 公式サイト",
+          "url": "https://sukayu.jp/"
+        },
+        {
+          "checked": "2026-12-16",
+          "name": "温泉・施設情報｜酸ヶ湯温泉旅館",
+          "url": "https://sukayu.jp/facility/"
+        }
+      ],
+      "specialty": {
+        "en": "Sukayu soba noodles and ginger-miso oden are favourite Aomori tastes after a bath.",
+        "ja": "酸ヶ湯そばや生姜味噌おでんなど、青森の味が湯上がりに親しまれています。"
+      },
+      "story": {
+        "en": "Legend says a wounded deer healed in the spring and fled, revealing the water; it was first called Shikayu, 'deer spring'.",
+        "ja": "傷ついた鹿が湯で癒えて逃げ去ったのを見て温泉を見つけた、という開湯の伝承が残り、元は「鹿湯」と呼ばれたとされます。"
+      },
+      "map": {
+        "x": 50,
+        "y": 15
+      },
+      "postcard": "assets/postcard_sukkayu.webp"
+    },
+    {
+      "area": "tohoku",
+      "features": {
+        "en": "Plentiful chloride spring water, with inns large and small lining the river.",
+        "ja": "塩化物泉の湯が豊富に湧き、大きな宿から小さな宿まで、川沿いに温泉宿が並びます。"
+      },
+      "guide": {
+        "en": "Ohagi after a bath is a proper reward. Sweet bean paste and green tea are old friends.",
+        "ja": "おはぎのあんこは湯上がりのご褒美じゃ。……緑茶とは、もともと仲良しでのう。"
+      },
+      "history": {
+        "en": "Long called Natori-no-Miyu and counted among Japan's three imperial springs; Date Masamune is said to have loved it.",
+        "ja": "古く「名取の御湯」と称され、日本三御湯の一つに数えられてきたと紹介されています。伊達政宗も愛したと伝えられます。"
+      },
+      "id": "akiu",
+      "intro": {
+        "en": "Sendai's 'inner parlour' along the Natori River, Roamy — a mountain spring close to the city.",
+        "ja": "名取川沿いに広がる「仙台の奥座敷」です。おさんぽさん、仙台駅からほど近い山あいの湯です。"
+      },
+      "location": {
+        "en": "Yumoto, Akiu-machi, Taihaku-ku, Sendai, Miyagi",
+        "ja": "宮城県仙台市太白区秋保町湯元"
+      },
+      "name": {
+        "en": "Akiu Onsen",
+        "ja": "秋保温泉"
+      },
+      "official": {
+        "checked": "2026-12-16",
+        "name": "秋保温泉旅館組合 公式サイト",
+        "url": "http://www.akiuonsenkumiai.com/"
+      },
+      "region": {
+        "en": "Tohoku (Miyagi)",
+        "ja": "東北（宮城県）"
+      },
+      "scenery": {
+        "en": "The rocky Rairai Gorge and Nozoki Bridge, and the 55 m Akiu Great Falls.",
+        "ja": "奇岩の磊々峡と覗橋、落差55mの秋保大滝が散策の見どころです。"
+      },
+      "seasons": {
+        "en": "Autumn leaves in Rairai Gorge are famous; fresh green and quiet winter riversides follow.",
+        "ja": "秋の磊々峡の紅葉が知られ、春の新緑、冬の静かな川辺と、四季の渓谷が楽しめます。"
+      },
+      "sources": [
+        {
+          "checked": "2026-12-16",
+          "name": "秋保温泉旅館組合 公式サイト",
+          "url": "http://www.akiuonsenkumiai.com/"
+        },
+        {
+          "checked": "2026-12-16",
+          "name": "秋保温泉とは｜秋保温泉旅館組合",
+          "url": "https://www.akiuonsenkumiai.com/whats.html"
+        }
+      ],
+      "specialty": {
+        "en": "Akiu ohagi, generously coated in sweet bean paste, draw queues of fans.",
+        "ja": "あんこたっぷりの秋保おはぎが名物で、行列ができるほど親しまれています。"
+      },
+      "story": {
+        "en": "A heart-shaped hollow in the rock below Nozoki Bridge is a certified 'lovers' sanctuary' photo spot.",
+        "ja": "覗橋から望めるハート型の岩のくぼみは「恋人の聖地」として認定され、写真スポットになっています。"
+      },
+      "map": {
+        "x": 78,
+        "y": 76
+      },
+      "postcard": "assets/postcard_akiu.webp"
+    },
+    {
+      "area": "chubu",
+      "features": {
+        "en": "A sulfate spring; the Kiku-no-Yu public bath anchors a stroll between baths.",
+        "ja": "硫酸塩泉とされ、総湯「菊の湯」を中心に湯めぐりが楽しめます。"
+      },
+      "guide": {
+        "en": "Cross the gorge bridge and the spring's scent greets you. No wonder Basho lingered.",
+        "ja": "渓谷の橋を渡ると、湯の匂いがするのう。芭蕉さんも、つい長湯したんじゃろう。"
+      },
+      "history": {
+        "en": "Said to have been opened by the monk Gyoki; the poet Basho stayed here and wrote of its fragrant waters.",
+        "ja": "行基が開いたと伝えられ、松尾芭蕉も滞在して「山中や菊はたおらじ湯の匂い」と詠んだとされます。"
+      },
+      "id": "yamanaka",
+      "intro": {
+        "en": "A spring town along the Kakusenkei gorge, Roamy — a place made for strolling to the sound of the river.",
+        "ja": "鶴仙渓の渓谷沿いに広がる温泉街です。おさんぽさん、川の音を聞きながら歩くのが似合う町です。"
+      },
+      "location": {
+        "en": "Kaga, Ishikawa",
+        "ja": "石川県加賀市"
+      },
+      "map": {
+        "x": 19,
+        "y": 45
+      },
+      "name": {
+        "en": "Yamanaka Onsen",
+        "ja": "山中温泉"
+      },
+      "official": {
+        "checked": "2026-12-17",
+        "name": "山中温泉 公式サイト",
+        "url": "https://www.yamanaka-spa.or.jp/"
+      },
+      "postcard": "assets/postcard_yamanaka.webp",
+      "region": {
+        "en": "Chubu (Ishikawa)",
+        "ja": "中部（石川県）"
+      },
+      "scenery": {
+        "en": "The Kakusenkei riverside path, the Ayatori Bridge and Korogi Bridge frame the gorge.",
+        "ja": "鶴仙渓の遊歩道、あやとりはし、こおろぎ橋など、渓谷の景色が見どころです。"
+      },
+      "seasons": {
+        "en": "Fresh green, cool summer river air, autumn colour and winter snow each remake the gorge.",
+        "ja": "新緑、夏の川涼み、秋の紅葉、冬の雪化粧と、渓谷が季節ごとに表情を変えます。"
+      },
+      "sources": [
+        {
+          "checked": "2026-12-17",
+          "name": "山中温泉 公式サイト",
+          "url": "https://www.yamanaka-spa.or.jp/"
+        }
+      ],
+      "specialty": {
+        "en": "Yamanaka lacquerware and Kutani porcelain are famous; onsen eggs and local sweets too.",
+        "ja": "山中漆器や九谷焼が知られ、温泉たまごや地元の菓子も人気です。"
+      },
+      "story": {
+        "en": "The public bath is named Kiku-no-Yu after Basho's verse — try sniffing out that famous fragrance.",
+        "ja": "芭蕉の句にちなみ、総湯の名は「菊の湯」。湯の匂いを探しながら歩くのも一興です。"
+      }
+    },
+    {
+      "area": "chubu",
+      "features": {
+        "en": "A chloride spring enjoyed at the public bath and footbaths. The town was badly damaged by the Noto Peninsula earthquake of January 2024 and recovery is under way: the tourism association's lodging page (checked 2026-12-17) lists 11 inns reopened, some in temporary operation amid construction, so please check the official site for the latest before visiting.",
+        "ja": "塩化物泉で、総湯や足湯でも湯を楽しめます。2024年1月の能登半島地震で大きな被害を受け、復興が進められています。観光協会公式の宿泊情報（2026-12-17確認）では、営業を再開した旅館は11軒で、一部は仮営業や工事中のため、訪れる際は公式サイトで最新の状況を確認してください。"
+      },
+      "guide": {
+        "en": "A spring from the sea itself. Soak gently, and cheer the town's recovery along.",
+        "ja": "海から湧く湯じゃ。復興の歩みも見守りながら、そっと応援の湯浴みをどうぞ。"
+      },
+      "history": {
+        "en": "Said to have opened some 1,200 years ago, famous as a spring rising from beneath the sea.",
+        "ja": "開湯は約1200年前と伝えられ、海中から湧く湯として知られてきました。"
+      },
+      "id": "wakura",
+      "intro": {
+        "en": "A seaside spring town facing Nanao Bay, Roamy, where baths look out over the water.",
+        "ja": "七尾湾に面した海辺の温泉街です。おさんぽさん、海を眺めながら湯に入れるのが自慢です。"
+      },
+      "location": {
+        "en": "Nanao, Ishikawa",
+        "ja": "石川県七尾市"
+      },
+      "map": {
+        "x": 30,
+        "y": 23
+      },
+      "name": {
+        "en": "Wakura Onsen",
+        "ja": "和倉温泉"
+      },
+      "official": {
+        "checked": "2026-12-17",
+        "name": "和倉温泉観光協会 公式サイト",
+        "url": "https://www.wakura.or.jp/"
+      },
+      "postcard": "assets/postcard_wakura.webp",
+      "region": {
+        "en": "Chubu (Ishikawa)",
+        "ja": "中部（石川県）"
+      },
+      "scenery": {
+        "en": "Calm Nanao Bay, the Notojima Bridge and the seaside footbath park shape the view.",
+        "ja": "穏やかな七尾湾、能登島大橋、湯っ足りパークの足湯など、海辺の景色が広がります。"
+      },
+      "seasons": {
+        "en": "Summer sea, autumn flavours and winter seafood change with the bay's moods.",
+        "ja": "夏の海、秋の味覚、冬の海の幸と、季節ごとに海の表情が変わります。"
+      },
+      "sources": [
+        {
+          "checked": "2026-12-17",
+          "name": "和倉温泉観光協会 公式サイト",
+          "url": "https://www.wakura.or.jp/"
+        },
+        {
+          "checked": "2026-12-17",
+          "name": "和倉温泉ご宿泊情報について（営業・復興状況）",
+          "url": "https://www.wakura.or.jp/brochure/brochure-3739/"
+        }
+      ],
+      "specialty": {
+        "en": "Noto seafood, onsen eggs, and chef Hironobu Tsujiguchi's patisserie are well known.",
+        "ja": "能登の海の幸、温泉たまご、辻口博啓シェフの店「ル ミュゼ ドゥ アッシュ」も知られます。"
+      },
+      "story": {
+        "en": "Wakutamakun, an onsen-egg mascot, watches over the town.",
+        "ja": "「わくたまくん」は和倉温泉のマスコット。温泉たまごの妖精のような姿で、町を見守っています。"
+      }
+    },
+    {
+      "area": "chubu",
+      "features": {
+        "en": "A bicarbonate spring, milky white; folklore says three days here keep colds away for three years.",
+        "ja": "炭酸水素塩泉で、湯は白く濁り、「白骨の湯に三日入れば三年風邪をひかない」と言い伝えられます。"
+      },
+      "guide": {
+        "en": "The white water is the mountain dissolved in it. Warm to the bone — a joke, mind you.",
+        "ja": "湯が白いのは、山が溶け込んどる証拠じゃ。骨まで温まる、というのは冗談じゃよ。"
+      },
+      "history": {
+        "en": "Legend credits a retainer of Minamoto no Yoritomo with its discovery; it long served as a healing spa.",
+        "ja": "源頼朝の家臣が発見したという伝承があり、古くから湯治場として知られてきました。"
+      },
+      "id": "shirahone",
+      "intro": {
+        "en": "A hidden spring tucked in the Northern Alps foothills, Roamy, with milky-white water.",
+        "ja": "北アルプスの山あいにひっそりと佇む秘湯です。おさんぽさん、白濁した湯が迎えてくれます。"
+      },
+      "location": {
+        "en": "Matsumoto, Nagano",
+        "ja": "長野県松本市"
+      },
+      "map": {
+        "x": 53,
+        "y": 56
+      },
+      "name": {
+        "en": "Shirahone Onsen",
+        "ja": "白骨温泉"
+      },
+      "official": {
+        "checked": "2026-12-17",
+        "name": "白骨温泉 公式サイト",
+        "url": "https://www.shirahone.org/"
+      },
+      "postcard": "assets/postcard_shirahone.webp",
+      "region": {
+        "en": "Chubu (Nagano)",
+        "ja": "中部（長野県）"
+      },
+      "scenery": {
+        "en": "Surrounded by alpine scenery, it is a gateway toward Mt. Norikura and Kamikochi.",
+        "ja": "煤香峠や乗鞍岳、上高地への玄関口として、山の景色に囲まれています。"
+      },
+      "seasons": {
+        "en": "Green spring, cool summer, red autumn and snow-viewing winter baths mark the year.",
+        "ja": "春の新緑、夏の避暑、秋の紅葉、冬の雪見露天と、四季がはっきりしています。"
+      },
+      "sources": [
+        {
+          "checked": "2026-12-17",
+          "name": "白骨温泉 公式サイト",
+          "url": "https://www.shirahone.org/"
+        }
+      ],
+      "specialty": {
+        "en": "Onsen rice porridge, mountain vegetables and Shinshu soba are the inn flavours.",
+        "ja": "温泉粥や山菜料理、信州そばなどが山の宿の味です。"
+      },
+      "story": {
+        "en": "Its name is said to come from the milky water and the white mineral deposits it leaves.",
+        "ja": "名前の由来は、白濁した湯と、湯の成分が固まった白い堆積物からとされます。"
+      }
+    },
+    {
+      "area": "chubu",
+      "features": {
+        "en": "Thirteen communal soto-yu baths, including sulfur springs, are shared by villagers and travellers.",
+        "ja": "硫黄泉など13の外湯があり、村民と旅人が一緒に湯を楽しむ文化が残っています。"
+      },
+      "guide": {
+        "en": "Thirteen outer baths! No rushing them all in a day — slow is the Nozawa way.",
+        "ja": "外湯が13もあるのう。一日では入りきれん。のんびり行くのが野沢流じゃ。"
+      },
+      "history": {
+        "en": "Said to have been opened by Gyoki, it drew healing-spa guests in the Edo period.",
+        "ja": "行基が開いたと伝えられ、江戸時代には湯治客でにぎわったとされます。"
+      },
+      "id": "nozawa",
+      "intro": {
+        "en": "An old-fashioned spring village famous for its communal outer baths, Roamy, where daily life and hot water are one.",
+        "ja": "外湯めぐりで知られる、昔ながらの温泉村です。おさんぽさん、村の暮らしと湯が一体になっています。"
+      },
+      "location": {
+        "en": "Nozawaonsen Village, Nagano",
+        "ja": "長野県野沢温泉村"
+      },
+      "map": {
+        "x": 79,
+        "y": 30
+      },
+      "name": {
+        "en": "Nozawa Onsen",
+        "ja": "野沢温泉"
+      },
+      "official": {
+        "checked": "2026-12-17",
+        "name": "野沢温泉観光協会 公式サイト",
+        "url": "https://nozawakanko.jp/"
+      },
+      "postcard": "assets/postcard_nozawa.webp",
+      "region": {
+        "en": "Chubu (Nagano)",
+        "ja": "中部（長野県）"
+      },
+      "scenery": {
+        "en": "Stone-paved lanes, the steaming Ogama spring, rice terraces and ski slopes fill the view.",
+        "ja": "石畳の坂道、麻釜（おがま）の湯けむり、棚田やスキー場の山並みが見どころです。"
+      },
+      "seasons": {
+        "en": "Winter brings skiing and the Dosojin fire festival; summer, green highland breezes.",
+        "ja": "冬はスキーと道祖神祭り、夏は新緑と涼しい高原の風が楽しめます。"
+      },
+      "sources": [
+        {
+          "checked": "2026-12-17",
+          "name": "野沢温泉観光協会 公式サイト",
+          "url": "https://nozawakanko.jp/"
+        }
+      ],
+      "specialty": {
+        "en": "Nozawana pickles, onsen eggs and vegetables boiled in the Ogama spring are local treats.",
+        "ja": "野沢菜漬けや温泉たまご、麻釜で茹でる野菜が名物です。"
+      },
+      "story": {
+        "en": "Villagers still boil vegetables in the Ogama spring — the bath is also a kitchen.",
+        "ja": "麻釜では今も村の人が野菜を茹でています。湯は台所でもあるのですね。"
+      }
+    },
+    {
+      "area": "chubu",
+      "features": {
+        "en": "Chloride and sulfate springs are enjoyed in seaside inns and day baths.",
+        "ja": "塩化物泉・硫酸塩泉などがあり、海辺の宿や日帰り湯で楽しめます。"
+      },
+      "guide": {
+        "en": "Climb the slope and there's the sea. Pudding after a bath tastes better for the climb.",
+        "ja": "坂を登れば海が見える。湯上がりのプリンは、坂の分だけ美味い気がするのう。"
+      },
+      "history": {
+        "en": "Known since the Nara period; Tokugawa Ieyasu is said to have come here to bathe.",
+        "ja": "奈良時代から知られ、徳川家康も湯治に訪れたと伝えられます。"
+      },
+      "id": "atami",
+      "intro": {
+        "en": "A town of sea and slopes, Roamy, where you can soak facing Sagami Bay.",
+        "ja": "海と坂道の温泉街です。おさんぽさん、相模湾を眺めながら湯に入れます。"
+      },
+      "location": {
+        "en": "Atami, Shizuoka",
+        "ja": "静岡県熱海市"
+      },
+      "map": {
+        "x": 82,
+        "y": 84
+      },
+      "name": {
+        "en": "Atami Onsen",
+        "ja": "熱海温泉"
+      },
+      "official": {
+        "checked": "2026-12-17",
+        "name": "熱海市観光協会 公式サイト「あたみニュース」",
+        "url": "https://www.ataminews.gr.jp/"
+      },
+      "postcard": "assets/postcard_atami.webp",
+      "region": {
+        "en": "Chubu (Shizuoka)",
+        "ja": "中部（静岡県）"
+      },
+      "scenery": {
+        "en": "Sun Beach, the great camphor of Kinomiya Shrine, Atami Castle and the MOA Museum await.",
+        "ja": "熱海サンビーチ、来宮神社の大楠、熱海城やMOA美術館など見どころが多い町です。"
+      },
+      "seasons": {
+        "en": "Winter Atami cherry blossoms and plum, and summer fireworks over the sea, mark the seasons.",
+        "ja": "冬の熱海桜と梅、夏の海上花火大会が季節の風物詩です。"
+      },
+      "sources": [
+        {
+          "checked": "2026-12-17",
+          "name": "熱海市観光協会 公式サイト「あたみニュース」",
+          "url": "https://www.ataminews.gr.jp/"
+        }
+      ],
+      "specialty": {
+        "en": "Onsen manju buns, seafood and Atami pudding are favourites.",
+        "ja": "温泉まんじゅうや海の幸、熱海プリンなどが人気です。"
+      },
+      "story": {
+        "en": "Steam still rises beside the old geyser site at Oyu.",
+        "ja": "間欠泉が吹き上がる大湯のそばでは、今も湯けむりが上がっています。"
+      }
+    },
+    {
+      "area": "kansai",
+      "features": {
+        "en": "A chloride spring; the custom of touring its seven outer baths lives on.",
+        "ja": "塩化物泉で、7つの外湯をめぐる文化が今も息づいています。"
+      },
+      "guide": {
+        "en": "Tour all seven baths and wishes come true, they say. Three is plenty for me.",
+        "ja": "外湯を七つ巡れば、願いが叶うとか。ワシは三つで湯あたりしそうじゃ。"
+      },
+      "history": {
+        "en": "Said to have been opened by the monk Dochi in the Nara period, some 1,300 years ago.",
+        "ja": "奈良時代に道智上人が開いたと伝えられ、約1300年の歴史があるとされます。"
+      },
+      "id": "kinosaki",
+      "intro": {
+        "en": "Famous for willow-lined canals and hopping between outer baths, Roamy — yukata strolling suits it.",
+        "ja": "柳並木と川沿いの外湯めぐりで知られる温泉街です。おさんぽさん、浴衣で歩くのが似合います。"
+      },
+      "location": {
+        "en": "Toyooka, Hyogo",
+        "ja": "兵庫県豊岡市"
+      },
+      "map": {
+        "x": 21,
+        "y": 27
+      },
+      "name": {
+        "en": "Kinosaki Onsen",
+        "ja": "城崎温泉"
+      },
+      "official": {
+        "checked": "2026-12-17",
+        "name": "城崎温泉観光協会 公式サイト",
+        "url": "https://kinosaki-spa.gr.jp/"
+      },
+      "postcard": "assets/postcard_kinosaki.webp",
+      "region": {
+        "en": "Kansai (Hyogo)",
+        "ja": "関西（兵庫県）"
+      },
+      "scenery": {
+        "en": "Willows and stone bridges along the Otani River, Onsenji Temple, and sea views from the ropeway.",
+        "ja": "大谿川沿いの柳と石橋、温泉寺、ロープウェイからの日本海の眺めが見どころです。"
+      },
+      "seasons": {
+        "en": "Winter Matsuba crab, spring blossom, green willows and autumn colour mark the year.",
+        "ja": "冬の松葉ガニ、春の桜、夏の柳の緑、秋の紅葉と四季が楽しめます。"
+      },
+      "sources": [
+        {
+          "checked": "2026-12-17",
+          "name": "城崎温泉観光協会 公式サイト",
+          "url": "https://kinosaki-spa.gr.jp/"
+        }
+      ],
+      "specialty": {
+        "en": "Matsuba crab, Tajima beef and onsen eggs are the local pride.",
+        "ja": "松葉ガニや但馬牛、温泉たまごが名物です。"
+      },
+      "story": {
+        "en": "Legend tells of an injured stork healed by the waters — the spring's origin tale.",
+        "ja": "傷ついたコウノトリが湯で癒えたという伝説が、開湯の由来として伝えられます。"
+      }
+    },
+    {
+      "area": "kansai",
+      "features": {
+        "en": "Chloride springs with open-air baths and footbaths facing the ocean.",
+        "ja": "塩化物泉などで、海を眺める露天風呂や足湯が点在します。"
+      },
+      "guide": {
+        "en": "White sand, blue sea. A sunset after your bath rounds the day off nicely.",
+        "ja": "白い浜に、青い海。湯上がりに夕日を見れば、一日が丸く収まるのう。"
+      },
+      "history": {
+        "en": "Mentioned in the Nihon Shoki, it counts among Japan's three ancient springs with Arima and Dogo.",
+        "ja": "日本書紀にも登場するとされ、有馬・道後と並ぶ日本三古湯の一つに数えられます。"
+      },
+      "id": "shirahama",
+      "intro": {
+        "en": "A Nanki spring of white sand and seaside baths, Roamy — sea and soak together.",
+        "ja": "白い砂浜と海辺の温泉で知られる、南紀の湯です。おさんぽさん、海と湯の両方が楽しめます。"
+      },
+      "location": {
+        "en": "Shirahama, Wakayama",
+        "ja": "和歌山県白浜町"
+      },
+      "map": {
+        "x": 34,
+        "y": 70
+      },
+      "name": {
+        "en": "Shirahama Onsen",
+        "ja": "白浜温泉"
+      },
+      "official": {
+        "checked": "2026-12-17",
+        "name": "南紀白浜観光協会 公式サイト",
+        "url": "https://www.nankishirahama.jp/"
+      },
+      "postcard": "assets/postcard_shirahama.webp",
+      "region": {
+        "en": "Kansai (Wakayama)",
+        "ja": "関西（和歌山県）"
+      },
+      "scenery": {
+        "en": "Shirarahama beach, Engetsu Island, Sandanbeki cliffs and Senjojiki rocks line the coast.",
+        "ja": "白良浜、円月島、三段壁、千畳敷など、海岸の景勝地が続きます。"
+      },
+      "seasons": {
+        "en": "Summer swimming, winter seafood and sunsets over the sea.",
+        "ja": "夏の海水浴、冬の海の幸と夕日が季節の楽しみです。"
+      },
+      "sources": [
+        {
+          "checked": "2026-12-17",
+          "name": "南紀白浜観光協会 公式サイト",
+          "url": "https://www.nankishirahama.jp/"
+        }
+      ],
+      "specialty": {
+        "en": "Kue grouper dishes, seafood and mikan oranges are Nanki flavours.",
+        "ja": "クエ料理や海の幸、みかんなどの南紀の味が人気です。"
+      },
+      "story": {
+        "en": "The sunset fitting neatly into Engetsu Island's arch is a Shirahama signature.",
+        "ja": "円月島の穴に夕日がすっぽり入る景色は、白浜の名物です。"
+      }
+    },
+    {
+      "area": "kansai",
+      "features": {
+        "en": "A sulfur spring; the rock bath Tsuboyu is World Heritage as part of the Kumano pilgrimage routes, said to change colour seven times a day.",
+        "ja": "含硫黄泉で、岩風呂「つぼ湯」は熊野参詣道の一部として世界遺産に登録されています。湯の色が日に七度変わると言われます。"
+      },
+      "guide": {
+        "en": "The spring of rebirth, they call it. Perhaps I'd come out a little younger.",
+        "ja": "蘇りの湯じゃと。ワシも入れば、少し若返るかもしれんのう。"
+      },
+      "history": {
+        "en": "Said to have been found some 1,800 years ago, it flourished as a purification stop on Kumano pilgrimages and counts among Japan's oldest springs.",
+        "ja": "約1800年前に発見されたと伝えられ、熊野詣の湯垢離場として栄えました。日本最古の湯の一つとされます。"
+      },
+      "id": "yunomine",
+      "intro": {
+        "en": "A tiny healing spa in Kumano's deep forest, Roamy, where you can bathe in a World Heritage spring.",
+        "ja": "熊野の深い森に抱かれた、小さな湯治場です。おさんぽさん、世界遺産の湯に入れます。"
+      },
+      "location": {
+        "en": "Hongu, Tanabe, Wakayama",
+        "ja": "和歌山県田辺市本宮町"
+      },
+      "map": {
+        "x": 78,
+        "y": 64
+      },
+      "name": {
+        "en": "Yunomine Onsen",
+        "ja": "湯の峰温泉"
+      },
+      "official": {
+        "checked": "2026-12-17",
+        "name": "熊野本宮観光協会「湯の峰温泉」",
+        "url": "https://www.hongu.jp/onsen/yunomine/"
+      },
+      "postcard": "assets/postcard_yunomine.webp",
+      "region": {
+        "en": "Kansai (Wakayama)",
+        "ja": "関西（和歌山県）"
+      },
+      "scenery": {
+        "en": "A small spring hamlet along the river, steaming Yuzutsu spring, and the road to Kumano Hongu Taisha.",
+        "ja": "湯の峰川沿いの小さな温泉街、湯筒の湯けむり、熊野本宮大社への道が続きます。"
+      },
+      "seasons": {
+        "en": "Blossom, deep green, autumn colour and quiet winter mountains wrap the hamlet.",
+        "ja": "春の桜、夏の深緑、秋の紅葉、冬の静かな山里と、熊野の自然が包みます。"
+      },
+      "sources": [
+        {
+          "checked": "2026-12-17",
+          "name": "熊野本宮観光協会「湯の峰温泉」",
+          "url": "https://www.hongu.jp/onsen/yunomine/"
+        },
+        {
+          "checked": "2026-12-17",
+          "name": "熊野本宮観光協会「湯の峰温泉 公衆浴場・つぼ湯」",
+          "url": "https://www.hongu.jp/onsen/yunomine/tuboyu/"
+        }
+      ],
+      "specialty": {
+        "en": "Eggs and vegetables boiled in the Yuzutsu spring are the local treat.",
+        "ja": "湯筒で茹でる温泉たまごや野菜が名物です。"
+      },
+      "story": {
+        "en": "Legend says Oguri Hangan was brought back to life in these waters.",
+        "ja": "小栗判官がこの湯で蘇生したという伝説が、今も語り継がれています。"
+      }
+    }
+  ],
+  "areas": [
+    {
+      "id": "kanto",
+      "name": {
+        "ja": "関東",
+        "en": "Kanto"
+      },
+      "title": {
+        "ja": "茶々爺のぶらり温泉巡り",
+        "en": "A Leisurely Onsen Stroll with Chachajii"
+      },
+      "mapBg": "assets/map_kanto_bg_v2.webp",
+      "note": {
+        "ja": "※ 地図は観光用の模式図です。温泉地の位置関係は実際の目安で、距離や地形は正確ではありません。背景は実在地のイメージイラストです。",
+        "en": "* This map is a schematic for sightseeing. Positions are approximate; distances and terrain are not exact. The background is an illustrative image of real places."
+      }
+    },
+    {
+      "id": "hokkaido",
+      "name": {
+        "ja": "北海道",
+        "en": "Hokkaido"
+      },
+      "title": {
+        "ja": "茶々爺のぶらり温泉巡り",
+        "en": "A Leisurely Onsen Stroll with Chachajii"
+      },
+      "mapBg": "assets/map_hokkaido_bg.webp",
+      "note": {
+        "ja": "※ 地図は観光用の模式図です。温泉地の位置関係は実際の目安で、距離や地形は正確ではありません。背景は実在地のイメージイラストです。",
+        "en": "* This map is a schematic for sightseeing. Positions are approximate; distances and terrain are not exact. The background is an illustrative image of real places."
+      },
+      "guide": {
+        "en": "Hokkaido's springs rest in big nature — lake, gorge, sea and mountain. Taste the view beyond the steam too, Roamy.",
+        "ja": "北海道の湯は、でっかい自然の懐にあるのう。湖、峡谷、海、山。おさんぽさん、湯けむりの向こうの景色も一緒に味わうがよい。"
+      }
+    },
+    {
+      "id": "tohoku",
+      "name": {
+        "ja": "東北",
+        "en": "Tohoku"
+      },
+      "title": {
+        "ja": "茶々爺のぶらり温泉巡り",
+        "en": "A Leisurely Onsen Stroll with Chachajii"
+      },
+      "mapBg": "assets/map_tohoku_bg.webp",
+      "note": {
+        "ja": "※ 地図は観光用の模式図です。温泉地の位置関係は実際の目安で、距離や地形は正確ではありません。背景は実在地のイメージイラストです。",
+        "en": "* This map is a schematic for sightseeing. Positions are approximate; distances and terrain are not exact. The background is an illustrative image of real places."
+      },
+      "guide": {
+        "en": "Tohoku's springs keep mountain gods and daily life close — hidden baths, snow monsters, a hall for a thousand. Wander slowly, Roamy.",
+        "ja": "東北の湯は、山の神様と人の暮らしが近い湯じゃ。秘湯も、樹氷も、千人風呂も。おさんぽさん、ゆっくり巡るがよい。"
+      }
+    },
+    {
+      "guide": {
+        "en": "Chubu's springs change their scenery at every pass — snowy Alps, deep gorges and two seas. A different bath awaits beyond each ridge, Roamy.",
+        "ja": "中部の湯は、雪のアルプスから海辺まで、景色がころころ変わるのう。おさんぽさん、峠を越えるたびに違う湯が待っとるよ。"
+      },
+      "id": "chubu",
+      "mapBg": "assets/map_chubu_bg.webp",
+      "name": {
+        "en": "Chubu",
+        "ja": "中部"
+      },
+      "note": {
+        "en": "* This map is a schematic for sightseeing. Positions are approximate; distances and terrain are not exact. The background is an illustrative image of real places.",
+        "ja": "※ 地図は観光用の模式図です。温泉地の位置関係は実際の目安で、距離や地形は正確ではありません。背景は実在地のイメージイラストです。"
+      },
+      "title": {
+        "en": "A Leisurely Onsen Stroll with Chachajii",
+        "ja": "茶々爺のぶらり温泉巡り"
+      }
+    },
+    {
+      "guide": {
+        "en": "Kansai's springs have walked alongside old travel roads for centuries. Steam is waving at you beyond the stone paving, Roamy.",
+        "ja": "関西の湯は、古い旅の道と一緒に歩いてきた湯じゃ。おさんぽさん、石畳の先で湯けむりが手を振っとるよ。"
+      },
+      "id": "kansai",
+      "mapBg": "assets/map_kansai_bg.webp",
+      "name": {
+        "en": "Kansai",
+        "ja": "関西"
+      },
+      "note": {
+        "en": "* This map is a schematic for sightseeing. Positions are approximate; distances and terrain are not exact. The background is an illustrative image of real places.",
+        "ja": "※ 地図は観光用の模式図です。温泉地の位置関係は実際の目安で、距離や地形は正確ではありません。背景は実在地のイメージイラストです。"
+      },
+      "title": {
+        "en": "A Leisurely Onsen Stroll with Chachajii",
+        "ja": "茶々爺のぶらり温泉巡り"
+      }
+    }
+  ]
+}

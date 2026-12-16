@@ -1,0 +1,20 @@
+{
+  "trivia": 12,
+  "places": 26,
+  "regionalMaps": 5,
+  "nationalMaps": 1,
+  "postcards": 24,
+  "files": 42,
+  "deployBytes": 4400042,
+  "protectedFiles": [
+    "docs/yunokaori.css",
+    "docs/data/tbalance/湯の香り温泉郷.tbalance",
+    "docs/data/yunokaori/musings.json",
+    "docs/forest.html",
+    "docs/forest.js",
+    "docs/css/observatory.css"
+  ],
+  "originalImagesUnchanged": true,
+  "original18ArticleTextsPreserved": true,
+  "rootDocsMatch": true
+}

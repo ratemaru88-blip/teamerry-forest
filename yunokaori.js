@@ -218,8 +218,12 @@
       node.type = "button";
       node.classList.add("yunokaori-menu-button");
       node.dataset.menuKey = layer.menuKey;
-      node.disabled = layer.menuKey !== "tubuyaki";
-      if (!node.disabled) node.addEventListener("click", openMusings);
+      const section = {zatugaku:"trivia",onsen_meguri:"onsen"}[layer.menuKey];
+      node.disabled = layer.menuKey !== "tubuyaki" && !section;
+      if (section) node.addEventListener("click", () => {
+        location.href = "./onsen-guide/?lang=" + (TeaMerryForestUI.readLocale() === "en" ? "en" : "ja") + "#" + section;
+      });
+      else if (!node.disabled) node.addEventListener("click", openMusings);
     }
     applyAnimation(node, layer);
 
