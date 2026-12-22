@@ -1,0 +1,1 @@
+{"name":"teamerry-guestbook-phase3-test","private":true,"scripts":{"start":"node server.cjs","test":"node --test tests/*.test.cjs"}}

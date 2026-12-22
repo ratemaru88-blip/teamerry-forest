@@ -1,0 +1,6 @@
+'use strict';
+const fs=require('node:fs/promises'),path=require('node:path');
+const configPath=path.join(__dirname,'.private/google-test.json');
+async function enabled(){try{await fs.access(configPath);return true}catch{return false}}
+async function call(action,body={}){const cfg=JSON.parse(await fs.readFile(configPath,'utf8'));if(cfg.environment!=='guestbook-phase4-test'||!/^https:\/\/script\.google\.com\/macros\/s\/[\w-]+\/exec$/.test(cfg.endpoint)||typeof cfg.gate!=='string')throw Error('invalid_cloud_test_config');const start=performance.now(),controller=new AbortController(),timer=setTimeout(()=>controller.abort(),45000);try{const r=await fetch(cfg.endpoint,{method:'POST',redirect:'follow',headers:{'Content-Type':'text/plain;charset=UTF-8'},body:JSON.stringify({action,gate:cfg.gate,...body}),signal:controller.signal});if(!r.ok)throw Error('cloud_http_failure');const result=await r.json();if(result.ok!==true)throw Object.assign(Error(result.code||'cloud_save_failed'),{code:result.code,status:result.code==='rate_limited'?429:result.code==='unauthorized'?401:400});return{...result,cloudRoundTripMs:performance.now()-start};}finally{clearTimeout(timer)}}
+module.exports={enabled,call,submit:async payload=>{require('./storage-v2.cjs').validateV2(payload);return call('submit',{payload})}};

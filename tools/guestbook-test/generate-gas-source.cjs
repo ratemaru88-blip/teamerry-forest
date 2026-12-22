@@ -1,0 +1,1 @@
+const fs=require('node:fs');const source=fs.readFileSync(__dirname+'/gas/Code.gs','utf8');fs.writeFileSync(__dirname+'/public/gas-source.html','<!doctype html><meta charset="utf-8"><title>PHASE4 GAS source</title><pre>'+source.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')+'</pre>');
