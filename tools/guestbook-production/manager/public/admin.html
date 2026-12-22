@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="/test.css"><title>足跡ノート・投稿管理</title>
+<main><h1>足跡ノート・投稿管理</h1>
+<p>公開用の投稿を管理します。現在、保存・承認・掲載を接続しているのは足跡ノートです。ほかのコーナーは接続準備中です。削除は論理削除で、原文・画像を保管します。</p>
+<label>コーナー <select id="corner">
+<option value="">すべて</option>
+<option value="guestbook">足跡ノート（ゲストブック）</option>
+<option value="bottle_mail">ボトルメール</option>
+<option value="today_hokkori_bottle">今日のほっこり（ボトルメール側）</option>
+<option value="wish_star">願い星</option>
+<option value="today_hokkori_wish">今日のほっこり（願い星側）</option>
+<option value="today_hokkori" hidden>今日のほっこり（旧データ・区分未設定）</option>
+</select></label>
+<label>状態 <select id="status"><option value="">すべて</option><option value="pending">未承認</option><option value="held">保留</option><option value="approved">公開済み</option><option value="private">非公開</option><option value="deleted">削除済み</option></select></label>
+<button id="reload">再読込</button><button id="backup">原文・全画像を含むバックアップ</button>
+<p id="corner-connection"></p><p id="notice" role="status"></p><div id="posts" class="cards"></div>
+<p><a href="/admin">管理画面を再読込</a></p></main><script src="/admin.js"></script></html>

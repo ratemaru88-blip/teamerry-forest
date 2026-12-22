@@ -1,8 +1,8 @@
 {
   "testOnly": true,
   "sourceAuthority": "tbalance",
-  "sourceName": "まろうどティールーム (23).tbalance",
-  "sourceSHA256": "c382afeb74a37053a7a3fda805b3f631ce43f9801ba488ba7940a8d432a58fe7",
+  "sourceName": "まろうどティールーム (24).tbalance",
+  "sourceSHA256": "47d65c3e476c70a85e21d193c717ae6d585567f1b8a78551cea13f7e34d3467b",
   "page": {
     "pageId": "pg_0cc6ce8f04644a25",
     "id": "pg_0cc6ce8f04644a25",
@@ -584,112 +584,6 @@
         "originalSrc": "tray-test-lyr_2eb76521e33468a0.webp",
         "src": "tray-test-lyr_2eb76521e33468a0.webp",
         "transparentSrc": ""
-      },
-      {
-        "id": "lyr_9fa4f0505b164d8b",
-        "visible": true,
-        "locked": true,
-        "link": "",
-        "hitArea": {
-          "enabled": false,
-          "visible": false,
-          "x": 0,
-          "y": 0,
-          "width": 1,
-          "height": 1
-        },
-        "corners": {
-          "topLeft": {
-            "x": 0,
-            "y": 0
-          },
-          "topRight": {
-            "x": 1,
-            "y": 0
-          },
-          "bottomRight": {
-            "x": 1,
-            "y": 1
-          },
-          "bottomLeft": {
-            "x": 0,
-            "y": 1
-          }
-        },
-        "transformMode": "normal",
-        "type": "image",
-        "name": "maroudo_table_pc.webp",
-        "fileName": "maroudo_table_pc.webp",
-        "src": "tray-test-lyr_9fa4f0505b164d8b.webp",
-        "originalSrc": "tray-test-lyr_9fa4f0505b164d8b.webp",
-        "transparentSrc": "",
-        "desktop": {
-          "x": 292,
-          "y": 450,
-          "width": 1234,
-          "height": 888,
-          "rotation": 0,
-          "visible": true,
-          "opacity": 1
-        },
-        "mobile": {
-          "x": 112,
-          "y": 576,
-          "width": 1678,
-          "height": 2009,
-          "rotation": 0,
-          "visible": true,
-          "opacity": 1
-        },
-        "appearance": {
-          "opacity": 1,
-          "brightness": 1,
-          "shadow": "none",
-          "shadowType": "soft",
-          "shadowSize": 16,
-          "shadowColor": "rgba(0, 0, 0, 0.38)",
-          "shadowOpacity": 38
-        },
-        "constraints": {
-          "keepAspect": true,
-          "keepSquare": false,
-          "keepCircle": false
-        },
-        "layerId": "lyr_9fa4f0505b164d8b",
-        "displayName": "maroudo_table_pc.webp",
-        "visibilityMode": "both",
-        "flipX": false,
-        "flipY": false,
-        "base": {
-          "x": 292,
-          "y": 450,
-          "width": 1234,
-          "height": 888,
-          "rotation": 0,
-          "visible": true,
-          "opacity": 1
-        },
-        "viewportOverrides": {
-          "mobile": {
-            "x": 112,
-            "y": 576,
-            "width": 1678,
-            "height": 2009
-          }
-        },
-        "sceneOverrides": {},
-        "sceneViewportOverrides": {},
-        "animation": {
-          "enabled": false,
-          "type": "none",
-          "trigger": "load",
-          "duration": 1,
-          "delay": 0,
-          "repeat": "once",
-          "direction": "up",
-          "strength": 30
-        },
-        "legacySrc": "tray-test-lyr_9fa4f0505b164d8b.webp"
       },
       {
         "id": "lyr_405b90949d3b4042",
@@ -2107,6 +2001,112 @@
         "legacySrc": "native23-lyr_99b3654fe9314d5e.webp"
       },
       {
+        "id": "lyr_a55d4e541e6d4867",
+        "visible": true,
+        "locked": false,
+        "link": "",
+        "hitArea": {
+          "enabled": false,
+          "visible": false,
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1
+        },
+        "corners": {
+          "topLeft": {
+            "x": 0,
+            "y": 0
+          },
+          "topRight": {
+            "x": 1,
+            "y": 0
+          },
+          "bottomRight": {
+            "x": 1,
+            "y": 1
+          },
+          "bottomLeft": {
+            "x": 0,
+            "y": 1
+          }
+        },
+        "transformMode": "normal",
+        "type": "image",
+        "name": "maroudo_table_pc_jp.webp",
+        "fileName": "maroudo_table_pc_jp.webp",
+        "src": "native24-lyr_a55d4e541e6d4867.webp",
+        "originalSrc": "native24-lyr_a55d4e541e6d4867.webp",
+        "transparentSrc": "",
+        "desktop": {
+          "x": 289,
+          "y": 450,
+          "width": 1240,
+          "height": 827,
+          "rotation": 0,
+          "visible": true,
+          "opacity": 1
+        },
+        "mobile": {
+          "x": 143,
+          "y": 967,
+          "width": 1659,
+          "height": 950,
+          "rotation": 0,
+          "visible": true,
+          "opacity": 1
+        },
+        "appearance": {
+          "opacity": 1,
+          "brightness": 1,
+          "shadow": "soft",
+          "shadowType": "soft",
+          "shadowSize": 16,
+          "shadowColor": "rgba(0, 0, 0, 0.38)",
+          "shadowOpacity": 38
+        },
+        "constraints": {
+          "keepAspect": true,
+          "keepSquare": false,
+          "keepCircle": false
+        },
+        "layerId": "lyr_a55d4e541e6d4867",
+        "displayName": "maroudo_table_pc_jp.webp",
+        "visibilityMode": "both",
+        "flipX": false,
+        "flipY": false,
+        "base": {
+          "x": 289,
+          "y": 450,
+          "width": 1240,
+          "height": 827,
+          "rotation": 0,
+          "visible": true,
+          "opacity": 1
+        },
+        "viewportOverrides": {
+          "mobile": {
+            "x": 143,
+            "y": 967,
+            "width": 1659,
+            "height": 950
+          }
+        },
+        "sceneOverrides": {},
+        "sceneViewportOverrides": {},
+        "animation": {
+          "enabled": false,
+          "type": "none",
+          "trigger": "load",
+          "duration": 1,
+          "delay": 0,
+          "repeat": "once",
+          "direction": "up",
+          "strength": 30
+        },
+        "legacySrc": "native24-lyr_a55d4e541e6d4867.webp"
+      },
+      {
         "id": "lyr_9a2f95a6dacc416a",
         "visible": true,
         "locked": true,
@@ -3311,8 +3311,8 @@
   },
   "manualPreviewOnly": true,
   "layoutImport": {
-    "sourceName": "まろうどティールーム (23).tbalance",
-    "sourceSHA256": "c382afeb74a37053a7a3fda805b3f631ce43f9801ba488ba7940a8d432a58fe7",
+    "sourceName": "まろうどティールーム (24).tbalance",
+    "sourceSHA256": "47d65c3e476c70a85e21d193c717ae6d585567f1b8a78551cea13f7e34d3467b",
     "sourceUnchanged": true,
     "assets": [
       {
@@ -3344,12 +3344,6 @@
         "name": "Mobile 前壁・掲示板・本棚",
         "file": "tray-test-lyr_2eb76521e33468a0.webp",
         "sha256": "091ab5cfd79dda18367ddcce5950294cf556112d92acadbdf31bb8358445b8fe"
-      },
-      {
-        "layerId": "lyr_9fa4f0505b164d8b",
-        "name": "maroudo_table_pc.webp",
-        "file": "tray-test-lyr_9fa4f0505b164d8b.webp",
-        "sha256": "ee60bcb1bfb585dd558bdcc361b288cacd60efded240552b3083c0d4b21f1f76"
       },
       {
         "layerId": "lyr_405b90949d3b4042",
@@ -3416,52 +3410,85 @@
         "name": "星風テラス_お知らせ.webp",
         "file": "native23-lyr_80f7bacd27254443.webp",
         "sha256": "f1a96c15c9d92ffe6171790f42f27014fc81a6f7810237a041fe49ca9306adfb"
+      },
+      {
+        "layerId": "lyr_a55d4e541e6d4867",
+        "name": "maroudo_table_pc_jp.webp",
+        "file": "native24-lyr_a55d4e541e6d4867.webp",
+        "sha256": "293c5d0d0dc77f907a70997ea62db8a8bfc6b83bbaac4c367f470d548864f8d5"
       }
     ],
     "addedLayers": [
       {
-        "id": "lyr_5332fc742ec840b2",
-        "name": "LINE_barnar_jp.webp"
-      },
-      {
-        "id": "lyr_76551f1366b44f83",
-        "name": "oshirase_m_a05.webp"
-      },
-      {
-        "id": "lyr_31d461a5ca684e7b",
-        "name": "bokutakara.webp"
-      },
-      {
-        "id": "lyr_99b3654fe9314d5e",
-        "name": "utuwa.webp"
-      },
-      {
-        "id": "lyr_80f7bacd27254443",
-        "name": "星風テラス_お知らせ.webp"
-      },
-      {
-        "id": "lyr_ac0243446ab94353",
-        "name": "ぼく宝＿PC"
-      },
-      {
-        "id": "lyr_26455d3b6c994e68",
-        "name": "器コレ＿PC"
-      },
-      {
-        "id": "lyr_c99bf58be57e4ba2",
-        "name": "ぼく宝＿モバ"
-      },
-      {
-        "id": "lyr_2c2e6aa8b6834bf5",
-        "name": "器コレ＿モバ"
+        "id": "lyr_a55d4e541e6d4867",
+        "name": "maroudo_table_pc_jp.webp"
       }
     ],
     "removedLayers": [
       {
-        "id": "lyr_530a306bd367436a",
-        "name": "stamp_notice_kakaotachi_board.webp"
+        "id": "lyr_9fa4f0505b164d8b",
+        "name": "maroudo_table_pc.webp"
       }
-    ]
+    ],
+    "previousSourceName": "まろうどティールーム (23).tbalance",
+    "previousSourceSHA256": "c382afeb74a37053a7a3fda805b3f631ce43f9801ba488ba7940a8d432a58fe7",
+    "scope": "Native24 counter artwork, layer order and PC/Mobile geometry; existing published links and hospitality retained",
+    "pendingNoteAreas": [
+      {
+        "id": "lyr_ee0636f06e9e48fb",
+        "name": "足跡ノート",
+        "base": {
+          "x": 1190,
+          "y": 907,
+          "width": 148,
+          "height": 157,
+          "rotation": 0,
+          "visible": true,
+          "opacity": 0.45
+        },
+        "viewportOverrides": {
+          "mobile": {
+            "x": 1346,
+            "y": 1592,
+            "height": 197
+          }
+        },
+        "visibilityMode": "mobile",
+        "sourceTarget": "#",
+        "status": "Unconnected Native placeholder retained as metadata; no guestbook entry flow requested"
+      },
+      {
+        "id": "lyr_b1349fe3d0f54130",
+        "name": "感想ノート",
+        "base": {
+          "x": 1203,
+          "y": 659,
+          "width": 197,
+          "height": 103,
+          "rotation": 0,
+          "visible": true,
+          "opacity": 0.45
+        },
+        "viewportOverrides": {
+          "mobile": {
+            "x": 1377,
+            "y": 1280,
+            "width": 217
+          }
+        },
+        "visibilityMode": "mobile",
+        "sourceTarget": "#",
+        "status": "Unconnected Native placeholder retained as metadata; no guestbook entry flow requested"
+      }
+    ],
+    "localizedArtwork": {
+      "layerId": "lyr_a55d4e541e6d4867",
+      "japaneseFile": "native24-lyr_a55d4e541e6d4867.webp",
+      "englishFile": "en/maroudo_table_pc2_en.webp",
+      "englishSHA256": "e954eb1ea33c54766b412f9979d5400afba4d78a72d45b31145bb96b49f2ec72",
+      "geometry": "Native24 shared PC/Mobile geometry; only artwork changes with language",
+      "sourceFile": "maroudo_table_pc2_en.webp"
+    }
   },
   "testCounterOffset": {
     "desktop": 0,
@@ -3474,5 +3501,6 @@
     "source": "[local source retained in release archive]",
     "sourceName": "ball_B.webp",
     "sound": null
-  }
+  },
+  "tableLayerId": "lyr_a55d4e541e6d4867"
 }
