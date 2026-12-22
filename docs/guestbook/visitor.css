@@ -1,1 +1,9 @@
 body{background:transparent}.wrap{padding:0}header{display:none}.note:empty{display:none}.guestbook-return{margin:8px auto}.guestbook-writing>.note{display:none}
+/* Keep Android text autosizing from inflating the fixed paper and wooden controls. Pinch zoom remains available. */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+#msg,#mirror{padding:3px;box-sizing:border-box;font-size:16px;line-height:1.65;letter-spacing:.02em;white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-word}
+#msg{overflow:auto;overscroll-behavior:contain;-webkit-text-fill-color:transparent}
+#mirror{overflow:hidden}
+.writing-actions #done,.writing-actions .guestbook-return{white-space:nowrap;font-size:13px;padding-inline:8px}
+.guestbook-notice{max-height:28%;overflow:auto;overscroll-behavior:contain}
+.guestbook-notice #status{font-size:13px;line-height:1.5}
