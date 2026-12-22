@@ -1,6 +1,7 @@
 /* TEST adapter: Muse's received HTML is kept separately and unchanged. */
 (()=>{'use strict';
  const q=s=>document.querySelector(s),canvas=q('#cv'),message=q('#msg'),mirror=q('#mirror');
+ function maltFace(button=false){const face=document.createElement('span');face.className='malt-face'+(button?' malt-face-button':'');face.setAttribute('aria-hidden','true');const image=document.createElement('img');image.src='../tearoom-v1/assets/malt_idle_000.webp';image.alt='';face.append(image);return face;}
  const tools=document.createElement('section');tools.id='test-controls';tools.style.cssText='max-width:650px;margin:20px auto;padding:16px;background:#fff3dc;color:#402b19;border:2px solid #9c7546;border-radius:12px;font:16px sans-serif';
  tools.innerHTML='<strong>独立TEST・一般公開されません</strong><p>第4段階：原文・元の描画PNG・背景を除いた軽量閲覧画像を保存します。掲載は管理者の確認後です。1500文字・画像各2MiB・30秒間隔は仮のTEST上限です。</p><label>言語 <select id="test-lang"><option value="ja">日本語</option><option value="en">English</option></select></label> <label>名前（任意） <input id="test-name" maxlength="80"></label> <label>国・地域（任意） <input id="test-region" maxlength="80"></label><p><button id="measure">完成画像を確認・計測</button> <button id="fixtures">技術試験：見本3種を生成して保存</button></p><p>「モルトに預ける」は、この独立TEST保存先に接続しています。</p><pre id="measure-result" style="white-space:pre-wrap"></pre><img id="composite-preview" alt="完成画像の確認" style="max-width:100%;display:none"><details><summary>実機チェック記録</summary><p>実際に操作・確認した項目だけチェックしてください。</p><div id="checks"></div><button id="save-checks">検証記録をダウンロード</button></details><a href="/">TEST案内へ戻る</a>';
  document.body.append(tools);
@@ -12,11 +13,13 @@
  let strokes=[],active=null,revision=0,busy=false,capturing=false,frameTimes=[],lastFrame=performance.now(),draft=null,savedRevision=-1,processingTimes=[],eventStart=0,strokeOverflow=false;
  const actions=document.createElement('div');actions.className='writing-actions';const returnButton=document.createElement('button');returnButton.id='return-to-tearoom';actions.append(q('#done'),returnButton);q('#stage').append(actions);
  const notice=document.createElement('div');notice.className='guestbook-notice';const messageStatus=q('#status');messageStatus.hidden=true;messageStatus.setAttribute('role','status');messageStatus.setAttribute('aria-live','polite');notice.append(messageStatus);q('#stage').append(notice);
- function notify(text){messageStatus.textContent=text;messageStatus.hidden=false;}
+ const receiptFace=maltFace();receiptFace.hidden=true;notice.prepend(receiptFace);
+ function hideNotice(){messageStatus.hidden=true;receiptFace.hidden=true;notice.classList.remove('malt-receipt');}
+ function notify(text,malt=false){messageStatus.textContent=text;messageStatus.hidden=false;receiptFace.hidden=!malt;notice.classList.toggle('malt-receipt',malt);}
  function hasPaperContent(){if(message.value.trim())return true;if(!canvas.width||!canvas.height)return false;const rgba=canvas.getContext('2d').getImageData(0,0,canvas.width,canvas.height).data;for(let i=3;i<rgba.length;i+=4)if(rgba[i])return true;return false;}
  const returnNavigation=GuestbookNavigation.bind(returnButton,{compact:true,getLanguage:()=>q('#test-lang').value,getState:()=>({busy:busy||capturing,pending:!!draft,hasContent:revision!==savedRevision&&hasPaperContent()}),onBusy:()=>notify('保存結果を確認してからお戻りください。')});
- const updateActionLanguage=()=>{document.documentElement.lang=q('#test-lang').value;q('#done').textContent=q('#test-lang').value==='en'?'Give to Malt':'モルトへ預ける';returnNavigation.update();};q('#test-lang').addEventListener('change',updateActionLanguage);updateActionLanguage();
- message.addEventListener('input',()=>{if(!busy)messageStatus.hidden=true});document.querySelectorAll('[data-mode]').forEach(b=>b.addEventListener('click',()=>{if(!busy)messageStatus.hidden=true}));
+ const updateActionLanguage=()=>{document.documentElement.lang=q('#test-lang').value;const caption=document.createElement('span');caption.textContent=q('#test-lang').value==='en'?'Give to Malt':'モルトに託す';q('#done').replaceChildren(maltFace(true),caption);returnNavigation.update();};q('#test-lang').addEventListener('change',updateActionLanguage);updateActionLanguage();
+ message.addEventListener('input',()=>{if(!busy)hideNotice()});document.querySelectorAll('[data-mode]').forEach(b=>b.addEventListener('click',()=>{if(!busy)hideNotice()}));
  const uid=()=> 'test-'+(crypto.randomUUID?crypto.randomUUID():'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g,c=>{const r=crypto.getRandomValues(new Uint8Array(1))[0]%16;return(c==='x'?r:(r&3|8)).toString(16)}));
  let clientId;try{clientId=localStorage.getItem('teamerry-guestbook-production-client-v1')||uid();localStorage.setItem('teamerry-guestbook-production-client-v1',clientId)}catch{clientId=uid()}
  const recordNames=['日本語IME：変換中／確定／途中編集','文字入力後の自由描画','マウス描画','スマートフォン実機タッチ描画','色変更','太さ変更','消しゴム','取り消し','筆記音を実際に聴取','PC見開きページ送り','スマートフォン実機の横スクロール／見開き切替'];
@@ -29,7 +32,7 @@
  q('#stage').addEventListener('pointermove',()=>{if(active&&eventStart)processingTimes.push(performance.now()-eventStart)});
  function finish(){if(active){strokes.push(active);active=null;}}
  addEventListener('pointerup',finish);addEventListener('pointercancel',finish);
- message.addEventListener('input',()=>revision++);q('#undo').addEventListener('drawingundo',()=>{strokes.push({tool:'undo',points:[]});revision++});
+ message.addEventListener('input',()=>revision++);message.addEventListener('guestbookfontchange',()=>{revision++;if(!busy)hideNotice()});message.addEventListener('guestbookfonterror',e=>notify(e.detail));q('#undo').addEventListener('drawingundo',()=>{strokes.push({tool:'undo',points:[]});revision++});
  const touchPaper=document.createElement('div');touchPaper.id='touch-paper';touchPaper.style.cssText='position:absolute;left:11%;top:17.5%;width:78%;height:52%;z-index:2;pointer-events:none;touch-action:none';q('#stage').append(touchPaper);
  WritingCore.installTouchGuard({stage:q('#stage'),paper:canvas,input:message,overlay:touchPaper,buttons:document.querySelectorAll('[data-mode]'),getMode:()=>q('[data-mode].sel')?.dataset.mode});
  let composing=false;message.addEventListener('compositionstart',()=>{composing=true;q('#done').disabled=true});message.addEventListener('compositionend',()=>{composing=false;q('#done').disabled=busy||capturing});
@@ -40,6 +43,7 @@
  async function blob(canvas){return new Promise((resolve,reject)=>canvas.toBlob(b=>b?resolve(b):reject(Error('画像生成に失敗しました')),'image/png'))}
  async function dataUrl(b){return new Promise((resolve,reject)=>{const r=new FileReader();r.onload=()=>resolve(r.result);r.onerror=reject;r.readAsDataURL(b)})}
  async function capture(options={}){
+  if(window.GuestbookFontChoice)await GuestbookFontChoice.ready();
   const captureRevision=revision,raw=message.value;
   if(composing)throw Error('日本語変換を確定してからお預けください。');
   checkText(message.value,q('#test-lang').value);
@@ -64,7 +68,7 @@
   const compositeBlob=previewEncoded.blob,webpBlob=previewEncoded.blob,webpMs=previewEncoded.ms;
   if(revision!==captureRevision)throw Error('入力内容が変わりました。文章と絵を確認して、もう一度お預けください。');
   const pixels=canvas.getContext('2d').getImageData(0,0,canvas.width,canvas.height).data;let hasDrawing=false;for(let i=3;i<pixels.length;i+=4)if(pixels[i]){hasDrawing=true;break}
-  const payload={schemaVersion:2,id:uid(),clientId,corner:'guestbook',lang:q('#test-lang').value,name:q('#test-name').value,region:q('#test-region').value,text:raw,hasDrawing,textStyle:{color:ms.color.startsWith('#')?ms.color:'#'+ms.color.match(/\d+/g).slice(0,3).map(n=>(+n).toString(16).padStart(2,'0')).join(''),fontSize:parseFloat(ms.fontSize),fontFamily:ms.fontFamily,paperWidth:r.width,paperHeight:r.height,glyphs},drawing:{png:await dataUrl(drawingBlob),width:canvas.width,height:canvas.height,strokes:[...strokes]},preview:{dataUrl:await dataUrl(previewEncoded.blob),width:cropped.canvas.width,height:cropped.canvas.height,bounds:cropped.bounds,sourceWidth:w,sourceHeight:h,paperAsset:'muse-writing-paper-v1',format:'webp',renderer:'muse-dom-glyphs-ink-v2'}};
+  const payload={schemaVersion:2,id:uid(),clientId,corner:'guestbook',lang:q('#test-lang').value,name:q('#test-name').value,region:q('#test-region').value,text:raw,hasDrawing,textStyle:{fontId:message.dataset.fontPreset||'forest',color:ms.color.startsWith('#')?ms.color:'#'+ms.color.match(/\d+/g).slice(0,3).map(n=>(+n).toString(16).padStart(2,'0')).join(''),fontSize:parseFloat(ms.fontSize),fontFamily:ms.fontFamily,paperWidth:r.width,paperHeight:r.height,glyphs},drawing:{png:await dataUrl(drawingBlob),width:canvas.width,height:canvas.height,strokes:[...strokes]},preview:{dataUrl:await dataUrl(previewEncoded.blob),width:cropped.canvas.width,height:cropped.canvas.height,bounds:cropped.bounds,sourceWidth:w,sourceHeight:h,paperAsset:'muse-writing-paper-v1',format:'webp',renderer:'muse-dom-glyphs-ink-v2'}};
   if(revision!==captureRevision)throw Error('入力内容が変わりました。文章と絵を確認して、もう一度お預けください。');
   return {payload,compositeBlob,webpBlob,comparisonImages,metrics:{id:payload.id,kind:raw.trim()?(hasDrawing?'mixed':'text'):'drawing',viewport:{width:innerWidth,height:innerHeight,dpr:devicePixelRatio},drawing:{width:canvas.width,height:canvas.height,bytes:drawingBlob.size},composite:{width:cropped.canvas.width,height:cropped.canvas.height,bytes:compositeBlob.size,generationMs:+elapsed.toFixed(2)},webpCandidate:{bytes:webpBlob.size,quality:.92,encodeMs:+webpMs.toFixed(2)},variants,contentBounds:cropped.bounds,paperAsset:'shared:muse-writing-paper-v1',requestBytes:new TextEncoder().encode(JSON.stringify(payload)).length,pointerIntervalsMs:frameTimes.length?{count:frameTimes.length,max:Math.max(...frameTimes),mean:frameTimes.reduce((a,b)=>a+b,0)/frameTimes.length}:null,pointerProcessingMs:processingTimes.length?{count:processingTimes.length,max:Math.max(...processingTimes),mean:processingTimes.reduce((a,b)=>a+b,0)/processingTimes.length}:null,userAgent:navigator.userAgent}};
  }
@@ -77,7 +81,7 @@
   await persist(payload);draft=payload;
   const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),50000);let response;try{response=await GuestbookVisitor.submit(payload,controller.signal)}finally{clearTimeout(timer)}
   const result=await response.json();if(!response.ok||result.ok!==true||result.id!==payload.id)throw Error(result.code||'保存結果が確認できませんでした');
-  await persist(null);draft=null;if(!retry)savedRevision=sentRevision;notice.querySelector('.guestbook-retry')?.remove();notify(q('#test-lang').value==='en'?'Malt: Thank you. I’ll keep your note safe and paste it into the Guestbook later. Notes appear after review by the administrator.':'モルト「ありがとうございます。大切にお預かりしますね。後で私が、足跡ノートに貼っておきます。」管理者の確認後に掲載されます。');return result;
+  await persist(null);draft=null;if(!retry)savedRevision=sentRevision;notice.querySelector('.guestbook-retry')?.remove();notify(q('#test-lang').value==='en'?'Thank you. I’ll keep this little memory of the forest safe. Once I’ve looked it over, I’ll tuck it into the Guestbook.':'ありがとうございます。森での思い出、たいせつにお預かりしますね。内容を確かめたあとで、私が足跡ノートに貼っておきます。',true);return result;
  }catch(e){notify('保存を確認できません。原稿は保持しています。同じIDで再送してください：'+e.message);throw e}finally{busy=false;q('#done').disabled=false;returnButton.disabled=false}}
  q('#done').onclick=async()=>{if(busy||capturing)return;capturing=true;q('#done').disabled=true;returnButton.disabled=true;try{const result=await capture();preview(result);const signature=JSON.stringify({...result.payload,id:undefined});if(draft&&JSON.stringify({...draft,id:undefined})===signature)result.payload=draft;await save(result.payload)}catch(e){q('#measure-result').textContent=e.message;notify(e.message)}finally{capturing=false;q('#done').disabled=composing||busy;returnButton.disabled=busy}};
  recover();

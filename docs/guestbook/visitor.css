@@ -7,3 +7,12 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .writing-actions #done,.writing-actions .guestbook-return{white-space:nowrap;font-size:13px;padding-inline:8px}
 .guestbook-notice{max-height:28%;overflow:auto;overscroll-behavior:contain}
 .guestbook-notice #status{font-size:13px;line-height:1.5}
+.writing-actions{gap:6px;align-items:start}
+.writing-actions #done{display:flex;align-items:center;justify-content:center;gap:4px;font-size:12px}
+.font-choice{pointer-events:auto;flex:0 1 110px;min-width:80px}
+.font-choice select{box-sizing:border-box;width:100%;min-height:44px;padding:6px 4px;border:1px solid #c2965c;border-radius:8px;background:#624020;color:#fff0ce;font:12px/1.5 serif;cursor:pointer}
+.malt-face{position:relative;display:block;flex:0 0 48px;width:48px;height:48px;overflow:hidden;border-radius:50%;background:#ead6af;border:1px solid #b79560;box-sizing:border-box}
+.malt-face img{position:absolute;width:200%;height:auto;max-width:none;left:-50%;top:0}
+.malt-face-button{flex-basis:24px;width:24px;height:24px}
+.guestbook-notice.malt-receipt{display:flex;gap:8px;align-items:start;max-height:35%}
+.guestbook-notice.malt-receipt #status{font-family:'Zen Kurenaido',YomogiEmb,serif;font-size:15px;line-height:1.6}

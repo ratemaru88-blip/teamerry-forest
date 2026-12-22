@@ -1,0 +1,26 @@
+[
+  {
+    "id": "rounded",
+    "family": "M PLUS Rounded 1c",
+    "source": "https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400&display=swap",
+    "license": "https://github.com/google/fonts/blob/main/ofl/roundedmplus1c/OFL.txt",
+    "files": 126,
+    "bytes": 1624660
+  },
+  {
+    "id": "calm",
+    "family": "Zen Kurenaido",
+    "source": "https://fonts.googleapis.com/css2?family=Zen+Kurenaido:wght@400&display=swap",
+    "license": "https://github.com/google/fonts/blob/main/ofl/zenkurenaido/OFL.txt",
+    "files": 122,
+    "bytes": 1975996
+  },
+  {
+    "id": "mincho",
+    "family": "Zen Old Mincho",
+    "source": "https://fonts.googleapis.com/css2?family=Zen+Old+Mincho:wght@400&display=swap",
+    "license": "https://github.com/google/fonts/blob/main/ofl/zenoldmincho/OFL.txt",
+    "files": 122,
+    "bytes": 2647100
+  }
+]
