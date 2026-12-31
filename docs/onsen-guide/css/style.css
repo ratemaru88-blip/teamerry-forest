@@ -304,3 +304,7 @@ main{max-width:1080px;margin:0 auto;padding:0 clamp(.9rem,4vw,2rem) 3rem}
 /* Keep the guide outside the map so its bubble cannot intercept any town pin. */
 .guide-layer{position:static;max-width:none;justify-content:flex-end;margin-top:.8rem}
 .guide-bubble{margin-bottom:0;max-width:720px}
+
+.movie-thumb{display:block;position:relative;margin:0 0 .5rem;border-radius:10px;overflow:hidden}
+.movie-thumb img{display:block;width:100%;aspect-ratio:8/5;object-fit:cover}
+.movie-thumb span{position:absolute;bottom:8px;right:8px;color:white;background:rgba(0,0,0,.75);padding:4px 8px;border-radius:6px;font-weight:bold}
