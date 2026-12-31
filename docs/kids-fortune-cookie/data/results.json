@@ -104,8 +104,8 @@
       "ja": "イヤホン（すきな音楽）",
       "en": "Headphones"
     },
-    "iconAssetId": null,
-    "iconStatus": "missing"
+    "iconAssetId": "assets/icons/06.webp",
+    "iconStatus": "existing"
   },
   {
     "fortuneId": "fortune-07",
@@ -212,8 +212,8 @@
       "ja": "ピンクのおきもの",
       "en": "Pink Ornament"
     },
-    "iconAssetId": null,
-    "iconStatus": "missing"
+    "iconAssetId": "assets/icons/12.webp",
+    "iconStatus": "existing"
   },
   {
     "fortuneId": "fortune-13",
@@ -248,8 +248,8 @@
       "ja": "虹色のハンカチ",
       "en": "Rainbow Handkerchief"
     },
-    "iconAssetId": null,
-    "iconStatus": "missing"
+    "iconAssetId": "assets/icons/14.webp",
+    "iconStatus": "existing"
   },
   {
     "fortuneId": "fortune-15",
@@ -320,8 +320,8 @@
       "ja": "ホワイトチョコレート",
       "en": "White Chocolate"
     },
-    "iconAssetId": null,
-    "iconStatus": "missing"
+    "iconAssetId": "assets/icons/18.webp",
+    "iconStatus": "existing"
   },
   {
     "fortuneId": "fortune-19",
@@ -338,8 +338,8 @@
       "ja": "えんぴつキャップ",
       "en": "Pencil Cap"
     },
-    "iconAssetId": null,
-    "iconStatus": "missing"
+    "iconAssetId": "assets/icons/19.webp",
+    "iconStatus": "existing"
   },
   {
     "fortuneId": "fortune-20",

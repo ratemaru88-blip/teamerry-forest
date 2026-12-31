@@ -126,7 +126,7 @@ if (typeof document !== 'undefined') (async () => {
   });
   renderLanguage();
   try{
-    const response=await fetch('data/results.json');if(!response.ok)throw Error('data HTTP '+response.status);
+    const response=await fetch('data/results.json?v=20270101-icons');if(!response.ok)throw Error('data HTTP '+response.status);
     results=await response.json();
     if(results.length!==20||new Set(results.map(r=>r.fortuneId)).size!==20)throw Error('Invalid pool');
     if(debug){
