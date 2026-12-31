@@ -268,6 +268,7 @@ function renderPlaces() {
     list.innerHTML = shown.map((p) =>
       '<li><button type="button" class="postcard" data-place="' + esc(p.id) + '" aria-label="' +
       esc(loc(p.name) + t().openPlace) + '">' +
+      (hasMovie(p.id) ? '<span class="movie-thumb"><img loading="lazy" alt="" src="movies/'+esc(p.id)+'/assets/'+esc(p.id)+'_film_thumb.jpg"><span>▶ 0:'+MOVIE_PLACES[p.id]+'</span></span>' : '') +
       '<span class="region">' + esc(loc(p.region)) + "</span>" +
       "<h3>" + esc(loc(p.name)) + "</h3>" +
       '<p class="location">' + esc(loc(p.location)) + "</p>" +
@@ -316,7 +317,13 @@ function renderPlaceDetail(focus) {
   });
   if (focus) { box.focus({ preventScroll: true }); box.scrollIntoView({ behavior: "smooth", block: "start" }); }
 }
-function openPlace(id, focus) { openPlaceId = id; renderPlaceDetail(focus); }
+const MOVIE_PLACES = { kusatsu: 25, ginzan: 25, noboribetsu: 30 };
+function hasMovie(id) { return Object.prototype.hasOwnProperty.call(MOVIE_PLACES,id); }
+function movieUrl(id) { return "movies/"+id+"/index.html?view=detail&place="+id+"&lang="+lang; }
+function openPlace(id, focus) {
+  if (hasMovie(id)) { location.href=movieUrl(id); return; }
+  openPlaceId = id; renderPlaceDetail(focus);
+}
 
 /* ---------- 茶々爺のぶらり温泉巡り（地方別・絵本風MAP） ---------- */
 const REGION_ORDER = ["hokkaido","tohoku","kanto","chubu","kansai","chugoku","shikoku","kyushu"];
@@ -381,7 +388,7 @@ function renderAreaMap() {
       '<button type="button" class="map-icon' + (p.id === selectedMapPlaceId ? " selected" : "") +
       '" data-map-place="' + esc(p.id) + '" style="left:' + p.map.x + "%;top:" + p.map.y + '%" aria-label="' +
       esc(loc(p.name) + t().pinLabel) + '">' +
-      '<span class="map-icon-pin" aria-hidden="true"><span class="map-icon-glyph">♨</span></span>' +
+      '<span class="map-icon-pin" aria-hidden="true"><span class="map-icon-glyph">' + (hasMovie(p.id) ? "▶" : "♨") + '</span></span>' +
       '<span class="map-icon-label">' + esc(loc(p.name)) + "</span></button>"
     ).join("");
     icons.querySelectorAll("[data-map-place]").forEach((b) =>
@@ -414,7 +421,7 @@ function renderGuideBubble() {
   const area = areas.find((a) => a.id === mapView);
   bubble.innerHTML = "<p>" + esc(loc(area && area.guide) || t().guideDefault) + "</p>";
 }
-function selectMapPlace(id) { selectedMapPlaceId = id; renderAreaMap(); }
+function selectMapPlace(id) { if (hasMovie(id)) { openPlace(id,true); return; } selectedMapPlaceId = id; renderAreaMap(); }
 
 function renderAll() { renderTrivia(); renderPlaces(); renderAreaMap(); }
 
@@ -468,7 +475,7 @@ async function init() {
     if (q.get("view") && areas.some((a) => a.id === q.get("view"))) {
       mapView = q.get("view"); selectedAreaId = mapView;
       if (q.get("place") && places.some((p) => p.id === q.get("place") && p.area === mapView)) {
-        selectedMapPlaceId = q.get("place");
+        selectedMapPlaceId = q.get("place"); if (q.get("detail")==="1") openPlaceId=selectedMapPlaceId;
       }
     } else if (q.get("view") && REGION_ORDER.includes(q.get("view"))) {
       comingSoonRegion = q.get("view");
